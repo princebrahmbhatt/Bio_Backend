@@ -1,0 +1,488 @@
+{
+  "version": "2.0",
+  "category": "Pathology",
+  "levels": {
+    "Foundation": [
+      {
+        "id": "cell-injury-reversible-irreversible-foundation",
+        "title": "Cell Injury: The Point of No Return",
+        "summary": " The structural and biochemical changes that occur when a cell's environment becomes hostile or toxic.",
+        "definition": "Cell injury occurs when a stress exceed the cell's ability to adapt. It is divided into 'Reversible' (the cell can recover) and 'Irreversible' (the cell will die).",
+        "core_concept": "**Swelling vs. Rupture**: In reversible injury, the 'Na+/K+ Pump' fails, and the cell 'swells' with water like a balloon. In **Irreversible injury**, the 'Mitochondria' and 'Membrane' physically break, spilling toxic enzymes into the body—this is the point of no return.",
+        "mechanism": "1. **Hypoxia (No Oxygen)**: The #1 cause. No ATP means the pumps stop.\n2. **Free Radicals**: Unstable molecules that 'chew through' the cell membrane oil.\n3. **Mitochondrial Damage**: Leakage of Cytochrome C, which triggers the 'Self-Destruct' button.",
+        "clinical_relevance": "**Troponin in Heart Attack**: When heart cells die (Irreversible), their membranes rupture. A specific protein (**Troponin**) that only exists inside the cell 'leaks' into the blood. Clinicians measure this in the ER—one drop of Troponin in the blood is 100% proof that heart tissue has died.",
+        "summary_content": "Pathology starts at the cell. By understanding the 'Breaking Point' of the cellular membrane and its energy factory, we can predict the failure of entire organs and the survival of the patient.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/L1V98A2zNNY"
+        ],
+        "articles": [],
+        "books": [
+          "Robbins Basic Pathology"
+        ],
+        "keywords": [
+          "hypoxia",
+          "swelling",
+          "troponin",
+          "free radical",
+          "ischemia"
+        ],
+        "synonyms": [
+          "cellular injury basics",
+          "mechanisms of cell death"
+        ]
+      },
+      {
+        "id": "inflammation-acute-responses-foundation",
+        "title": "Acute Inflammation: The Fire",
+        "summary": " The body's rapid, non-specific response to injury, designed to deliver immune 'firefighters' to the scene.",
+        "definition": "Acute inflammation is a short-term process occurring in response to tissue injury, characterized by five 'Cardinal Signs': Heat, Redness, Swelling, Pain, and Loss of Function.",
+        "core_concept": "**Vasodilation and Leakiness**: The goal of inflammation is to make the 'pipes' (blood vessels) bigger and 'leakier'. This allows white blood cells to squeeze out of the blood and into the infected tissue to fight.",
+        "mechanism": "1. **Histamine**: Released by mast cells; opens the 'floodgates'.\n2. **Exudation**: Fluid (Edema) leaks out to dilute toxins.\n3. **Chemotaxis**: Chemical breadcrumbs call 'Neutrophils' to the site.\n4. **Phagocytosis**: The neutrophils 'eat' the bacteria and then die (forming Pus).",
+        "clinical_relevance": "**The Abscess**: Sometimes, the 'Fire' gets trapped. An abscess is a 'Pocket of Pus' (dead cells and bacteria) surrounded by a wall of inflammation. Clinically, antibiotics can't 'get in' there; the only solution is for a doctor to physically 'Drain the fire' with a needle or scalpel.",
+        "summary_content": "Acute inflammation is the ultimate 'Double-Edged Sword'. It is necessary to kill germs and start healing, but if it is too intense, it can damage healthy organs (like the lungs in pneumonia) and cause systemic shock.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/LArxUakFsFs"
+        ],
+        "articles": [],
+        "books": [
+          "Robbins & Cotran Pathologic Basis of Disease"
+        ],
+        "keywords": [
+          "histamine",
+          "neutrophil",
+          "edema",
+          "pus",
+          "cardinal signs"
+        ],
+        "synonyms": [
+          "acute inflammatory response",
+          "tissue fire"
+        ]
+      },
+      {
+        "id": "necrosis-types-foundation-pathology",
+        "title": "Necrosis: Patterns of Tissue Death",
+        "summary": "The visual 'Autopsy' of tissue: how different types of death leave unique 'Fingerprints' in the body.",
+        "definition": "Necrosis is the death of most or all of the cells in an organ or tissue due to disease, injury, or failure of the blood supply.",
+        "core_concept": "**The Cause dictates the Look**: Depending on how the tissue dies (clogged blood, infection, or digestion), it leaves a specific 'Visual Pattern' that tells the pathologist exactly what happened.",
+        "mechanism": "1. **Coagulative**: Architecture is preserved (like a 'Ghost town'). Caused by heart attacks.\n2. **Liquefactive**: Tissue turns to 'Liquid mush'. Characteristic of brain death or abscesses.\n3. **Caseous**: 'Cheese-like' white debris. The hallmark of **Tuberculosis**.\n4. **Fat Necrosis**: Chalky white spots. Occurs when Pancreas enzymes 'leak' and digest your own fat.",
+        "clinical_relevance": "**Gangrene**: This is 'Necrosis with an Infection'. If your foot dies (Ischemia) and then bacteria start eating the dead meat, you get gangrene. Clinical treatment is immediate **Amputation** to stop the dead chemicals from reaching the heart.",
+        "summary_content": "Necrosis is the body's 'Crime Scene'. By looking at whether the dead tissue is 'Firm', 'Liquid', or 'Cheesy', a pathologist can determine the cause of death—whether it was an arterial blockage, a bacterial infection, or a viral attack.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/NhWE6gAosx0"
+        ],
+        "articles": [],
+        "books": [
+          "Surgical Pathology - Rosai"
+        ],
+        "keywords": [
+          "coagulative",
+          "liquefactive",
+          "caseous",
+          "gangrene",
+          "tuberculosis"
+        ],
+        "synonyms": [
+          "patterns of cell death",
+          "necrotic morphology"
+        ]
+      },
+      {
+        "id": "neoplasia-benign-malignant-foundation",
+        "title": "Neoplasia: New Growth",
+        "summary": " The fundamental rules of 'Tumors'—distinguishing between safe, limited growth and aggressive, life-threatening cancer.",
+        "definition": "Neoplasia ('New Growth') is an abnormal mass of tissue, the growth of which exceeds and is uncoordinated with that of the normal tissues.",
+        "core_concept": "**Clonality**: Every cell in a tumor is a 'clone' of one single, broken 'Founder' cell. **Benign** tumors stay in their 'capsule' like a locked room. **Malignant** tumors (Cancers) have 'Broken the door' and are actively 'eating' the neighbors.",
+        "mechanism": "1. **Differentiation**: Benign cells look like the original tissue. Malignant cells look 'alien' and 'disorganized'.\n2. **Metastasis**: Cancers enter the 'Highways' (lymph and blood) to grow in other organs.\n3. **Invasion**: Cancers release 'Acid' to melt the tissue around them so they can push forward.",
+        "clinical_relevance": "**TNM Staging**: Doctors 'Grade' a tumor to predict the patient's future. **T** (Size of tumor), **N** (Has it reached the lymph nodes?), and **M** (Has it moved to the liver/lungs?). Stage 4 means **M1**—the cancer has 'Colonized' other organs.",
+        "summary_content": "Neoplasia represents a cell that has declared 'Independence' from the body's rules. Understanding whether a growth is 'Benign' or 'Malignant' is the most critical decision in all of clinical medicine, determining whether a patient needs a simple biopsy or aggressive chemotherapy.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/inzv8Qt39rA"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5528917/"
+        ],
+        "books": [
+          "The Biology of Cancer - Robert Weinberg"
+        ],
+        "keywords": [
+          "metastasis",
+          "benign",
+          "malignant",
+          "TNM stage",
+          "biopsy"
+        ],
+        "synonyms": [
+          "tumor pathology",
+          "neoplastic growth basics"
+        ]
+      }
+    ],
+    "Mechanism": [
+      {
+        "id": "mechanism-of-ischemia-reperfusion-injury",
+        "title": "Mechanism of Reperfusion Injury",
+        "summary": "The 'Second Paradox' of heart attacks: how the oxygen that 'saves' a tissue can accidentally 'kill' it with a toxic surge.",
+        "definition": "Ischemia-Reperfusion Injury (IRI) is the tissue damage caused when blood supply returns to tissue after a period of lack of oxygen (ischemia).",
+        "core_concept": "**The Oxygen Tsunami**: When a starved cell suddenly gets oxygen back, its 'hungry' mitochondria go into a frenzy, producing millions of toxic **Free Radicals** (ROS). These 'fireballs' then tear through the already-weakened cell membrane, killing the cell faster than the original starvation did.",
+        "mechanism": "1. **Oxidative Stress**: Massive production of Reactive Oxygen Species (ROS).\n2. **Inflammatory Surge**: White blood cells rush into the 'Saved' area and start firing chemical alarms.\n3. **Calcium Overload**: Free calcium floods into the cell, triggering immediate contraction 'cramps' and death.",
+        "clinical_relevance": "**Therapeutic Hypothermia**: When a patient's heart is 'Restarted' after 10 minutes, doctors often **COOL** the patient's body to 33°C. This 'Slows down' the chemical surge of the Free Radicals, giving the cells a chance to wake up slowly without catching fire.",
+        "summary_content": "Reperfusion injury is a race against time. It shows that 'Restoring flow' is only half the battle; clinical medicine must also manage the 'Chemical Aftershock' that follows the survival of a catastrophic blood clot.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/JcGKDDvk5AQ"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12872059/"
+        ],
+        "books": [
+          "Pathophysiology of Heart Disease - Lilly"
+        ],
+        "keywords": [
+          "ROS",
+          "free radical",
+          "hypothermia",
+          "reperfusion",
+          "mitochondria"
+        ],
+        "synonyms": [
+          "reperfusion damage mechanics",
+          "oxidative shock"
+        ]
+      },
+      {
+        "id": "mechanism-of-metabolic-calcification",
+        "title": "Mechanism of Dystrophic Calcification",
+        "summary": "How 'Dead' tissue in the body turns into 'Stone' as it sucks calcium from the blood.",
+        "definition": "Dystrophic Calcification is the macroscopic deposition of calcium salts in injured, degenerating, or dead tissues, despite normal blood calcium levels.",
+        "core_concept": "**The Magnet of Death**: Dead cells have 'broken' membranes. This allows phosphate to build up. Phosphate 'hates' calcium but is 'attracted' to it, so it literally 'sucks' the calcium out of the blood and builds a 'Stone' inside the dead tissue.",
+        "mechanism": "1. **Initiation**: Damage to cell membranes or mitochondria.\n2. **Nucleation**: Calcium-phosphate crystals start small like grains of sand.\n3. **Propagation**: The 'stone' grows until it is visible on X-ray.\n4. **Difference**: Unlike 'Metastatic' calcification, the patient's blood calcium is **Normal**.",
+        "clinical_relevance": "**Aortic Stenosis**: As heart valves get old and 'injured' from high-pressure blood, they undergo this calcification. A soft, flexible valve turns into a hard, 'gritty' stone that can no longer open, leading to heart failure that clinically requires a valve replacement.",
+        "summary_content": "Dystrophic calcification is the 'Concrete' of pathology. It transforms flexible organic tissue into rigid inorganic stone, proving that even a dead cell can permanently alter the physical 'Architecture' of the heart or lungs.",
+        "images": [],
+        "videos": [],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12928168/"
+        ],
+        "books": [
+          "Robbins Basic Pathology"
+        ],
+        "keywords": [
+          "calcification",
+          "stenosis",
+          "phosphate",
+          "dystrophic",
+          "X-ray"
+        ],
+        "synonyms": [
+          "tissue mineralization mechanics",
+          "dystrophic stone formation"
+        ]
+      },
+      {
+        "id": "haemodynamic-edema-starling-mechanism",
+        "title": "Mechanism of Edema: Starling Failure",
+        "summary": "The mechanical 'Plumbing' failure that causes water to leak into the tissues (swelling).",
+        "definition": "Edema is an accumulation of fluid in the interstitial space, caused by an imbalance in 'Starling Forces' across the capillary wall.",
+        "core_concept": "**The Push vs. The Pull**: Blood pressure 'Pushes' water out. Blood proteins (Albumin) 'Pull' water in. Edema happens when the 'Push' is too strong (Heart Failure) or the 'Pull' is too weak (Liver Failure).",
+        "mechanism": "1. **High Hydrostatic Pressure**: A 'clogged pipe' (heart failure) backs up pressure into the veins.\n2. **Low Oncotic Pressure**: Not enough 'Albumin' (protein) to hold onto the water.\n3. **Capillary Leak**: Inflammation 'punches holes' in the pipes, and everything (water + protein) leaks out.",
+        "clinical_relevance": "**Pitting Edema**: If a doctor presses their thumb into a patient's swollen ankle and the 'dent' stays there for minutes, it's called 'Pitting'. This confirms the fluid is 'Water' (Transudate) and not 'Protein/Cells' (Exudate), pointing directly to a heart or kidney problem.",
+        "summary_content": "Edema is a masterpiece of fluid physics. By measuring where the fluid is and its consistency, clinicians can 'hear' the story of whether the heart is failing to pump, the liver is failing to provide protein, or the kidneys are failing to clear the volume.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/oRDOUv6dEpE"
+        ],
+        "articles": [],
+        "books": [
+          "Guyton and Hall Textbook of Medical Physiology"
+        ],
+        "keywords": [
+          "Starling forces",
+          "albumin",
+          "hydrostatic",
+          "oncotic",
+          "pitting"
+        ],
+        "synonyms": [
+          "tissue swelling mechanics",
+          "fluid imbalance pathology"
+        ]
+      },
+      {
+        "id": "mechanism-of-thrombosis-virchow-triad",
+        "title": "Mechanism of Thrombosis: Virchow’s Triad",
+        "summary": " The three 'Bad Ingredients' that combine to turn your liquid blood into a life-threatening 'Cork' (Thrombosis).",
+        "definition": "Thrombosis is the formation of a blood clot inside a blood vessel, obstructing the flow of blood through the circulatory system.",
+        "core_concept": "**The Perfect Storm**: Rudolf Virchow discovered that blood clots don't just 'happen'. You need at least one of three things: 1. A broken pipe (injury), 2. Stagnant 'un-moving' blood, or 3. 'Sticky' (hypercoagulable) blood chemistry.",
+        "mechanism": "1. **Stasis**: On a long flight, your blood 'puddles' in your legs. Un-moving blood always starts to clot.\n2. **Endothelial Injury**: Smoking or high pressure 'scratches' the inner lining of the artery.\n3. **Hypercoagulability**: Birth control or cancer makes the blood 'chemically thicker'.",
+        "clinical_relevance": "**DVT and PE**: A clot in the leg (DVT) isn't fatal. The danger is when it 'breaks off'. Because the 'pipes' (veins) get BIGGER as they go toward the heart and then SMALLER when they reach the lungs, the clot eventually 'corks' the lung artery (**Pulmonary Embolism**), causing instant death.",
+        "summary_content": "Thrombosis is a 'Logistical' failure of the blood. By understanding Virchow's Triad, clinicians can predict who is at risk and use 'Blood Thinners' to chemically 'un-stick' the system before a fatal clot can form.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/2vVqBjk-oqQ"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6521235/"
+        ],
+        "books": [
+          "The Hemostasis and Thrombosis - Colman"
+        ],
+        "keywords": [
+          "Virchow",
+          "stasis",
+          "DVT",
+          "embolism",
+          "hypercoagulable"
+        ],
+        "synonyms": [
+          "blood clot formation mechanics",
+          "Virchows triad pathology"
+        ]
+      }
+    ],
+    "Regulation": [
+      {
+        "id": "regulation-of-blood-clotting-inhibitors",
+        "title": "Regulation of the Clotting Balance",
+        "summary": "How the body 'cleans up' a clot once the wound is healed to prevent it from blocking the whole vessel.",
+        "definition": "Fibrinolysis and Natural Anticoagulants are the regulatory systems that prevent clotting from spreading beyond the site of injury.",
+        "core_concept": "**The 'Off' Switch**: For every 'domino' that starts a clot, there is a 'Safety domino' (like **Antithrombin**) that tries to stop it. The blood is in a constant, high-stakes 'Tug of War' between Clotting and Cleaning.",
+        "mechanism": "1. **Antithrombin III**: A chemical 'handcuff' that snaps onto Thrombin and makes it useless.\n2. **Protein C and S**: Specialized 'scissors' that navigate the blood and 'cut up' the active clotting factors.\n3. **Plasmin**: The 'Industrial Shredder'. It physically 'chews' through the solidified Fibrin net to dissolve the clot and restore flow.",
+        "clinical_relevance": "**TPA (The Clot Buster)**: If a patient has a stroke, every minute counts. We give a massive dose of synthetic **TPA** (Tissue Plasminogen Activator). This 'Super-charges' the Plasmin regulator, dissolving the clot in the brain in minutes and potentially 'curing' the stroke in real-time.",
+        "summary_content": "Hemostasis is a state of 'Dynamic Inhibition'. The blood doesn't 'want' to be liquid; it is *forced* to be liquid by a massive, non-stop regulatory system of inhibitors that constantly 'neutralize' the natural urge of proteins to clump.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/buqYpkR5hKc"
+        ],
+        "articles": [],
+        "books": [
+          "Hoffman's Hematology"
+        ],
+        "keywords": [
+          "antithrombin",
+          "plasmin",
+          "TPA",
+          "fibrinolysis",
+          "thrombus"
+        ],
+        "synonyms": [
+          "clotting regulation",
+          "anticoagulant systems"
+        ]
+      },
+      {
+        "id": "oncogene-vs-tumor-suppressor-regulation",
+        "title": "Regulation of Growth: Gas and Brakes",
+        "summary": " The genetic 'Balance of Power' that controls cell division through the interaction of 'Growth-Promoters' and 'Tumor-Suppresors'.",
+        "definition": "Oncogenes and Tumor Suppressors are the regulatory genes that either 'speed up' or 'slow down' the cell cycle in response to tissue needs.",
+        "core_concept": "**The Car Analogy**: **Proto-oncogenes** are the 'Gas Pedal'. In cancer, they get 'Stuck' (Oncogene). **Tumor Suppressors** are the 'Brakes'. In cancer, the brakes are for 'Cut'. A cell with a stuck gas pedal and no brakes is a runaway cancer train.",
+        "mechanism": "1. **The 'Gas' (RAS)**: Sends a 'Go' signal to the nucleus. Once mutated, it fires even if the body doesn't need new cells.\n2. **The 'Brake' (Rb)**: Physically 'Handcuffs' the proteins needed for division. It only lets go if the cell is healthy and verified.",
+        "clinical_relevance": "**Retinoblastoma**: A clinical 'White Pupil' in babies. These children are born with only one 'Brake' (Rb) in their eyes. Because they have no 'backup brake', it only takes one unlucky hit to trigger a massive, blinding tumor in the infant's eye.",
+        "summary_content": "Tumor regulation is a game of 'Redundancy'. The body has multiple different 'Brakes' (like p53, Rb, and APC). It is only when all of these regulatory 'Failsafes' are systematically destroyed by mutation that a cell achieves the 'Malignant' state.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/9j6BpanhpKY"
+        ],
+        "articles": [],
+        "books": [
+          "The Biology of Cancer - Robert Weinberg"
+        ],
+        "keywords": [
+          "oncogene",
+          "tumor suppressor",
+          "Rb gene",
+          "Ras",
+          "two-hit hypothesis"
+        ],
+        "synonyms": [
+          "growth gene regulation",
+          "cancer genetic balance"
+        ]
+      },
+      {
+        "id": "hypoxia-inducible-factor-regulation-path",
+        "title": "Regulation via HIF-1: sensing Low Oxygen",
+        "summary": "How every cell in the body 'measures' oxygen and triggers a structural cleanup when levels drop too low.",
+        "definition": "HIF-1 (Hypoxia-Inducible Factor) is a 'Master Switch' transcription factor that is constantly produced and destroyed, acting as a real-time oxygen sensor.",
+        "core_concept": "**Produced to be Buried**: The cell makes HIF-1 non-stop. If oxygen is present, an enzyme (PHD) 'identifies' the HIF and immediately sends it to the 'Shredder'. It only 'survives' to reach the nucleus and activate survival genes if there is NO oxygen.",
+        "mechanism": "1. **Oxygen present**: HIF is destroyed. Cell runs normal 'High-energy' mode.\n2. **Hypoxia**: HIF survives and travels to the DNA.\n3. **The Response**: HIF turns on **EPO** (to make more blood) and **VEGF** (to grow more pipes/vessels).",
+        "clinical_relevance": "**The 'Cheat' for High Altitude**: Why do Olympic runners train in the mountains? The low oxygen in the air keeps their HIF-1 alive. This triggers their body to 'Regulate' and make an extra few liters of blood. When they come back to 'Sea Level', their 'Thick blood' can carry 20% more oxygen than their competitors.",
+        "summary_content": "HIF-1 is the cell's 'Life Support' regulator. It allows our tissues to 'Adapt' to physical stress by physically rebuilding the body's infrastructure—growing more blood vessels and maximizing glucose fuel—to survive a low-oxygen environment.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/BYGPkRFvzOc"
+        ],
+        "articles": [],
+        "books": [
+          "Hypoxia - Molecular Mechanisms and Clinical Applications"
+        ],
+        "keywords": [
+          "HIF-1",
+          "hypoxia",
+          "VEGF",
+          "EPO",
+          "adaptation"
+        ],
+        "synonyms": [
+          "oxygen sensing regulation",
+          "HIF pathway"
+        ]
+      },
+      {
+        "id": "regulation-of-acid-base-metabolic-compensation",
+        "title": "Regulation of Acid-Base Compensation",
+        "summary": "The 'Second Gear' of recovery: how the kidneys 'fix' a lung problem and vice-versa to keep you alive.",
+        "definition": "Metabolic and Respiratory compensation is the physiological process where one organ system (kidney or lung) adjusts its activity to 'mask' a failure in the other system.",
+        "core_concept": "**Two Ends of the Teeter-Totter**: If your Lungs are sick (high CO2 acid), your Kidneys sense the acid and start saving 'Bicarbonate' (Base) to neutralize it. This doesn't 'cure' the lungs, but it keeps the pH safe for the heart.",
+        "mechanism": "1. **Respiratory Failure**: CO2 rises. **Kidney responds** in 2-3 days by saving base.\n2. **Metabolic Failure**: Heart/Kidney makes acid. **Lungs respond** in seconds by hyperventilating to 'blow off' CO2 acid.",
+        "clinical_relevance": "**Kussmaul Breathing**: In diabetic 'Ketoacidosis', the body is full of keto-acid. The lungs 'Regulate' with a very specific, deep, gasping breath (Kussmaul). To the clinician, this sound is a 100% confirmation that the blood is 'on fire' with acid and the lungs are desperately trying to 'exhaust' the smoke.",
+        "summary_content": "Acid-base regulation is all about 'Balance'. By leveraging the differing speeds of the lungs (seconds) and kidneys (days), the body ensures that a failure in one 'Plumbing' system doesn't lead to a total crash of the blood's delicate chemical environment.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/_KNAKKNbq20"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6302426/"
+        ],
+        "books": [
+          "Clinical Physiology of Acid-Base and Electrolyte Disorders"
+        ],
+        "keywords": [
+          "compensation",
+          "bicarbonate",
+          "CO2",
+          "pH",
+          "Kussmaul"
+        ],
+        "synonyms": [
+          "metabolic compensation",
+          "respiratory adjustment regulation"
+        ]
+      }
+    ],
+    "Clinical": [
+      {
+        "id": "pathology-of-myocardial-infarction-stages",
+        "title": "Myocardial Infarction: The 14-Day Clock",
+        "summary": "The clinical timeline of a heart attack: how heart muscle turns from 'Red' to 'Yellow' to 'Scar' over two weeks.",
+        "definition": "Myocardial Infarction (MI) is the irreversible death of heart muscle second to prolonged ischemia.",
+        "core_concept": "**The Danger Zones**: The 'Risk' changes every day. Day 1 is dangerous for 'Electricity' (arrhythmia). Day 4 is dangerous for 'Structure' (the heart wall becomes soft as 'mush' and can burst). Month 2 is dangerous for 'Pumping' (heart failure due to scar tissue).",
+        "mechanism": "1. **0-24 Hours**: Only visible under a microscope. 'Contraction bands'.\n2. **1-3 Days**: Tissue becomes yellow and soft as white blood cells arrive.\n3. **10 Days**: The most fragile point. The tissue is 'Granulation' (like a raw scab).\n4. **2 Months**: A white, firm scar (Collagen) fills the hole.",
+        "clinical_relevance": "**Dressler Syndrome**: Weeks after the heart attack, the immune system 'remembers' the damage and accidentally attacks the 'Bag' around the heart (Pericardium). This is a clinical 'Regulatory' failure that causes recurring chest pain even after the heart is healed.",
+        "summary_content": "A heart attack isn't just one moment; it is a 2-month-long anatomical event. Knowing whether the patient is on 'Day 3' or 'Day 10' determines whether a clinician is watching for a fatal rhythm, a heart-wall rupture, or long-term heart failure.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/T_b9U5gn_Zk"
+        ],
+        "articles": [],
+        "books": [
+          "Pathologic Basis of Disease - Robbins"
+        ],
+        "keywords": [
+          "ischemia",
+          "scar",
+          "arrhythmia",
+          "troponin",
+          "granulation"
+        ],
+        "synonyms": [
+          "MI progression",
+          "heart attack pathology stages"
+        ]
+      },
+      {
+        "id": "chronic-inflammation-granuloma-clinical",
+        "title": "Chronic Inflammation: The Granuloma",
+        "summary": " The body's 'Biological Prison'—what happens when the immune system can't kill a germ and decides to wall it off forever.",
+        "definition": "Granulomatous inflammation is a distinctive pattern of chronic inflammation characterized by aggregates of 'Activated' macrophages (Epithelioid cells) and T-cells.",
+        "core_concept": "**Frustrated Phagocytosis**: If a macrophage eats a bacteria (like TB) but can't digest it, it 'Screams' for help. Thousands of other cells arrive and 'Lock arms', creating a physical cage (Granuloma) to trap the invader in the center.",
+        "mechanism": "1. **Epithelioid Cells**: Macrophages that have turned into 'Shield' cells.\n2. **Giant Cells**: Multiple macrophages fused into one 'Super-destroyer'.\n3. **Caseous Necrosis**: The 'dead center' of the cage, looking like dry cheese.",
+        "clinical_relevance": "**Tuberculosis (TB)**: You can have a TB granuloma in your lung for 50 years and be healthy. But if you take a drug that 'Breaks' the cage (like a TNF-inhibitor for arthritis), the 'Prison' doors open, and the TB escapes to infect the entire body. This is a catastrophic clinical 'Regulatory' collapse.",
+        "summary_content": "A granuloma is a 'Tie' in the war between germ and host. It represents a persistent, non-stop regulatory effort by the immune system to maintain a 'Biological Quarantine' for invaders that are too tough to kill.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/LArxUakFsFs"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/40323325"
+        ],
+        "books": [
+          "General Pathology - Walter & Israel"
+        ],
+        "keywords": [
+          "granuloma",
+          "macrophage",
+          "tuberculosis",
+          "giant cell",
+          "necrosis"
+        ],
+        "synonyms": [
+          "chronic walled-off inflammation",
+          "granulomatous pathology"
+        ]
+      },
+      {
+        "id": "asbestos-mesothelioma-occupational-path",
+        "title": "Occupational Pathology: Asbestos and Fibrosis",
+        "summary": "How tiny, indestructible mineral 'needles' penetrate the lungs and trigger a 40-year fire that ends in rare cancer.",
+        "definition": "Asbestosis and Mesothelioma are respiratory diseases caused by the inhalation of asbestos fibers, triggering chronic inflammation and neoplasia.",
+        "core_concept": "**Indestructible Needles**: Asbestos is a 'Mineral'. Macrophages can't digest it. They try to eat the needle, they die, they release acid. New macrophages arrive and do the same. This creates a 'Cycle of Fire' that lasts for decades, eventually scarring the entire lung.",
+        "mechanism": "1. **Ferruginous Bodies**: Tiny asbestos needles covered in a coat of iron and protein.\n2. **Pleural Plaques**: Hard, calcified 'armor' that grows on the lining of the lungs.\n3. **Malignancy**: Chronic irritation eventually breaks the p53 'Gaurdian' in the lung lining, causing **Mesothelioma**.",
+        "clinical_relevance": "**The Latency Period**: Occupational pathology is 'Slow'. A worker might breathe asbestos at age 20, but the clinical cancer doesn't appear until age 60. This 'Long Fire' demonstrates the extreme danger of persistent, non-resolving inflammation in delicate tissues like the lung.",
+        "summary_content": "Occupational pathology shows the limit of 'Biological Defense'. Our bodies were designed to fight bacteria (which can be digested) but are defenseless against 'Inorganic' invaders like mineral fibers or coal dust, which trigger a self-destructive, permanent inflammatory state.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/9p3UVhk3TWU"
+        ],
+        "articles": [],
+        "books": [
+          "Occupational and Environmental Health - Levy"
+        ],
+        "keywords": [
+          "asbestos",
+          "mesothelioma",
+          "fibrosis",
+          "pleura",
+          "macrophage"
+        ],
+        "synonyms": [
+          "asbestos-related lung disease",
+          "mineral-induced fibrosis"
+        ]
+      },
+      {
+        "id": "pathology-of-liver-cirrhosis-portal-htn",
+        "title": "Cirrhosis: Structural Heart of the Liver",
+        "summary": "The final common pathway of liver injury: how soft, functional tissue is replaced by hard, 'bridge' scars.",
+        "definition": "Cirrhosis is a late-stage liver disease in which healthy liver tissue is replaced with scar tissue and the liver is permanently damaged.",
+        "core_concept": "**Regenerative Nodules**: The liver *tries* to grow back, but it is 'Walled in' by scars. Imagine trying to grow a garden in a concrete parking lot. The result is 'Bumpy' (Nodular) liver that can no longer filter blood properly.",
+        "mechanism": "1. **Stellate Cell Activation**: These cells go 'Crazy' and start pumping out massive amounts of **Collagen** (Scar).\n2. **Portal Hypertension**: Blood from the gut can't 'squeeze' through the hard, scarred liver. The pressure builds up, causing veins in the stomach and esophagus to swell until they burst.",
+        "clinical_relevance": "**The Variceal Bleed**: Portal hypertension is the #1 killer in cirrhosis. When a patient 'Vomits Blood' (Hematemesis), it is usually because a high-pressure vein in their esophagus has 'Popped'. This is a clinical 'Plumbing' disaster that requires instant surgical 'Tying off' of the burst pipe.",
+        "summary_content": "Cirrhosis is the 'End of the Road' for the liver. Whether the cause is Alcohol, Virus, or Fat, the anatomical result is the same: a functional chemical factory is transformed into a hard, non-porous rock that creates a fatal bottleneck in the body's circulation.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/PGB6dN1KlwQ"
+        ],
+        "articles": [],
+        "books": [
+          "Zakim and Boyer's Hepatology"
+        ],
+        "keywords": [
+          "cirrhosis",
+          "collagen",
+          "portal hypertension",
+          "varices",
+          "nodule"
+        ],
+        "synonyms": [
+          "liver scarring",
+          "end-stage hepatopathy"
+        ]
+      }
+    ]
+  }
+}

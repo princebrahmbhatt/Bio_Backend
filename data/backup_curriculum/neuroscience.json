@@ -1,0 +1,493 @@
+{
+  "version": "2.0",
+  "category": "Neuroscience",
+  "levels": {
+    "Foundation": [
+      {
+        "id": "neuron-anatomy-foundation-neuro",
+        "title": "Neuron Structure and Glial Cells",
+        "summary": " The specialized cellular components of the nervous system and their supporting structures.",
+        "definition": "A neuron is an electrically excitable cell that communicates with other cells via specialized connections called synapses. It is the fundamental unit of the nervous system.",
+        "core_concept": "**Polarity**: Neurons are 'one-way' cells. They receive information at the **Dendrites**, process it in the **Cell Body (Soma)**, and send it out via the **Axon**. This structure allows for directed flow of information through the brain.",
+        "mechanism": "1. **Dendrites**: Tree-like branches that catch signals from other neurons.\n2. **Axon Hillock**: The 'Decision Center' where the neuron 'decides' whether to fire.\n3. **Myelin Sheath**: Fatty insulation made by **Glial cells** (Oligodendrocytes in the brain, Schwann cells in nerves) that increases signal speed.\n4. **Nodes of Ranvier**: Gaps in the myelin where the signal 'recharges'.",
+        "clinical_relevance": "**Multiple Sclerosis (MS)**: An autoimmune disease where the body's immune system mistakenly attacks the Myelin Sheath. Without this 'insulation', the electrical signals leak and slow down, leading to vision loss, muscle weakness, and movement problems.",
+        "summary_content": "The brain is more than just neurons; it is a complex ecosystem of electrical 'wires' (neurons) and 'support staff' (glial cells). Proper structural integrity is essential for the lightning-fast communication required for thought and action.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/qOmmqu6_g3s"
+        ],
+        "articles": [],
+        "books": [
+          "Principles of Neural Science - Kandel"
+        ],
+        "keywords": [
+          "axon",
+          "dendrite",
+          "myelin",
+          "glia",
+          "synapse"
+        ],
+        "synonyms": [
+          "nerve cell structure",
+          "neuronal morphology"
+        ]
+      },
+      {
+        "id": "cns-pns-organization-foundation",
+        "title": "CNS and PNS: Global Organization",
+        "summary": "The division of the nervous system into the central command and the secondary peripheral networks.",
+        "definition": "The Central Nervous System (CNS) consists of the brain and spinal cord, while the Peripheral Nervous System (PNS) connects the CNS to the limbs and organs.",
+        "core_concept": "**Total Connectivity**: The CNS is the 'Computer'; the PNS is the 'Wires'. Information travels from the body (Sensory/Afferent) to the brain, and commands travel from the brain back to the body (Motor/Efferent).",
+        "mechanism": "1. **Brain**: High-level processing and integration.\n2. **Spinal Cord**: Rapid reflex processing and the 'main cable' for communication.\n3. **Somatic PNS**: Controls voluntary movements (Skeletal muscles).\n4. **Autonomic PNS**: Controls involuntary functions like heart rate and digestion (Sympathetic vs. Parasympathetic).",
+        "clinical_relevance": "**Spinal Cord Injury (SCI)**: Damage to the spinal cord effectively 'severs' the PNS from the CNS. Because the brain can no longer send signals past the break, the patient experiences paralysis below the level of the injury, even if the legs themselves are perfectly healthy.",
+        "summary_content": "The organization of the nervous system ensures that the brain stays informed about every inch of the body while maintaining total control over movement and internal homeostasis through the somatic and autonomic divisions.",
+        "images": [],
+        "videos": [],
+        "articles": [],
+        "books": [
+          "The Human Brain Book - Rita Carter"
+        ],
+        "keywords": [
+          "CNS",
+          "PNS",
+          "afferent",
+          "efferent",
+          "spinal cord"
+        ],
+        "synonyms": [
+          "nervous system anatomy",
+          "neuroanatomy levels"
+        ]
+      },
+      {
+        "id": "brain-anatomy-lobes-foundation",
+        "title": "Gross Anatomy: The Four Lobes",
+        "summary": "The functional geography of the cerebral cortex and the specialized duties of each region.",
+        "definition": "The cerebral cortex is the outer layer of the brain, divided into four lobes—Frontal, Parietal, Temporal, and Occipital—each responsible for distinct types of processing.",
+        "core_concept": "**Localization of Function**: The brain is not a 'generic' sponge; different parts do different things. If you lose one lobe, you lose a specific set of abilities (e.g., vision) while potentially keeping others (e.g., language).",
+        "mechanism": "1. **Frontal Lobe**: Personalities, logic, and the 'Motor' commands.\n2. **Parietal Lobe**: Processing touch, mapping 'where' things are in space.\n3. **Temporal Lobe**: Hearing and Memory (contains the Hippocampus).\n4. **Occipital Lobe**: Dedicated almost entirely to processing vision.",
+        "clinical_relevance": "**Stroke and Localization**: If a patient is suddenly 'Blind' but their eyes work perfectly, a clinical MRI often reveals a stroke in the **Occipital Lobe**. If they can't speak, the stroke is likely in a specific spot in the **Frontal Lobe** (Broca's area).",
+        "summary_content": "The architecture of the cortex allows for 'Parallel Processing'. While you look at a car (Occipital), you can hear it (Temporal) and decide to step back (Frontal), with all areas working in synchronized harmony.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/f/f1/Polychaeta_anatomy_en.svg"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/ADAOsuaOSCk"
+        ],
+        "articles": [],
+        "books": [
+          "The Man Who Mistook His Wife for a Hat - Oliver Sacks"
+        ],
+        "keywords": [
+          "frontal",
+          "parietal",
+          "occipital",
+          "temporal",
+          "cortex"
+        ],
+        "synonyms": [
+          "cerebral lobes",
+          "brain regions"
+        ]
+      },
+      {
+        "id": "blood-brain-barrier-foundation-neuro",
+        "title": "The Blood-Brain Barrier (BBB)",
+        "summary": "The specialized biological 'security gate' that protects the brain from toxins in the blood.",
+        "definition": "The Blood-Brain Barrier is a highly selective semipermeable border that prevents solutes in the circulating blood from non-selectively crossing into the central nervous system.",
+        "core_concept": "**Extreme Selectivity**: The brain is very fragile. Simple things like 'salt' or 'sugar' fluctuations that the body handles easily would kill neurons. The BBB ensures the brain's environment is stay perfectly constant (Homeostasis).",
+        "mechanism": "1. **Tight Junctions**: The cells in brain blood vessels are 'glued' together so tightly that nothing can leak between them.\n2. **Astrocytes**: These glial cells wrap their 'feet' around the vessels, providing a second layer of physical and chemical protection.\n3. **Permeability**: Only tiny, fat-soluble things (like oxygen, alcohol, or some drugs) can pass freely.",
+        "clinical_relevance": "**Meningitis and Drug Choice**: When the brain gets an infection (Meningitis), it is hard to treat because most clinical antibiotics are 'Blocked' by the BBB. Doctors must choose specific 'BBB-penetrating' drugs like Ceftriaxone to reach the site of the infection.",
+        "summary_content": "The BBB is the brain's personalized immune system. It keeps the 'Bad Guys' (toxins, bacteria) out, but it also creates a major clinical hurdle when we try to get 'The Good Guys' (medicine) in to treat brain diseases.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/QjJT87nY1WI"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41707280"
+        ],
+        "books": [
+          "Fundamentals of Neurology - Mumenthaler"
+        ],
+        "keywords": [
+          "tight junction",
+          "astrocyte",
+          "neurovascular unit",
+          "meningitis",
+          "homeostasis"
+        ],
+        "synonyms": [
+          "BBB mechanism",
+          "neuro-vascular security"
+        ]
+      }
+    ],
+    "Mechanism": [
+      {
+        "id": "action-potential-propagation-mechanism",
+        "title": "Mechanism of the Action Potential",
+        "summary": " The rapid electrical 'Fire' that travels down an axon to deliver a message.",
+        "definition": "An action potential is a rapid sequence of changes in the voltage across a membrane, occurring in response to a stimulus above a specific 'threshold'.",
+        "core_concept": "**All-or-None Principle**: A neuron doesn't fire a 'weak' or 'strong' signal. It either fires at 100% or not at all. Information in the brain is encoded by the 'Frequency' (how many fires per second), not the size of the fire.",
+        "mechanism": "1. **Resting State**: The cell is 'negative' (-70mV) inside (The Battery).\n2. **Depolarization**: Sodium (Na+) channels snap open; positive ions rush in. The voltage shoots UP.\n3. **Repolarization**: Sodium channels close; Potassium (K+) channels open, and positive ions rush OUT. The voltage falls back DOWN.\n4. **Hyperpolarization**: The cell briefly becomes 'too negative' (the Refractory period), preventing the signal from traveling backward.",
+        "clinical_relevance": "**Lidocaine (Local Anesthesia)**: How does numbing medicine work? Lidocaine physically 'plugs' the Sodium channels. The signal for 'Pain' tries to fire, but the Sodium can't get in, so the action potential never starts—and the brain never feels the pain.",
+        "summary_content": "The action potential is a molecular wave. By perfectly alternating the flow of Sodium and Potassium, the neuron can 'reset' its electricity in milliseconds, allowing it to fire hundreds of times per second to communicate complex thoughts.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/MZz4OUOyFvg"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11035070/"
+        ],
+        "books": [
+          "Neuroscience - Purves"
+        ],
+        "keywords": [
+          "depolarization",
+          "repolarization",
+          "threshold",
+          "sodium channel",
+          "potassium channel"
+        ],
+        "synonyms": [
+          "nerve impulse mechanics",
+          "neuronal firing"
+        ]
+      },
+      {
+        "id": "synaptic-transmission-neurotransmitter-mechanism",
+        "title": "Mechanism of Synaptic Transmission",
+        "summary": "How a signal crosses the gap between neurons using a chemical 'relay' system.",
+        "definition": "Chemical synaptic transmission is the process by which a neuron communicates with a target cell by releasing chemicals called neurotransmitters into the synaptic cleft.",
+        "core_concept": "**Electrical to Chemical to Electrical**: The signal is an electrical wave down the axon, a chemical cloud in the gap (Synapse), and an electrical wave again in the next neuron. This 'Chemical step' is where the brain does its 'thinking' and 'filtering'.",
+        "mechanism": "1. **Calcium Entry**: The electrical pulse arrives at the axon tip and opens Calcium channels.\n2. **Exocytosis**: Calcium triggers the release of 'bubbles' (**Vesicles**) containing Neurotransmitters (like Dopamine or Glutamate).\n3. **Binding**: The chemical floats across the gap and binds to a receptor on the next neuron.\n4. **Clearing**: To stop the signal, the chemical is either broken down by enzymes or 'vacuumed' back up by the first cell (**Reuptake**).",
+        "clinical_relevance": "**SSRIs (Antidepressants)**: Drugs like Prozac block the 'Reuptake' of Serotonin. This keeps the chemical 'Happy' signal sitting in the synapse longer, allowing it to bind to receptors repeatedly and improve the patient's mood over several weeks.",
+        "summary_content": "The synapse is the most important part of the brain. It is not just a connector; it is a 'Volume Control'. By changing how much chemical is released or how many receptors are waiting, the brain 'learns'—a process called Synaptic Plasticity.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/OGTMvG7fN-M"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/38706265"
+        ],
+        "books": [
+          "The Synapse - Morgan & Pickard"
+        ],
+        "keywords": [
+          "neurotransmitter",
+          "vesicle",
+          "reuptake",
+          "calcium",
+          "synaptic cleft"
+        ],
+        "synonyms": [
+          "neurotransmission",
+          "chemical synapse relay"
+        ]
+      },
+      {
+        "id": "reflex-arc-mechanism-spinal",
+        "title": "The Reflex Arc: Instant Action",
+        "summary": "The 'hard-wired' circuit that bypasses the brain to save you from immediate danger.",
+        "definition": "A reflex arc is a neural pathway that controls an action reflex. In higher animals, most sensory neurons do not pass directly into the brain, but synapse in the spinal cord.",
+        "core_concept": "**Speed over Thought**: If you touch a hot stove, waiting for the signal to reach your brain, being processed, and then being sent back would take too long (too much damage). The reflex arc 'shortcuts' this by making the decision in the spinal cord.",
+        "mechanism": "1. **Sensor**: Heat/Pain triggers a sensory neuron in your hand.\n2. **Spinal Cord**: The signal enters the cord and immediately hits an 'Interneuron'.\n3. **Motor Output**: That interneuron instantly triggers the 'Pull Away' muscle.\n4. **Delayed Brain Signal**: *Only then* is a signal sent up to the brain to say 'Ouch, that hurt'.",
+        "clinical_relevance": "**Deep Tendon Reflexes (The Hammer Test)**: When a doctor taps your knee, they are testing this 'hard-wiring'. If the reflex is missing, it tells them the localized nerves are broken. If it's hyper-active (too much kick), it tells them the *brain's* ability to normally 'quiet' these reflexes is broken.",
+        "summary_content": "The reflex arc is the body's 'Emergency Response' system. It is a primitive, robust mechanism that ensures the fastest possible physical reaction to save life and limb, proving that the spinal cord has a 'mind' of its own for survival.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/bY0oQnflmog"
+        ],
+        "articles": [],
+        "books": [
+          "Guyton and Hall Textbook of Medical Physiology"
+        ],
+        "keywords": [
+          "interneuron",
+          "spinal reflex",
+          "patellar",
+          "sensory",
+          "motor"
+        ],
+        "synonyms": [
+          "spinal reflex mechanics",
+          "automatic nerve loop"
+        ]
+      },
+      {
+        "id": "long-term-potentiation-memory-mechanism",
+        "title": "Long-Term Potentiation (LTP): Cellular Memory",
+        "summary": "How repeated activity 'strong-arms' a synapse into becoming more efficient, forming the basis of all learning.",
+        "definition": "Long-Term Potentiation (LTP) is a persistent strengthening of synapses based on recent patterns of activity. These are patterns of synaptic activity that produce a long-lasting increase in signal transmission.",
+        "core_concept": "**'Neurons that fire together, wire together'**: When you practice a skill (like piano), you fire the same neurons repeatedly. This trigger a physical change: the receiving neuron adds *more* receptors to the synapse so it can hear the signal better next time.",
+        "mechanism": "1. **Magnesium Block**: Normally, the 'Memory Receptor' (**NMDA**) is blocked by a Magnesium 'cork'.\n2. **High Frequency Fire**: Repeated pulses knock the 'cork' out.\n3. **Calcium Entry**: Calcium enters and tells the cell: 'This is important! Build more receptors (AMPA)'.\n4. **Result**: The next day, even a small signal triggers a big response. A memory is formed.",
+        "clinical_relevance": "**Alzheimer’s Disease**: In Alzheimer's, toxic proteins (Amyloid) physically interfere with and 'short-circuit' this LTP process. Synapses lose their ability to strengthen, which is why the first symptom is the inability to form 'New' memories while old ones remain intact.",
+        "summary_content": "LTP is the 'Sculptor' of the brain. It is the molecular reason why practice makes perfect. It allows the brain to physically rewire its own connections to favor the signals that we use most often.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/uVQXZudZd5s"
+        ],
+        "articles": [],
+        "books": [
+          "In Search of Memory - Eric Kandel"
+        ],
+        "keywords": [
+          "NMDA",
+          "AMPA",
+          "plasticity",
+          "calcium",
+          "hippocampus"
+        ],
+        "synonyms": [
+          "synaptic plasticity",
+          "memory formation mechanics"
+        ]
+      }
+    ],
+    "Regulation": [
+      {
+        "id": "neuro-regulation-dopamine-reward",
+        "title": "Regulation via the Reward Pathway: Dopamine",
+        "summary": " The motivational circuit that regulates our desire for food, water, social interaction, and (accidentally) addiction.",
+        "definition": "The Mesolimbic Reward Pathway is a regulatory circuit in the brain that uses **Dopamine** to signal survival-success and drive future behavior.",
+        "core_concept": "**Prediction Error**: Dopamine isn't just about 'Pleasure'. It is about 'Better than expected'. It spikes when you find a surprise reward, effectively 'tagging' the place and behavior so the brain will want to do it again.",
+        "mechanism": "1. **VTA (The Source)**: Produces the dopamine.\n2. **Nucleus Accumbens (The Target)**: Receives the signal and triggers the 'Wanting' feeling.\n3. **Prefrontal Cortex**: Regulates the desire by providing logic ('I want that cake, but I am on a diet').",
+        "clinical_relevance": "**Addiction**: Drugs like Cocaine or Meth 'hijack' this regulator. They force a dopamine spike 10x higher than any natural food or sex. The brain's regulatory system 'breaks', and the person eventually loses the ability to feel pleasure from anything except the drug.",
+        "summary_content": "Dopamine is the brain's internal currency for 'Value'. By regulating our motivation through this pathway, the brain ensures we prioritize the things that have biologically 'paid off' in the past.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/YzCYuKX6zp8"
+        ],
+        "articles": [],
+        "books": [
+          "The Molecule of More - Daniel Lieberman"
+        ],
+        "keywords": [
+          "dopamine",
+          "VTA",
+          "nucleus accumbens",
+          "addiction",
+          "motivation"
+        ],
+        "synonyms": [
+          "brain reward system",
+          "dopaminergic regulation"
+        ]
+      },
+      {
+        "id": "regulation-circadian-rhythm-melatonin",
+        "title": "Regulation of Sleep: The Circadian Clock",
+        "summary": "The master internal biological clock that coordinates your body's energy levels with the 24-hour cycle of light and dark.",
+        "definition": "Circadian rhythms are physical, mental, and behavioral changes that follow a 24-hour cycle, primarily regulated by the **SCN** (Suprachiasmatic Nucleus) in the brain.",
+        "core_concept": "**Light as a Switch**: Specialized cells in your eyes detect 'Blue light'. This signal travels to the SCN, which tells the **Pineal Gland** to *Stop* making Melatonin. When light fades, the system turns 'ON', signaling the body it's time to sleep.",
+        "mechanism": "1. **SCN**: The 'Master Clock' located in the Hypothalamus.\n2. **Melatonin**: The 'Darkness Hormone' released by the Pineal gland.\n3. **Body Temp/Cortisol**: The clock also regulates when your temperature drops (night) and when your cortisol surges (morning).",
+        "clinical_relevance": "**Blue Light and Modern Insomnia**: Phone and computer screens emit the exact frequency of light that 'tricks' the SCN into thinking it is noon. This prevents the regulation of melatonin, making it clinically impossible for the brain to transition into deep, restorative sleep.",
+        "summary_content": "The circadian rhythm is a life-long regulatory cycle. It coordinates everything from your hunger to your heart rate. Its disruption (through jet lag or shift work) is linked to serious long-term health clinical outcomes, including depression and cancer.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/fNlp0UMqUtM"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9868742/"
+        ],
+        "books": [
+          "Why We Sleep - Matthew Walker"
+        ],
+        "keywords": [
+          "SCN",
+          "melatonin",
+          "pineal gland",
+          "blue light",
+          "suprachiasmatic"
+        ],
+        "synonyms": [
+          "biological clock",
+          "sleep-wake regulation"
+        ]
+      },
+      {
+        "id": "hypothalamus-thermal-regulation-neuro",
+        "title": "Regulation of Body Temperature",
+        "summary": " The brain's 'Internal Thermostat' that maintains a constant 37°C using a complex negative feedback loop.",
+        "definition": "Thermoregulation is the ability of an organism to keep its body temperature within certain boundaries (homeostasis), even when the surrounding temperature is very different.",
+        "core_concept": "**The Set Point**: The **Preoptic Area** of the Hypothalamus has a 'Target' temperature (37°C). If blood arriving from the body is too warm or too cold, the brain triggers a corrective 'correction' (shivering or sweating).",
+        "mechanism": "1. **Hyperthermia (Too Hot)**: Triggered by sensors in skin/blood. Response: **Vasodilation** (flushing) and sweating to dump heat.\n2. **Hypothermia (Too Cold)**: Response: **Vasoconstriction** (keeping blood in the core) and **Shivering** (muscle friction to make heat).",
+        "clinical_relevance": "**The Purpose of Fever**: When you have an infection, immune chemicals (pyrogens) travel to the brain and 'Reset the Thermostat' higher (e.g., to 39°C). The body thinks it is 'Cold' because it's not at the new 39°C target, so you get 'the chills' and your temperature rises to help kill the bacteria.",
+        "summary_content": "Temperature regulation is a matter of life or death. By constantly adjusting the diameter of blood vessels and the activity of sweat glands, the brain ensures that the body's delicate proteins never denature from heat or freeze from cold.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/zcdGJDGXxgs"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12269989/"
+        ],
+        "books": [
+          "Guyton and Hall Textbook of Medical Physiology"
+        ],
+        "keywords": [
+          "hypothalamus",
+          "homeostasis",
+          "fever",
+          "sweating",
+          "vasoconstriction"
+        ],
+        "synonyms": [
+          "body heat control",
+          "thermostat of the brain"
+        ]
+      },
+      {
+        "id": "neuroplasticity-regulation-pruning",
+        "title": "Regulation via Synaptic Pruning",
+        "summary": "The developmental 'weeding' of the brain that removes unused connections to make way for a more efficient adult mind.",
+        "definition": "Synaptic pruning is a natural process that occurs in the brain between early childhood and adulthood, where the brain eliminates extra synapses to increase the efficiency of the neural network.",
+        "core_concept": "**'Use it or Lose it'**: During childhood, the brain overproduces millions of synapses (potential ideas/skills). During the teenage years, the regulatory system 'cuts' the ones that aren't being used, saving energy for the ones that are.",
+        "mechanism": "1. **Activity-Dependent**: Only synapses that fire regularly get a 'Survival signal'.\n2. **Microglia**: These immune cells acts as the 'Gardeners', physically eating the synapses that haven't fired in a long time.\n3. **Frontal Lobe**: The last area to be pruned (around age 25), allowing the brain to finally develop the efficiency needed for 'Adult' planning.",
+        "clinical_relevance": "**Schizophrenia**: Modern research suggests that Schizophrenia may be a disease of 'Excessive Pruning'. The brain's 'Gardeners' go too far and accidentally cut vital connections in the logic and sensory areas, leading to hallucinations and disorganized thought.",
+        "summary_content": "The brain does not grow by 'Adding' forever; it grows by 'Subtracting' the noise. Pruning is the ultimate regulatory strategy for efficiency, turning a chaotic 'Universal' child brain into a specialized, high-performance adult brain.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/9ZoZx2FK9DE"
+        ],
+        "articles": [],
+        "books": [
+          "The Brain That Changes Itself - Norman Doidge"
+        ],
+        "keywords": [
+          "microglia",
+          "synaptogenesis",
+          "plasticity",
+          "development",
+          "efficiency"
+        ],
+        "synonyms": [
+          "neural pruning",
+          "brain rewiring regulation"
+        ]
+      }
+    ],
+    "Clinical": [
+      {
+        "id": "alzheimer-disease-beta-amyloid-clinical",
+        "title": "Alzheimer’s Disease: The Amyloid Cascade",
+        "summary": "The slow, progressive destruction of memory and personality caused by toxic protein buildup in the brain.",
+        "definition": "Alzheimer's is a progressive neurodegenerative disease characterized by cognitive decline and the excessive presence of **Amyloid Plaques** and **Tau Tangles**.",
+        "core_concept": "**Synaptic Choking**: Imagine trash filling your home. Amyloid plaques sit *outside* neurons, clumping together and physically 'blocking' synapses. Tau tangles form *inside* the cells, causing the internal 'skeleton' of the neuron to collapse.",
+        "mechanism": "1. **Hippocampus Start**: The disease almost always begins in the memory-forming center.\n2. **Neuroinflammation**: The immune system's attempt to 'clear the trash' actually release toxic chemicals that kill nearby healthy neurons.\n3. **Atrophy**: Over years, entire lobes of the brain shrink as millions of neurons die.",
+        "clinical_relevance": "**Clinical Diagnosis**: While there is no 'simple' blood test yet, doctors verify Alzheimer's using 'Mini-Mental' tests and MRI scans that show the visible 'Gaps' (Sulci widening) in the brain. Treatment (like Donepezil) only helps the symptoms; there is currently no cure for the underlying protein failure.",
+        "summary_content": "Alzheimer's is a tragedy of 'Molecular Waste Management'. It shows how the brain's inability to clear misfolded proteins leads to a catastrophic domino effect of cell death, eventually erasing the fundamental sense of 'Self'.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/v5gdH_Hydes"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12874412/"
+        ],
+        "books": [
+          "Still Alice - Lisa Genova",
+          "The 36-Hour Day - Mace & Rabins"
+        ],
+        "keywords": [
+          "amyloid",
+          "tau",
+          "hippocampus",
+          "dementia",
+          "neurodegeneration"
+        ],
+        "synonyms": [
+          "Alzheimers dementia",
+          "amyloid-tau pathology"
+        ]
+      },
+      {
+        "id": "parkinson-disease-dopamine-clinical",
+        "title": "Parkinson’s Disease: Motor Failure",
+        "summary": " The loss of smooth movement control caused by the death of dopamine-producing cells in the deep brain.",
+        "definition": "Parkinson's Disease is a long-term degenerative disorder of the central nervous system that mainly affects the motor system, starting in the **Substantia Nigra**.",
+        "core_concept": "**The 'Gating' Failure**: To move, the brain has to 'Unlock' a gate in the Basal Ganglia. This 'Key' is Dopamine. Without it, the gate stays locked. The person wants to move, but their body feels frozen or 'Lead-like' (Rigidity).",
+        "mechanism": "1. **Cell Death**: 80% of dopamine neurons must die before symptoms appear.\n2. **Resting Tremor**: The 'pill-rolling' shake of the hand.\n3. **Bradykinesia**: Slowness of movement and a 'Mask-like' face.\n4. **Lewy Bodies**: Toxic clumps of Alpha-synuclein protein found inside the dying cells.",
+        "clinical_relevance": "**L-Dopa (The Replacement)**: The gold standard clinical treatment. You can't just 'eat' dopamine (it won't cross the BBB), so patients take **Levodopa**, which crosses the barrier and is turned *into* dopamine inside the brain. This 'un-freezes' the patient for several years.",
+        "summary_content": "Parkinson's reveals the critical importance of subcortical regulation. The 'Substantia Nigra' acts as the brain's motor 'Fuel pump'; when it fails, the entire sophisticated motor cortex remains stuck in an idle state.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/Hu5KVfFnrh0"
+        ],
+        "articles": [],
+        "books": [
+          "Awakenings - Oliver Sacks"
+        ],
+        "keywords": [
+          "dopamine",
+          "substantia nigra",
+          "tremor",
+          "bradykinesia",
+          "levodopa"
+        ],
+        "synonyms": [
+          "PD",
+          "dopamine deficiency syndrome"
+        ]
+      },
+      {
+        "id": "epilepsy-seizure-electrical-clinical",
+        "title": "Epilepsy: Electrical Storms",
+        "summary": "What happens when the brain's balance of 'Inhibitory' and 'Excitatory' signals breaks down, leading to massive electrical discharges.",
+        "definition": "Epilepsy is a group of non-communicable neurological disorders characterized by recurrent, unprovoked 'Seizures'.",
+        "core_concept": "**Excitatory Overload**: Think of a 'Mic Feedback Loop'. One neuron fires, it triggers 10 neighbors, who trigger 100 more, until the entire brain is 'firing' at once. This 'Electrical Storm' drowns out all normal brain activity.",
+        "mechanism": "1. **Focus**: The seizure usually starts in one small area (The Focus) with a 'scar' or genetic malfunction.\n2. **Generalization**: The fire spreads across the 'bridge' (Corpus Callosum) to the other half of the brain.\n3. **Post-Ictal State**: After the seizure, the brain is 'exhausted' and the person is confused and sleepy for hours.",
+        "clinical_relevance": "**EEG Clinical Use**: Doctors use the EEG to 'record the storm'. If they find a consistent 'short-circuit' in one area, they can sometimes surgically remove just that small piece of tissue to cure the epilepsy forever.",
+        "summary_content": "Epilepsy is a failure of 'Inhibition'. The brain normally has 'GABA' neurons that act as a fire extinguisher. Seizures happen when the fire (Glutamate) is too strong or the extinguisher (GABA) is too weak, causing a systemic electrical collapse.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/rWSkwNfG2bc"
+        ],
+        "articles": [],
+        "books": [
+          "The Spirit Catches You and You Fall Down - Anne Fadiman"
+        ],
+        "keywords": [
+          "seizure",
+          "EEG",
+          "Glutamate",
+          "GABA",
+          "focus"
+        ],
+        "synonyms": [
+          "seizure disorder",
+          "cerebral dysrhythmia"
+        ]
+      },
+      {
+        "id": "spinal-cord-injury-upper-lower-motor-clinical",
+        "title": "Spinal Injury: Upper vs. Lower Motor",
+        "summary": "The clinical different between damage to the brain's 'General' and the muscle's 'Soldier'.",
+        "definition": "Spinal Cord Injury (SCI) is damage to the spinal cord that causes temporary or permanent changes in its function, specifically the loss of motor and sensory ability.",
+        "core_concept": "**The 'Spastic' vs. 'Flaccid' Rule**: If you damage the **Brain (Upper)**, the muscle becomes tight and twitchy (spastic) because the 'brake' is gone. If you damage the **Spine/Nerve (Lower)**, the muscle becomes soft and floppy (flaccid) because the 'Power cord' is cut.",
+        "mechanism": "1. **Primary Injury**: Sudden trauma crushing the cord.\n2. **Secondary Injury**: Inflammation and swelling 'strangle' the healthy tissue hours after the accident, which is why clinical 'Steroids' were historically used to stop the swelling.\n3. **Scarring**: Astrocytes form a 'Hard Wall' (Glial Scar) that prevents nerves from ever regrowing.",
+        "clinical_relevance": "**Dermatomes**: Doctors use a pin to poke the skin. Because each 'segment' of the spine controls a specific 'stripe' of skin, they can find the exact location of a broken spine just by finding where the patient stops feeling the pin.",
+        "summary_content": "Spinal injury is a problem of 'Connectivity'. The tragedy of SCI is that the muscles and the brain are often perfectly healthy; they have simply lost the cable that connects them, a cable that the human body currently cannot repair.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/a/a2/Anatomy_of_the_brain_and_spinal_cord_%28IA_anatomyofbrainsp00whit%29.pdf"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/ClXsS7O8seg"
+        ],
+        "articles": [],
+        "books": [
+          "Tetraplegia and Paraplegia - Ida Bromley"
+        ],
+        "keywords": [
+          "paraplegia",
+          "dermatome",
+          "spasticity",
+          "glial scar",
+          "motor neuron"
+        ],
+        "synonyms": [
+          "SCI",
+          "cord compression"
+        ]
+      }
+    ]
+  }
+}

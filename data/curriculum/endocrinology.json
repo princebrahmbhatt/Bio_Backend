@@ -1,0 +1,528 @@
+{
+  "version": "2.0",
+  "category": "Endocrinology",
+  "levels": {
+    "Foundation": [
+      {
+        "id": "intro-hormone-classes-foundation",
+        "title": "Hormone Classes: Peptides and Steroids",
+        "summary": "The chemical nature of hormones and how their structure determines how they travel and interact with cells.",
+        "definition": "Hormones are chemical signaling molecules produced by ductless glands and secreted directly into the blood to regulate the physiology and behavior of distant organs.",
+        "core_concept": "**Solubility**: This is the 'Master Key' of endocrinology. **Peptide hormones** (like Insulin) are water-soluble; **Steroid hormones** (like Cortisol) are fat-soluble. This determines if they can enter a cell or must stay on the surface.",
+        "mechanism": "1. **Peptides (Water-soluble)**: Travel freely in blood. Cannot cross the fatty cell membrane. They bind to **Surface Receptors** and use 'Second Messengers' (like cAMP) to trigger fast, temporary effects.\n2. **Steroids (Lipid-soluble)**: Must hitch a ride on proteins to travel in blood. They pass directly through the cell membrane and bind to **Nuclear Receptors**, directly turning genes on/off for long-term, slow effects.",
+        "clinical_relevance": "**The 'Steroid' Delay**: When a doctor gives 'Steroids' for an allergy, the patient doesn't feel better in 1 minute. Because the hormone has to travel to the nucleus and manually build new proteins, the clinical effect takes 4-12 hours to manifest.",
+        "summary_content": "Hormones are the body's long-distance communication system. Their chemical class (Peptide, Steroid, or Amine) dictates their entire biological 'lifestyle'—from how they are stored to how long they last in the body.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/ER49EweKwW8"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41828983/"
+        ],
+        "books": [
+          "Williams Textbook of Endocrinology"
+        ],
+        "keywords": [
+          "peptide",
+          "steroid",
+          "solubility",
+          "receptor",
+          "second messenger"
+        ],
+        "synonyms": [
+          "hormone chemistry",
+          "endocrine signal basics"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "hpa-axis-hypothalamus-foundation",
+        "title": "The Master Control: Hypothalamus and Pituitary",
+        "summary": " The 'CEO' and 'General Manager' of the endocrine system that coordinate most of the body's hormonal output.",
+        "definition": "The Hypothalamic-Pituitary Axis is the central command center of the endocrine system, linking the nervous system to the hormonal system.",
+        "core_concept": "**Releasing Hormones**: The Hypothalamus doesn't do the work itself; it sends 'memos' (Releasing Hormones) to the Pituitary Gland, which then sends the orders (Stimulating Hormones) to the rest of the body.",
+        "mechanism": "1. **Hypothalamus**: Senses blood levels and releases TRH, CRH, or GHRH.\n2. **Anterior Pituitary**: Receives these memos and releases TSH, ACTH, or Growth Hormone into the general circulation.\n3. **Target Glands**: Thyroid, Adrenals, or Gonads receive these orders and produce the final 'action' hormones.",
+        "clinical_relevance": "**Pituitary Adenoma**: A non-cancerous tumor of the pituitary can 'hijack' the system. A 'Prolactinoma' produces too much milk-hormone, causing infertility and vision loss as the growing tumor presses on the nearby optic nerves.",
+        "summary_content": "The partnership between the brain (Hypothalamus) and the master gland (Pituitary) ensures that the body's hormones are always in sync with the environment and the body's overall state of health.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/hgoa_ZxX5Sg"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41902179/"
+        ],
+        "books": [
+          "Endocrinology: Adult and Pediatric - Jameson & De Groot"
+        ],
+        "keywords": [
+          "hypothalamus",
+          "pituitary",
+          "axis",
+          "command center",
+          "adenoma"
+        ],
+        "synonyms": [
+          "master gland system",
+          "brain-hormone link"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "thyroid-anatomy-iodine-foundation",
+        "title": "The Thyroid: Metabolic Foundation",
+        "summary": "The butterfly-shaped gland in the neck that sets the 'idling speed' of your body's engine.",
+        "definition": "The thyroid gland is an endocrine gland in the neck that secretes hormones primarily responsible for regulating the body's metabolic rate.",
+        "core_concept": "**Iodine Reliance**: The thyroid is unique in that it requires a specific mineral from the diet—**Iodine**—to build its hormones (T3 and T4). Without iodine, the gland becomes a factory with no raw materials.",
+        "mechanism": "The gland consists of 'Follicles' filled with a protein called **Thyroglobulin**. Iodine is pulled from the blood and attached to this protein. When stimulated by TSH, the follicles 'chew up' the protein and release active T3 and T4 into the blood.",
+        "clinical_relevance": "**Goiter**: When iodine is missing, the brain senses a lack of thyroid hormone and screams at the gland via TSH. The thyroid tries to comply by growing larger to catch more iodine, resulting in a visible swelling in the neck called a goiter.",
+        "summary_content": "The thyroid hormones (T3/T4) act on almost every cell in the body to increase oxygen consumption and heat production. It is essentially the body's 'thermostat' and 'gas pedal'.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/BeI0-xw_cSQ"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41939419/"
+        ],
+        "books": [
+          "The Thyroid - Braverman & Utiger"
+        ],
+        "keywords": [
+          "T3",
+          "T4",
+          "iodine",
+          "follicle",
+          "metabolism"
+        ],
+        "synonyms": [
+          "metabolic gland",
+          "thyroid basics"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "adrenal-gland-zones-foundation",
+        "title": "Adrenal Gland: The GFR Zones",
+        "summary": "The multi-layered 'hat' on each kidney that produces the body's salt, sugar, and sex regulators.",
+        "definition": "The adrenal glands are endocrine glands that produce a variety of hormones including adrenaline and the steroids aldosterone and cortisol.",
+        "core_concept": "**Layered Specialization**: The adrenal cortex is divided into three distinct zones—the 'GFR'—each producing a different vital hormone: **G**lomerulosa (Salt), **F**asciculata (Sugar), and **R**eticularis (Sex).",
+        "mechanism": "1. **Zona Glomerulosa**: Produces **Aldostrone** (Mineralocorticoid) to manage sodium.\n2. **Zona Fasciculata**: Produces **Cortisol** (Glucocorticoid) to manage stress and blood sugar.\n3. **Zona Reticularis**: Produces **DHEA** (Androgens).\n4. **Adrenal Medulla**: The very center, which produces the 'Fight or Flight' hormone, **Epinephrine**.",
+        "clinical_relevance": "**Adrenal Insufficiency (Addison's Disease)**: When these layers are destroyed (often by the immune system), the body loses its ability to handle stress and maintain blood pressure. This leads to profound fatigue, low blood pressure, and a classic 'bronzing' of the skin.",
+        "summary_content": "The adrenal glands are the body's 24/7 survival kit. They manage our response to everything from a grizzly bear attack (Epinephrine) to a week-long fast (Cortisol) to a salty meal (Aldosterone).",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/njUUXiqbcto"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41938769/"
+        ],
+        "books": [
+          "The Adrenal Cortex - James & De Groot"
+        ],
+        "keywords": [
+          "cortex",
+          "medulla",
+          "cortisol",
+          "epinephrine",
+          "GFR"
+        ],
+        "synonyms": [
+          "suprarenal glands",
+          "stress glands"
+        ],
+        "category": "Endocrinology"
+      }
+    ],
+    "Mechanism": [
+      {
+        "id": "hormone-negative-feedback-mechanism",
+        "title": "Mechanism of Negative Feedback",
+        "summary": " The universal 'Thermostat' mechanism that prevents hormones from spiraling out of control.",
+        "definition": "Negative feedback is a regulatory mechanism in which a 'stimulus' causes a reaction that eventually 'stops' the further production of that stimulus.",
+        "core_concept": "**Self-Limiting Loops**: Most hormones regulate their own production. When the level of Hormone X gets too high in the blood, it travels back to the 'Master Controllers' and tells them to stop sending the 'GO' signal.",
+        "mechanism": "1. **Signal**: Hypothalamus releases TRH.\n2. **Action**: Pituitary releases TSH; Thyroid releases T3/T4.\n3. **Feedback**: High T3/T4 levels bind to receptors in the Hypothalamus/Pituitary, physically blocking the release of more TRH/TSH. The loop is closed.",
+        "clinical_relevance": "**Hormone Supplementation**: If a patient takes 'Prednisone' (artificial cortisol) for months, the negative feedback tells the brain to PERMANENTLY stop making the natural GO signal (ACTH). If the patient stops the drug suddenly, their body can't restart production in time, leading to a life-threatening 'Adrenal Crisis'.",
+        "summary_content": "Negative feedback is the 'Anchor of Homeostasis'. It ensures that hormone levels stay within a razor-thin biological range, allowing for stability in the face of a changing world.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/bfuOljRU1nk"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41243119"
+        ],
+        "books": [
+          "Guyton and Hall Textbook of Medical Physiology"
+        ],
+        "keywords": [
+          "homeostasis",
+          "loop",
+          "TSH",
+          "TRH",
+          "regulation"
+        ],
+        "synonyms": [
+          "homeostatic feedback",
+          "endocrine control loops"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "insulin-glucagon-glucose-mechanism",
+        "title": "Insulin and Glucagon: The Glucose Seesaw",
+        "summary": "The mechanical tug-of-war between the pancreas's two primary hormones to keep blood sugar stable.",
+        "definition": "Blood glucose regulation is the process by which the endocrine system, primarily the Pancreas, maintains blood sugar levels between 70-100 mg/dL.",
+        "core_concept": "**The 'Fed' vs. 'Fasting' State**: **Insulin** is the 'Storage Hormone' (Fed). **Glucagon** is the 'Glucose Releaser' (Fasting). They have opposite effects on the liver and muscles.",
+        "mechanism": "1. **High Sugar**: Triggers **Beta Cells** to release **Insulin**. Insulin binds to the 'Insulin Receptor', which acts like an 'Unlock Key', moving **GLUT4** transporters to the cell surface to 'pull' sugar in.\n2. **Low Sugar**: Triggers **Alpha Cells** to release **Glucagon**. Glucagon tells the liver to 'break open' its sugar storage (Glycogenolysis) and dump it into the blood.",
+        "clinical_relevance": "**Diabetes Mellitus**: In Type 1, the 'Beta Cell Factory' is destroyed. In Type 2, the 'Lock' on the cell (the receptor) gets rusty and won't open (Insulin Resistance). Both lead to sugar staying in the blood, damaging vessels and organs over time.",
+        "summary_content": "The Insulin/Glucagon seesaw is the body's energy management system. Insulin builds 'Savings' (fat and glycogen) during meals, while Glucagon 'Withdraws' that energy to keep the brain and heart running during sleep and exercise.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/Id2E72P8Fe0"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41955563/"
+        ],
+        "books": [
+          "The Pancreas - Beger & Warshaw"
+        ],
+        "keywords": [
+          "beta cell",
+          "GLUT4",
+          "diabetes",
+          "glycogen",
+          "pancreas"
+        ],
+        "synonyms": [
+          "blood sugar mechanics",
+          "pancreatic glucose control"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "gh-igf1-growth-mechanism",
+        "title": "Mechanism of Growth Hormone and IGF-1",
+        "summary": "How the body coordinates the expansion of bones and tissues during childhood and the repair of muscle in adulthood.",
+        "definition": "The Growth Hormone (GH) axis is the hormonal pathway that stimulates growth, cell reproduction, and cell regeneration.",
+        "core_concept": "**Indirect Action**: GH doesn't do the growing itself. It travels to the **Liver** and tells it to produce **IGF-1** (Insulin-like Growth Factor). IGF-1 is the actual 'building' signal that tells bones to lengthen.",
+        "mechanism": "1. GH stimulates the liver to release IGF-1.\n2. GH also works directly to burn fat (lipolysis) and raise blood sugar to provide the 'fuel' for building tissue.\n3. IGF-1 stimulates the proliferation of 'Chondrocytes' (cartilage cells) at the ends of bones, which then harden into bone.",
+        "clinical_relevance": "**Acromegaly**: If a tumor makes too much GH *after* a person has stopped growing, their bones can't get any longer, so they get 'thicker'. This leads to a protruding jaw, large hands, and dangerous thickening of the heart muscle.",
+        "summary_content": "GH is a 'Master Replenisher'. It builds tissue during puberty and maintains muscle mass and organ health throughout adulthood. Its production is highly pulsatile, peaking during deep sleep.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/_LKdNhF2WhI"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41907289/"
+        ],
+        "books": [
+          "Principles of Endocrinology - Jameson"
+        ],
+        "keywords": [
+          "IGF-1",
+          "chondrocyte",
+          "acromegaly",
+          "pituitary",
+          "anabolic"
+        ],
+        "synonyms": [
+          "somatotropin mechanics",
+          "growth signaling axis"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "calcium-homeostasis-pth-mechanism",
+        "title": "Mechanism of Calcium: PTH and Vitamin D",
+        "summary": "The precision regulation of blood calcium, vital for every heartbeat and muscle contraction.",
+        "definition": "Calcium homeostasis is the process by which the body maintains blood calcium at exactly ~9-10 mg/dL through the action of the Parathyroid Gland, Bones, and Kidneys.",
+        "core_concept": "**The Body's Bank**: Bone is not just for structure; it is a 'Calcium Bank'. When blood levels drop, the **Parathyroid Glands** release **PTH**, which 'withdraws' calcium from the bone to save the heart and brain.",
+        "mechanism": "1. **Low Calcium**: Sensed by Parathyroid glands; **PTH** is released.\n2. **Bones**: PTH activates **Osteoclasts** to chew up bone and release calcium.\n3. **Kidneys**: PTH tells the kidneys to stop peeing out calcium and instead activate **Vitamin D**.\n4. **Intestines**: Activated Vitamin D pulls calcium from the food you eat.",
+        "clinical_relevance": "**Osteoporosis**: If this system is overactive (due to low Vitamin D or aging), the 'withdrawals' from the bone bank exceed the 'deposits'. Over years, the bones become 'pitted' and brittle, leading to fractures from minor falls.",
+        "summary_content": "Calcium is so important for electrical signaling that the body will literally sacrifice its own skeletal structure to keep blood calcium stable. The PTH-Vitamin D-Bone axis is the mechanism that manages this life-sustaining trade-off.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/EEM0iRJNhU8"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41961055/"
+        ],
+        "books": [
+          "The Parathyroids - Bilezikian"
+        ],
+        "keywords": [
+          "PTH",
+          "osteoclast",
+          "vitamin D",
+          "parathyroid",
+          "homeostasis"
+        ],
+        "synonyms": [
+          "calcium regulation",
+          "parathyroid mechanics"
+        ],
+        "category": "Endocrinology"
+      }
+    ],
+    "Regulation": [
+      {
+        "id": "cortisol-stress-regulation-mechanism",
+        "title": "Regulation of the Stress Response: Cortisol",
+        "summary": "How the adrenal glands manage the body's resources during chronic psychological or physical stress.",
+        "definition": "Cortisol regulation is the HPA axis pathway that controls the rhythm and surge of our primary 'stress hormone'.",
+        "core_concept": "**Resource Allocation**: Cortisol is 'Diurnal' (peaks in the morning to wake you up). Its job is to provide 'Energy for the Fight'—it raises blood sugar by breaking down muscle and suppresses 'unnecessary' systems like the immune response.",
+        "mechanism": "1. **Stress Stimulus**: Perceived by the brain.\n2. **CRH/ACTH**: Released to trigger the Adrenal Cortex.\n3. **Cortisol Spike**: Raises sugar, increases blood pressure, and shuts down 'non-vital' inflammatory signals to conserve energy.",
+        "clinical_relevance": "**Cushing's Syndrome**: Chronic high cortisol (usually from a tumor or too many steroid meds). It causes a classic clinical 'Redistribution' of body fat: thin arms and legs (muscle wasting) but a 'Buffalo Hump' and 'Moon Face' (central obesity).",
+        "summary_content": "Cortisol is vital in the short term but toxic in the long term. Chronic stress keeps the body in a permanent 'emergency state', leading to hypertension, diabetes, and a weakened immune system due to this regulatory pattern.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/S4oE1MngLoE"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8263446/"
+        ],
+        "books": [
+          "Stress: Concepts and Mechanisms - de Kloet"
+        ],
+        "keywords": [
+          "CRH",
+          "ACTH",
+          "HPA axis",
+          "Cushing's",
+          "sugar regulation"
+        ],
+        "synonyms": [
+          "stress hormone regulation",
+          "adrenal stress control"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "adhd-aldosterone-fluid-regulation",
+        "title": "Regulation of Fluid: ADH and Aldosterone",
+        "summary": "The coordinated effort between the brain and kidneys to prevent dehydration and regulate blood pressure.",
+        "definition": "Fluid regulation is the endocrine process by which the body maintains 'Osmolarity' and 'Blood Volume' through the selective retention of water and salt.",
+        "core_concept": "**Salt vs. Water**: **ADH** (Antidiuretic Hormone) pulls pure water back from the kidney when the blood is too 'salty'. **Aldosterone** pulls salt (which 'drags' water with it) back when blood pressure is too low.",
+        "mechanism": "1. **ADH (The brain's regulator)**: Released by the Posterior Pituitary when 'Osmoreceptors' in the brain sense high salt concentration.\n2. **Aldosterone (The kidney's regulator)**: Released by the Adrenals when the RAAS system senses low pressure. It tells the kidney: 'Save salt, Lose potassium'.",
+        "clinical_relevance": "**SIADH**: A clinical condition where the brain secretes 'Too Much' ADH (often due to lung cancer or brain injury). The body keeps so much water that the blood becomes dangerously 'diluted', leading to low sodium (Hyponatremia) and brain swelling.",
+        "summary_content": "Every drop of urine is a 'regulatory decision' made by ADH and Aldosterone. Together, they ensure that the body stays perfectly hydrated and that the circulatory system has enough 'volume' to keep the heart pumping.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/FzeL1fcBwnE"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41760156/"
+        ],
+        "books": [
+          "The Kidney - Brenner & Rector"
+        ],
+        "keywords": [
+          "ADH",
+          "aldosterone",
+          "osmolarity",
+          "hyponatremia",
+          "kidney"
+        ],
+        "synonyms": [
+          "hydration hormones",
+          "water-salt regulation"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "thyroid-feedback-regulation-tsh",
+        "title": "Regulation of Metabolic Rate: The TSH Loop",
+        "summary": "The precision negative feedback loop that keeps your metabolic furnace burning at the correct level.",
+        "definition": "Thyroid regulation is the HPT (Hypothalamic-Pituitary-Thyroid) axis that controls the synthesis and release of T3 and T4.",
+        "core_concept": "**The Lab Interpretation**: In a healthy body, if T3/T4 is high, TSH must be low (and vice versa). This regulatory rule allows clinicians to find the 'source' of a hormone problem just by looking at the TSH level.",
+        "mechanism": "1. **Sensors**: The Pituitary has 'Thermostats' for T3/T4.\n2. **Action**: If T3 is low, the Pituitary sends out **TSH** (Thyroid Stimulating Hormone).\n3. **Result**: The Thyroid grows and produces more hormone. Once levels are restored, T3 'blocks' the pituitary from making more TSH.",
+        "clinical_relevance": "**Hypothyroidism (Hashimoto's)**: The thyroid is destroyed by the immune system and can't make T3. The brain senses this and screams with a **Very High TSH** level. Lab work showing 'High TSH + Low T4' is the definitive clinical diagnosis of a dying thyroid.",
+        "summary_content": "The TSH loop is the most commonly measured endocrine circuit in clinical medicine. Its strict adherence to negative feedback rules makes it a powerful diagnostic tool for everything from 'Brain' problems (Central Hypothyroidism) to 'Neck' problems.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/KzM8BiSnKQM"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13066135/"
+        ],
+        "books": [
+          "Endocrine Physiology - Balint-Kurti"
+        ],
+        "keywords": [
+          "TSH",
+          "TRH",
+          "HPT axis",
+          "Hashimoto's",
+          "feedback"
+        ],
+        "synonyms": [
+          "thyroid feedback control",
+          "metabolic regulation axis"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "leptin-ghrelin-hunger-regulation",
+        "title": "Regulation of Appetite: Leptin and Ghrelin",
+        "summary": " The hormones produced by your stomach and fat tissues that signal the brain when to eat and when to stop.",
+        "definition": "Appetite regulation is the endocrine management of hunger and satiety via hormones that act on the Arcuate Nucleus of the Hypothalamus.",
+        "core_concept": "**Leptin (The 'Full' signal)** vs. **Ghrelin (The 'Hungry' signal)**. Leptin is produced by fat cells; Ghrelin is produced by an empty stomach.",
+        "mechanism": "1. **Fat Storage High**: Fat cells secrete **Leptin**. It crosses the blood-brain barrier and tells the brain: 'We have enough energy, stop eating'.\n2. **Stomach Empty**: Gastric cells secrete **Ghrelin**. It travels to the brain and triggers the 'Hunger' sensation.",
+        "clinical_relevance": "**Leptin Resistance**: In obesity, fat cells make *too much* leptin. The brain's receptors 'downregulate' (get tired of the signal), becoming 'Leptin Resistant'. The brain thinks the body is starving even though it has massive fat stores, leading to persistent hunger.",
+        "summary_content": "Appetite is not just 'willpower'; it is a complex regulatory circuit. When leptin and ghrelin are out of balance, the body's internal 'fuel gauge' breaks, making weight management a biological challenge rather than just a behavioral one.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/NKjOfR8vcas"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12389375/"
+        ],
+        "books": [
+          "The Hungry Brain - Stephan Guyenet"
+        ],
+        "keywords": [
+          "leptin",
+          "ghrelin",
+          "adipose",
+          "satiety",
+          "hypothalamus"
+        ],
+        "synonyms": [
+          "hunger hormones",
+          "energy balance regulation"
+        ],
+        "category": "Endocrinology"
+      }
+    ],
+    "Clinical": [
+      {
+        "id": "diabetes-mellitus-type1-type2-clinical",
+        "title": "Diabetes Mellitus: Clinical Profiles",
+        "summary": "The diagnosis and long-term management of high blood sugar, focusing on the differences between Type 1 and Type 2.",
+        "definition": "Diabetes Mellitus is a clinical syndrome of chronic hyperglycemia due to absolute insulin deficiency (Type 1) or relative insulin deficiency and resistance (Type 2).",
+        "core_concept": "**Hemoglobin A1c**: This is the 'Clinical Autobiography' of a diabetic. It measures the average sugar level over the last 3 months, preventing patients from 'cheating' their labs the day before a doctor's visit.",
+        "mechanism": "1. **Type 1 (Autoimmune)**: 'Juvenile onset'. The body kills its own insulin factories. Patients require life-long insulin injections to survive.\n2. **Type 2 (Resistant)**: 'Adult onset'. Caused by obesity and lifestyle. The body has insulin, but it has lost the 'sensitivity' to use it effectively.",
+        "clinical_relevance": "**The Diabetic Foot**: High sugar damages the tiny vessels and nerves (Neuropathy). A patient cuts their foot, doesn't 'feel' it, and the cut doesn't 'heal' because of poor blood flow, leading to infections and, eventually, amputation.",
+        "summary_content": "Diabetes is a systemic vascular disease masquerading as a sugar problem. Clinical goals focus on 'A1c Control' to prevent the catastrophic failure of the eyes (Retinopathy), kidneys (Nephropathy), and nerves (Neuropathy).",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Blausen_0699_PancreasAnatomy2.png/1280px-Blausen_0699_PancreasAnatomy2.png"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/rh8ycjPCj18"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13060445/"
+        ],
+        "books": [
+          "Harrison's Principles of Internal Medicine"
+        ],
+        "keywords": [
+          "A1c",
+          "hyperglycemia",
+          "neuropathy",
+          "insulin resistance",
+          "pancreas"
+        ],
+        "synonyms": [
+          "diabetes",
+          "sugar disease"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "grave-disease-hyperthyroidism-clinical",
+        "title": "Grave’s Disease: Hyperthyroid Crisis",
+        "summary": "An autoimmune condition that tricks the neck into producing way too much metabolic hormone, causing 'Exophthalmos' (bulging eyes).",
+        "definition": "Grave's Disease is an autoimmune disorder that causes hyperthyroidism through the production of 'Thyroid Stimulating Immunoglobulins' (TSI) that mimic TSH.",
+        "core_concept": "**TSI Antibodies**: The immune system makes an accidental 'key' that fits perfectly into the TSH receptor. Unlike TSH, these antibodies don't turn off. They keep the thyroid permanently 'Stuck in the ON position'.",
+        "mechanism": "1. **Metabolic Overdrive**: Rapid heart rate, tremors, weight loss, and heat intolerance.\n2. **Eye Changes**: Antibodies also attack the back of the eyes, causing inflammation and bulging (**Exophthalmos**).\n3. **Goiter**: The entire gland grows due to constant over-stimulation.",
+        "clinical_relevance": "**Thyroid Storm**: A medical emergency where hyperthyroidism becomes life-threatening. The patient has a high fever, extreme tachycardia, and heart failure. Clinical treatment involves 'Beta-blockers' and drugs that physically block the synthesis of new hormone (Methimazole).",
+        "summary_content": "Grave's Disease demonstrates how the immune system can 'break' the endocrine system. It results in a whole-body 'Speed-Up' that requires chemical intervention, radiation, or even surgery to remove the overactive gland.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/I2L1NXhZOEE"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41430975/"
+        ],
+        "books": [
+          "The Thyroid - Braverman"
+        ],
+        "keywords": [
+          "hyperthyroid",
+          "exophthalmos",
+          "TSI",
+          "goiter",
+          "methimazole"
+        ],
+        "synonyms": [
+          "autoimmune hyperthyroidism",
+          "Grave's thyrotoxicosis"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "pcos-clinical-syndrome-endocrinology",
+        "title": "PCOS: Endocrine and Reproductive Overlap",
+        "summary": "A complex hormonal disorder common in women of reproductive age, affecting ovulation and metabolism.",
+        "definition": "Polycystic Ovary Syndrome (PCOS) is a hormonal disorder characterized by irregular periods, excess androgen levels, and polycystic ovaries on ultrasound.",
+        "core_concept": "**Insulin-Androgen Feedback**: High levels of **Insulin** (due to resistance) tell the ovaries to produce too much **Androgen** (male-type hormone). This stops the 'Dominant Follicle' from developing, leading to infertility.",
+        "mechanism": "1. **Cysts**: Multiple 'stalled' follicles that never released an egg.\n2. **Hirsutism**: Excess facial hair and acne caused by high androgens.\n3. **Metabolic Risk**: Women with PCOS are at a significantly higher clinical risk for Type 2 Diabetes for their entire lives.",
+        "clinical_relevance": "**Metformin Clinical Use**: While primarily a diabetes drug, Metformin is used to treat PCOS. By fixing the 'Insulin' problem first, the androgen levels drop and the patient's normal 'fertility' cycle can often restart on its own.",
+        "summary_content": "PCOS is an 'Integrated' endocrine disease. It connects the metabolism (insulin) to the reproductive system (ovaries), proving that the body's hormones are all part of one large, interconnected web.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/pzgUbyD6mCM"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13062220/"
+        ],
+        "books": [
+          "PCOS: A Guide for Scientists and Clinicians"
+        ],
+        "keywords": [
+          "androgen",
+          "ovary",
+          "insulin resistance",
+          "metformin",
+          "infertility"
+        ],
+        "synonyms": [
+          "polycystic ovaries",
+          "Stein-Leventhal syndrome"
+        ],
+        "category": "Endocrinology"
+      },
+      {
+        "id": "prolactinoma-pituitary-clinical-vision",
+        "title": "Prolactinoma: Mass Effects and Hormonal Leak",
+        "summary": "A pituitary tumor that causes spontaneous milk production and can lead to blindness if it grows too large.",
+        "definition": "A prolactinoma is a noncancerous tumor (adenoma) of the pituitary gland that produces excessive amounts of the hormone Prolactin.",
+        "core_concept": "**The Prolactin Paradox**: High prolactin turns off the 'Gonad Axis'—this is why breastfeeding mothers don't get ranges of periods. However, in a tumor, this causes infertility and sexual dysfunction in both men and women.",
+        "mechanism": "1. **Galactorrhea**: Spontaneous production of breast milk.\n2. **Bitemporal Hemianopsia**: The pituitary sits right below the Optic Chiasm. As the tumor grows, it 'crushes' the nerves that provide peripheral vision, causing the patient to lose the 'sides' of their vision field.",
+        "clinical_relevance": "**Dopamine Therapy**: Unlike most tumors, Prolactinomas can often be 'Shrunk' with a pill. **Cabergoline** (a dopamine agonist) blocks the release of prolactin and physically shrinks the tumor over months, often restoring vision without surgery.",
+        "summary_content": "Prolactinoma is the most common functional pituitary tumor. It is a clinical 'Double-Threat': it ruins the body's reproductive hormones and, through its physical size, threatens the patient's primary sense of sight.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/8gH3aYa4y7Q"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41939120/"
+        ],
+        "books": [
+          "The Pituitary - Shlomo Melmed"
+        ],
+        "keywords": [
+          "prolactin",
+          "adenoma",
+          "vision loss",
+          "optic chiasm",
+          "cabergoline"
+        ],
+        "synonyms": [
+          "prolactin-secreting tumor",
+          "pituitary milk tumor"
+        ],
+        "category": "Endocrinology"
+      }
+    ]
+  }
+}

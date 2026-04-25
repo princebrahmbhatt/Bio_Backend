@@ -1,0 +1,496 @@
+{
+  "version": "1.0",
+  "category": "Molecular Biology",
+  "topics": [
+    {
+      "id": "molecular-dna-structure-deep",
+      "topic": "Molecular Architecture of DNA",
+      "category": "Molecular Biology",
+      "level": "Foundation",
+      "keywords": [
+        "phosphodiester",
+        "major groove",
+        "minor groove",
+        "antiparallel",
+        "hydrogen bonding"
+      ],
+      "synonyms": [
+        "DNA molecular topology",
+        "nucleic acid chemistry"
+      ],
+      "summary": "The high-resolution structural details of the DNA double helix, including bond angles, groove interactions, and thermodynamic stability.",
+      "details": "### Definition\nMolecular DNA structure explains the precise spatial arrangement of atoms within the deoxyribonucleic acid polymer.\n\n### Core Concept\nDNA is a right-handed helix (B-DNA) with a diameter of roughly 2nm. The strands are antiparallel, running in opposite 5' to 3' directions.\n\n### Mechanism\nThe helix features 'Major' and 'Minor' grooves. Most DNA-binding proteins (like transcription factors) recognize specific sequences by interacting with the Chemical groups exposed in the Major groove. Stability is provided by hydrogen bonds between bases and the 'pi-stacking' interactions between the flat aromatic rings of adjacent bases.\n\n### Clinical Relevance\nIntercalating drugs, such as Doxorubicin used in cancer treatment, physically wedge themselves between these base stacks, unwinding the helix and causing irreversible DNA damage during replication.\n\n### Summary\nThe physical topology of DNA is not just a storage format but a complex chemical surface that dictates how the genetic code is read and regulated.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Chromosome_DNA_Gene_unannotated.svg/1280px-Chromosome_DNA_Gene_unannotated.svg.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/KIvBn6gfRgY"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/30196048"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "rna-types-structure",
+      "topic": "RNA Classes and Structural Complexity",
+      "category": "Molecular Biology",
+      "level": "Foundation",
+      "keywords": [
+        "mRNA",
+        "tRNA",
+        "rRNA",
+        "snRNA",
+        "ribozymes"
+      ],
+      "synonyms": [
+        "RNA molecular diversity",
+        "transcriptome components"
+      ],
+      "summary": "The various categories of RNA molecules beyond protein-coding templates, and their unique catalytic and structural roles.",
+      "details": "### Definition\nRibonucleic acid (RNA) is a single-stranded nucleic acid that plays multiple roles in information transfer and catalysis.\n\n### Core Concept\nUnlike DNA, RNA can fold into complex 3D shapes (much like proteins), allowing it to act both as a carrier of information and as an enzyme (ribozyme).\n\n### Mechanism\nKey types include: mRNA (template), tRNA (adapters), rRNA (ribosome structure), and snRNA (splicing). The 2' hydroxyl group on the ribose sugar makes RNA more chemically reactive and less stable than DNA, which is suited for its role as a temporary messenger.\n\n### Clinical Relevance\nRNA-based therapeutics (like mRNA vaccines or antisense oligonucleotides) leverage this chemical nature to deliver transient genetic instructions without permanently altering the host's chromosomal DNA.\n\n### Summary\nRNA represents the functional, dynamic arm of the genome, bridging the gap between stable genetic storage and active protein synthesis.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/4QYZ.png/1280px-4QYZ.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/O1TetEto1Is"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41901444/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "protein-folding-molecular",
+      "topic": "The Molecular Basis of Protein Folding",
+      "category": "Molecular Biology",
+      "level": "Foundation",
+      "keywords": [
+        "chaperones",
+        "hydrophobic effect",
+        "denaturation",
+        "chaperonins",
+        "tertiary structure"
+      ],
+      "synonyms": [
+        "proteodynamics",
+        "conformational folding"
+      ],
+      "summary": "The thermodynamic and enzymatic process of a polypeptide chain assuming its functional three-dimensional configuration.",
+      "details": "### Definition\nProtein folding is the physical process by which a polypeptide folds into its characteristic and functional three-dimensional structure from a random coil.\n\n### Core Concept\nFolding is driven by the 'Hydrophobic Effect'—the tendency of nonpolar side chains to aggregate in the interior of the protein to minimize contact with water.\n\n### Mechanism\nMost proteins require the assistance of specialized 'Chaperone' proteins (like Heat Shock Proteins) to prevent premature aggregation and to guide them through the complex energetic landscape of correct folding.\n\n### Clinical Relevance\nMisfolded proteins are toxic. In neurodegenerative diseases like Alzheimer's or Parkinson's, misfolded protein aggregates (amyloids) form plaque-like structures that trigger neuronal death and brain atrophy.\n\n### Summary\nA protein's function is entirely dependent on its flawless folding; the sequence of amino acids is merely the blueprint for this final structural reality.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Protein_structure.png/1280px-Protein_structure.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/HSCUAjZQhXI"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11365921/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "molecular-macromolecular-complexes",
+      "topic": "Macromolecular Assemblies",
+      "category": "Molecular Biology",
+      "level": "Foundation",
+      "keywords": [
+        "ribosome",
+        "polymerase",
+        "quaternary structure",
+        "multi-subunit",
+        "cooperativity"
+      ],
+      "synonyms": [
+        "molecular machines",
+        "supramolecular complexes"
+      ],
+      "summary": "Large-scale functional units of the cell formed by the orchestrated interaction of multiple proteins and nucleic acids.",
+      "details": "### Definition\nMacromolecular assemblies are high-order clusters of molecules (proteins, RNAs, or lipids) that work together as a single functional machine.\n\n### Core Concept\nMany cellular tasks are too complex for a single molecule. The ribosome, for example, is a massive assembly of dozens of proteins and several RNAs.\n\n### Mechanism\nThese assemblies are held together by weak, non-covalent interactions (hydrogen bonds, ionic forces), allowing for rapid assembly and disassembly. Interaction between subunits often exhibits 'cooperativity,' where the activity of one part influences the entire machine.\n\n### Clinical Relevance\nViruses are essentially supramolecular assemblies. Understanding how the viral capsid proteins assemble into a protective shell provides targets for drugs that block viral 'encapsidation.'\n\n### Summary\nThe cell operates largely through these massive molecular machines, which represent the highest level of non-living organization before achieving life.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/V5hhrDFo8Vk"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41989231"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "dna-replication-molecular-detail",
+      "topic": "Molecular Mechanics of DNA Replication",
+      "category": "Molecular Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "leading strand",
+        "lagging strand",
+        "primase",
+        "ligase",
+        "topoisomerase"
+      ],
+      "synonyms": [
+        "duplication mechanics",
+        "replication detailed pathway"
+      ],
+      "summary": "The enzymatically complex process of genome duplication, focusing on the asynchronous activity of the replication fork.",
+      "details": "### Definition\nDNA replication is the biological process of producing two identical replicas of DNA from one original DNA molecule.\n\n### Core Concept\nBecause DNA pol can only synthesize in the 5' to 3' direction, the 'lagging strand' must be synthesized in short, back-stitched segments called Okazaki fragments.\n\n### Mechanism\nHelicase unwinds the DNA, while Topoisomerase relieves the physical strain (tension) caused by unwinding. Primase lays down a short RNA starter (primer). DNA Polymerase then builds the new strand. Finally, DNA Ligase seals the gaps between fragments on the lagging strand.\n\n### Clinical Relevance\nFluoroquinolone antibiotics (like ciprofloxacin) work by inhibiting bacterial topoisomerases. The bacteria cannot relieve replication tension, causing their DNA to break and the cell to die.\n\n### Summary\nReplication is a high-speed, high-precision mechanical process that requires the perfect coordination of over a dozen specialized enzymes.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Chromosome_DNA_Gene_unannotated.svg/1280px-Chromosome_DNA_Gene_unannotated.svg.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/xvWdIi6_fGg"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2639860/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "transcription-initiation-molecular",
+      "topic": "Molecular Mechanism of Transcription",
+      "category": "Molecular Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "TATA box",
+        "RNA Polymerase II",
+        "promoter",
+        "elongation",
+        "termination"
+      ],
+      "synonyms": [
+        "RNA synthesis mechanics",
+        "transcriptional machinery"
+      ],
+      "summary": "The molecular steps of RNA synthesis, from the recruitment of polymerase to a specific gene site to the termination of the transcript.",
+      "details": "### Definition\nTranscription is the molecular process where a specific DNA segment is copied into RNA by the enzyme RNA polymerase.\n\n### Core Concept\nRegulation primarily occurs at 'Initiation'—the step where the cell decides whether or not to allow the polymerase to start reading a gene.\n\n### Mechanism\nGeneral transcription factors bind to the promoter (e.g., the TATA box) to recruit RNA Polymerase II. The DNA is unwound, and an RNA strand is built. The process continues (Elongation) until specific termination signals are reached, causing the polymerase to fall off.\n\n### Clinical Relevance\nRifampicin, a key drug for treating tuberculosis, selectively inhibits bacterial RNA polymerase. The bacteria can no longer transcribe their genes and effectively starve at the molecular level.\n\n### Summary\nTranscription is the primary decision-making step of the cell, dictating which parts of the genetic library are currently in use.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/ZrCx98CtJ_4"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41170544"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "translation-molecular-loading",
+      "topic": "Molecular Mechanics of Translation",
+      "category": "Molecular Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "aminoacyl-tRNA",
+        "peptidyl transferase",
+        "A-site",
+        "P-site",
+        "E-site"
+      ],
+      "synonyms": [
+        "protein translation detail",
+        "ribosomal mechanism"
+      ],
+      "summary": "The physical process of tRNA loading and translocation within the ribosome to build a polypeptide chain.",
+      "details": "### Definition\nTranslation is the molecular process and platform by which ribosomes synthesize functional proteins from mRNA instructions.\n\n### Core Concept\nEnergy is required at every step; the 'charging' of a tRNA with its amino acid is the essential step for ensuring translational accuracy.\n\n### Mechanism\nThe ribosome has three pockets: A (Aminoacyl), P (Peptidyl), and E (Exit). tRNAs enter the A-site, Move to the P-site where the peptide bond is formed (Peptidyl Transferase), and then exit via the E-site. This entire machine moves down the mRNA one triplet at a time (Translocation).\n\n### Clinical Relevance\nAminoglycoside antibiotics (like streptomycin) cause the ribosome to misread the mRNA codons. This produces 'junk' protein that toxic to the bacteria, quickly leading to cell death.\n\n### Summary\nTranslation is a high-speed molecular production line, converting the linear code of a transcript into a functional 3D protein product.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/80kxa1zApUM"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10094517/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "recombinant-dna-molecular",
+      "topic": "Molecular Tools and Recombinant DNA",
+      "category": "Molecular Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "restriction enzymes",
+        "plasmids",
+        "cloning",
+        "PCR",
+        "molecular ligation"
+      ],
+      "synonyms": [
+        "genetic engineering basics",
+        "biotechnology mechanics"
+      ],
+      "summary": "The laboratory techniques and molecular tools used to cut, paste, and amplify specific segments of DNA for research and medicine.",
+      "details": "### Definition\nRecombinant DNA technology involves the laboratory manipulation of DNA from different sources to create a new genetic combination.\n\n### Core Concept\nNature provides the tools: 'Restriction Enzymes' act as molecular scissors that cut DNA at specific codes, and 'Ligase' acts as the glue to join them back together.\n\n### Mechanism\nPCR (Polymerase Chain Reaction) allows scientists to create billions of copies of a tiny DNA sample in hours. Plasmids (small circular DNA) are used as 'vectors' to carry human genes into bacteria, effectively turning the bacteria into factories for human proteins.\n\n### Clinical Relevance\nNearly all human insulin used today is 'recombinant.' The human insulin gene was cloned into E. coli, which now produced pure human insulin on an industrial scale.\n\n### Summary\nBy repurposing the cell's own internal tools, molecular biology has achieved the ability to precisely edit and manufacture the building blocks of life.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/5ffl-0OYVQU"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3948433/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "epigenetic-code-histones",
+      "topic": "The Histone Code and Chromatin Regulation",
+      "category": "Molecular Biology",
+      "level": "Regulation",
+      "keywords": [
+        "acetylation",
+        "methylation",
+        "heterochromatin",
+        "euchromatin",
+        "nucleosome"
+      ],
+      "synonyms": [
+        "chromatin remodeling",
+        "histone modification"
+      ],
+      "summary": "The chemical modifications on histone 'tails' that dictate the accessibility of the genome and the silencing of specific genetic regions.",
+      "details": "### Definition\nThe Histone Code refers to the specific pattern of chemical modifications on histone proteins that influences gene expression or repression.\n\n### Core Concept\nDNA is not naked; it is wrapped around histones. If the wrapping is too tight (Heterochromatin), the genes are silent. If it is loose (Euchromatin), the genes are active.\n\n### Mechanism\nHistone Acetyltransferases (HATs) add acetyl groups to relax the chromatin 'packaging,' promoting gene expression. Histone Deacetylases (HDACs) remove them, tightening the packaging and silencing genes. DNA methylation often works alongside these changes to provide long-term silencing.\n\n### Clinical Relevance\nHeterochromatin maintenance is vital for stability. In some cancers, the cellular 'machinery' that silences non-coding junk DNA breaks down, leading to massive genomic instability and tumor progression.\n\n### Summary\nThe Histone Code is the physical mechanism of 'cell memory,' allowing different cell types to remember which genes they are allowed to use.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/OqRt723t33o"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11565546/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "operon-regulation-molecular",
+      "topic": "The Lac Operon: A Model of Regulation",
+      "category": "Molecular Biology",
+      "level": "Regulation",
+      "keywords": [
+        "inducer",
+        "repressor",
+        "operator",
+        "polycistronic",
+        "allosteric control"
+      ],
+      "synonyms": [
+        "prokaryotic gene regulation",
+        "bacterial gene control"
+      ],
+      "summary": "The classic molecular model of how bacterial cells turn gene clusters on or off based on the immediate availability of specific nutrients.",
+      "details": "### Definition\nAn operon is a functional unit of genomic DNA containing a cluster of genes under the control of a single promoter.\n\n### Core Concept\nThe Lac Operon demonstrates 'negative inducible' control: the genes for lactose digestion are only turned on when lactose is present AND glucose is absent.\n\n### Mechanism\nIn the absence of lactose, a 'Repressor' protein sits on the Operator, physically blocking RNA Polymerase. When lactose appears, it binds to the repressor (allosteric binding), causing it to fall off the DNA. This 'unlocks' the gene cluster for transcription.\n\n### Clinical Relevance\nWhile operons are rare in humans, the principle of 'Repressors' and 'Inducers' governing gene access is a universal mechanism of molecular life and drug action.\n\n### Summary\nThe Lac Operon provides the fundamental template for understanding how life uses feedback loops to ensure it only spends metabolic energy on the proteins it currently needs.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/LuOaEe89_HE"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41263563/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "post-transcriptional-processing",
+      "topic": "Post-Transcriptional Regulation",
+      "category": "Molecular Biology",
+      "level": "Regulation",
+      "keywords": [
+        "alternative splicing",
+        "RNA stability",
+        "poly-A tail",
+        "miRNA",
+        "editing"
+      ],
+      "synonyms": [
+        "RNA maturation regulation",
+        "transcript control"
+      ],
+      "summary": "The regulatory steps that occur after an RNA is made but before it is translated, including 'alternative splicing' to create protein diversity.",
+      "details": "### Definition\nPost-transcriptional regulation includes all mechanical steps that modify an RNA transcript before it is used for protein synthesis.\n\n### Core Concept\nA single human gene can produce many different proteins through 'Alternative Splicing'—the process of choosing which exons to keep.\n\n### Mechanism\nSpliceosomes remove introns and selectively join exons. The length of the 3' Poly-A tail acts as a 'molecular timer'—the shorter the tail, the faster the RNA is degraded. MicroRNAs (miRNAs) can bind to the RNA and flag it for immediate destruction or block its translation.\n\n### Clinical Relevance\nAbout 15% of human genetic diseases are caused by splicing errors (like spinal muscular atrophy). Drugs are now being developed (ASOs) that can 're-direct' the spliceosome to fix these errors.\n\n### Summary\nRegulation doesn't end when the transcript is finished; the cell continues to 'edit' and 'time' its RNAs to achieve incredibly precise protein output levels.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/nz5rbvt64kE"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41935470"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "post-translational-modifications",
+      "topic": "Post-Translational Regulation",
+      "category": "Molecular Biology",
+      "level": "Regulation",
+      "keywords": [
+        "ubiquitination",
+        "phosphorylation",
+        "proteasome",
+        "glycosylation",
+        "cleavage"
+      ],
+      "synonyms": [
+        "protein maturation control",
+        "cellular protein lifecycle"
+      ],
+      "summary": "The chemical modifications and degradation pathways that control a protein's activity and lifespan after it has been synthesized.",
+      "details": "### Definition\nPost-translational modification (PTM) refers to the covalent and generally enzymatic modification of proteins following protein biosynthesis.\n\n### Core Concept\nA protein's activity can be toggled 'on' or 'off' instantly by adding a small tag (like phosphate or ubiquitin) without recreating the entire protein.\n\n### Mechanism\nPhosphorylation (via kinases) is the most common 'on' switch. Ubiquitination is the 'death tag'—it flags the protein for destruction by the cellular shredder, the Proteasome. Other PTMs (like glycosylation) are needed for the protein to be correctly secreted or embedded in the membrane.\n\n### Clinical Relevance\nProteasome inhibitors (like Bortezomib) are used to treat multiple myeloma. By blocking the protein 'shredder,' toxic junk proteins build up in the cancer cells and kill them.\n\n### Summary\nPTMs provide the cell with a high-speed regulatory keyboard, allowing for real-time control over the activity and destruction of every protein in the cytoplasm.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/nz5rbvt64kE"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41973391"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "molecular-genetics-cancer-mutations",
+      "topic": "Molecular Pathogenesis of Cancer",
+      "category": "Molecular Biology",
+      "level": "Clinical",
+      "keywords": [
+        "driver mutations",
+        "passenger mutations",
+        "p53",
+        "KRAS",
+        "genomic instability"
+      ],
+      "synonyms": [
+        "cancer molecular genetics",
+        "tumorigenesis mechanics"
+      ],
+      "summary": "The molecular 'drivers' of malignancy, focusing on the specific mutations in oncogenes and tumor suppressors that lead to uncontrolled cell division.",
+      "details": "### Definition\nMolecular pathogenesis describes the specific genetic and molecular changes that lead to the development and progression of cancer.\n\n### Core Concept\nCancer is caused by the accumulation of 'Driver Mutations'—changes in DNA that provide a selective growth advantage to the cell.\n\n### Mechanism\nPathogenic mutations typically affect the 'hallmarks' of cancer, such as bypassing the p53 'brake' (DNA repair system) or creating a constitutively active KRAS protein (permanent 'go' signal). These molecular failures lead to genomic instability, where the cell's DNA begins to mutate uncontrollably at ever-increasing rates.\n\n### Clinical Relevance\n'Molecular Profiling' of a patient's tumor allows doctors to identify the specific driver mutation. If a lung cancer is driven by an EGFR mutation, they can give a specific EGFR inhibitor instead of general chemotherapy.\n\n### Summary\nCancer is a disease of molecular regulation; the clinical tumor is merely the physical result of many hidden failures in the cell's genetic maintenance and signaling software.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/1mo80kTZgW4"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12699703/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "trinucleotide-repeat-disorders",
+      "topic": "Trinucleotide Repeat Disorders",
+      "category": "Molecular Biology",
+      "level": "Clinical",
+      "keywords": [
+        "Huntington disease",
+        "Fragile X",
+        "anticipation",
+        "slippage",
+        "neurodegeneration"
+      ],
+      "synonyms": [
+        "dynamic mutations",
+        "segmental duplication disease"
+      ],
+      "summary": "Diseases caused by the abnormal expansion of repetitive DNA sequences, leading to progressive neurological decline and the phenomenon of 'anticipation'.",
+      "details": "### Definition\nTrinucleotide repeat disorders are a set of genetic disorders caused by an abnormal increase in the number of copies of a repeated 3-nucleotide sequence.\n\n### Core Concept\nThese are 'dynamic mutations.' As the gene is passed to the next generation, the number of repeats often increases ('Slippage' during replication), leading to earlier and more severe disease—a process called 'Anticipation.'\n\n### Mechanism\nIn Huntington's disease (CAG repeats), the expanded sequence creates a 'polyglutamine' protein that is toxic to neurons. In Fragile X syndrome (CGG repeats), the excess repeats lead to massive DNA methylation, effectively 'shutting down' the entire gene.\n\n### Clinical Relevance\nMolecular testing can precisely count the number of repeats. A patient might have an 'intermediate' number of repeats, where they are healthy but have a high risk of passing a fully expanded, disease-causing gene to their children.\n\n### Summary\nTrinucleotide repeats illustrate the dangers of genomic 'stuttering,' where simple mechanical slippage during duplication results in devastating clinical syndromes.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/ohAh00iQFLY"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41697335"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "crispr-gene-therapy-clinical",
+      "topic": "CRISPR and Molecular Gene Therapy",
+      "category": "Molecular Biology",
+      "level": "Clinical",
+      "keywords": [
+        "Cas9",
+        "guide RNA",
+        "genome editing",
+        "ex vivo",
+        "vectors"
+      ],
+      "synonyms": [
+        "precision gene editing",
+        "therapeutic genomic modification"
+      ],
+      "summary": "The cutting-edge use of the bacterial CRISPR-Cas9 system to precisely edit human DNA as a treatment for previously incurable genetic diseases.",
+      "details": "### Definition\nCRISPR is a molecular tool that allows for precise, targeted sequence modification in a living cell's DNA.\n\n### Core Concept\nIt consists of two parts: 1) A 'Guide RNA' that finds the specific genetic error, and 2) Cas9, a molecular scissor that cuts the DNA at that exact spot, allowing for repair or replacement.\n\n### Mechanism\nIn gene therapy, a patient's cells are removed (ex vivo), edited in a lab using CRISPR or viral vectors to fix a mutation, and then infused back into the patient. For example, editing the genes in blood-forming stem cells can effectively 'cure' sickle cell anemia.\n\n### Clinical Relevance\nThe first CRISPR-based therapies for sickle cell and beta-thalassemia were recently approved by the FDA (2023), moving molecular gene editing from an experimental research tool to a standard of clinical care.\n\n### Summary\nMolecular gene therapy represents the ultimate clinical application of molecular biology: the ability to reach into a patient's cells and physically fix the root cause of an inherited disease.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/4QYZ.png/1280px-4QYZ.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/1viRt8jV-vk"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41918552/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "mitochondrial-dna-inheritance-diseases",
+      "topic": "Mitochondrial DNA and Maternal Inheritance",
+      "category": "Molecular Biology",
+      "level": "Clinical",
+      "keywords": [
+        "heteroplasmy",
+        "maternal line",
+        "non-Mendelian",
+        "metabolic failure",
+        "mtDNA"
+      ],
+      "synonyms": [
+        "mitochondrial genetics",
+        "maternal inheritance pathology"
+      ],
+      "summary": "The unique molecular biology of the mitochondrial genome, its maternal transmission, and the clinical result of its high mutation rate.",
+      "details": "### Definition\nMitochondrial genetics describes the inheritance and diseases of the 37 genes located strictly within the mitochondria, independent of the nucleus.\n\n### Core Concept\nmtDNA is inherited *only* from the mother. Because mitochondria lack the robust DNA repair systems of the nucleus, mtDNA mutates 10 to 100 times faster than nuclear DNA.\n\n### Mechanism\nDiseases (like MELAS or Leigh syndrome) often show 'Heteroplasmy'—a cell contains a mix of healthy and diseased mitochondria. Clinical symptoms only appear after the percentage of mutated mitochondria crosses a certain 'threshold.' These diseases almost always affect high-energy organs like the brain, heart, and skeletal muscle.\n\n### Clinical Relevance\n'Three-parent babies' (Mitochondrial Replacement Therapy) is a molecular technique to prevent these diseases. The healthy nucleus of the mother is moved into a donor egg with healthy mitochondria, effectively preventing the transmission of fatal mtDNA mutations.\n\n### Summary\nMitochondrial DNA represents a secondary, non-Mendelian genetic system that is essential for energy production but highly fragile due to its molecular location.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/yyM0yIOJ2yE"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10477912/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    }
+  ]
+}

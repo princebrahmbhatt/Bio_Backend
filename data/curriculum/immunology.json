@@ -1,0 +1,533 @@
+{
+  "version": "2.0",
+  "category": "Immunology",
+  "levels": {
+    "Foundation": [
+      {
+        "id": "innate-immunity-barriers-foundation",
+        "title": "Innate Immunity: The First Responders",
+        "summary": " The non-specific defense systems that provide immediate, general protection against any and all invaders.",
+        "definition": "Innate immunity refers to the antigen-specific defense mechanisms that a host uses immediately or within hours of exposure to an antigen, regardless of whether it has seen that antigen before.",
+        "core_concept": "**Fixed-Key Defense**: Innate cells use 'Pattern Recognition Receptors' (PRRs) to find 'PAMPs' (Pathogen-Associated Molecular Patterns)—biological signatures like 'flagella' or 'double-stranded RNA' that exist on bacteria/viruses but NOT on human cells.",
+        "mechanism": "1. **Physical Barriers**: Skin (acidic) and Mucus (traps germs).\n2. **Phagocytes**: Neutrophils and Macrophages that 'eat' and digest bacteria.\n3. **Complement System**: A cascade of proteins in the blood that 'punch holes' (MAC) in bacterial membranes.\n4. **Inflammation**: Triggered by histamine, it opens blood vessels to let immune 'soldiers' into the tissue.",
+        "clinical_relevance": "**Neutropenia**: When a chemotherapy patient has a low neutrophil count (phagocytes), they lose their 'First Responders'. A minor bacterial infection that a healthy person wouldn't even notice can become a life-threatening clinical 'Sepsis' within hours.",
+        "summary_content": "Innate immunity is fast, 'hard-wired', and has no memory. It acts as the 'Infantry' of the body, holding the line and sounding the alarm while the more specialized Adaptive immune system prepares its response.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/9/98/First_book_on_anatomy%2C_physiology%2C_and_hygiene_-_for_grammar_schools_and_families_%281849%29_%2814576777697%29.jpg"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/2-57bqFSJ1E"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3891700/"
+        ],
+        "books": [
+          "Janeway's Immunobiology",
+          "How the Immune System Works - Lauren Sompayrac"
+        ],
+        "keywords": [
+          "neutrophil",
+          "macrophage",
+          "complement",
+          "PAMP",
+          "inflammation"
+        ],
+        "synonyms": [
+          "non-specific immunity",
+          "native immune response"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "adaptive-immunity-memory-foundation",
+        "title": "Adaptive Immunity: Precision and Memory",
+        "summary": "The highly specific defense system that learns to recognize and remember individual pathogens for life.",
+        "definition": "Adaptive (Acquired) immunity is a sophisticated defense system that creates 'Antigen-Specific' responses and establishes long-term 'Immunological Memory'.",
+        "core_concept": "**The 'Wanted Poster'**: Adaptive immunity relies on **Antigen Presentation**. A cell 'shows' a piece of the invader to a T-cell or B-cell. Once identified, the system creates a specialized army specifically for *that* single strain of virus.",
+        "mechanism": "1. **B-Cells**: Produce **Antibodies** (the body's 'guided missiles') to neutralize invaders in the blood.\n2. **T-Cells**: Either 'Help' coordinate the war (Helper T) or directly 'Kill' infected human cells (Cytotoxic T).\n3. **Clonal Selection**: The one specific cell that 'recognizes' the virus is cloned millions of times to create an army.",
+        "clinical_relevance": "**Vaccination**: Vaccines 'trick' the adaptive system by showing it a harmless 'Wanted Poster' (an inactivated virus). The system builds its army and **Memory Cells**, so if the *real* virus ever enters, it is destroyed before the person even feels sick.",
+        "summary_content": "Adaptive immunity takes days to start, but it is incredibly powerful. Its most 'miraculous' clinical feature is memory; it ensures that once you survive a specific disease, you are often biologically 'immune' to it for the rest of your life.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/7_hiaCq2rew"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13041962/"
+        ],
+        "books": [
+          "The Immune System - Peter Parham"
+        ],
+        "keywords": [
+          "antigen",
+          "memory cell",
+          "clonal selection",
+          "vaccine",
+          "specificity"
+        ],
+        "synonyms": [
+          "acquired immunity",
+          "specific immune system"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "lymphatic-system-foundation-immunology",
+        "title": "The Lymphatic System: The Battlefield",
+        "summary": "The specialized plumbing of the immune system where 'cops and robbers' (cells and viruses) finally meet.",
+        "definition": "The lymphatic system is a network of tissues and organs that help rid the body of toxins and waste, facilitating the 'surveillance' of the body's fluids for pathogens.",
+        "core_concept": "**Filtering Stations**: The **Lymph Nodes** are the 'staging areas'. Foreign material is pulled from the tissues into the lymph fluid and carried to the nearest node, where thousands of immune cells are waiting to 'check' it for infection.",
+        "mechanism": "1. **Lymph Fluid**: Clear fluid leaked from blood vessels into tissues.\n2. **Lymphatic Vessels**: One-way 'pipes' (with valves) that carry fluid back to the heart.\n3. **Primary Organs (The Academy)**: Bone Marrow and Thymus—where immune cells are 'born' and 'trained'.\n4. **Secondary Organs (The Frontline)**: Lymph Nodes and Spleen—where immune cells actually 'fight'.",
+        "clinical_relevance": "**Lymphedema**: If these nodes are removed (common in cancer surgery) or blocked by parasites, the fluid can no longer drain. The limb swells to a massive size, leading to chronic discomfort and a high clinical risk of skin infections (Cellulitis).",
+        "summary_content": "Without the lymphatic system, the immune system would be 'blind'. It provides the physical infrastructure for immune cells to move, communicate, and trap the invaders that would otherwise spread unchecked through the body.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/QD9AdNXSQe4"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41859540/"
+        ],
+        "books": [
+          "Gray's Anatomy for Students"
+        ],
+        "keywords": [
+          "lymph node",
+          "spleen",
+          "thymus",
+          "bone marrow",
+          "surveillance"
+        ],
+        "synonyms": [
+          "immune plumbing",
+          "lymphoid tissues"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "antibody-structure-classes-foundation",
+        "title": "Antibody Structure and Isotypes",
+        "summary": " The 'Y-shaped' weapon of the immune system that can be customized to stick to any biological target.",
+        "definition": "An antibody (Immunoglobulin) is a large, Y-shaped protein produced by B-cells that is used by the immune system to identify and neutralize foreign objects.",
+        "core_concept": "**The 'Y' Design**: The base of the 'Y' (Fc region) is the handle for the immune system; the 'tips' of the Y (Fab regions) are the 'Sticky Hands' that are perfectly shaped to grab a specific part of a germ (**Epitope**).",
+        "mechanism": "There are five classes (Isotypes) with specific duties:\n1. **IgG**: High-volume, can cross the placenta to protect babies.\n2. **IgA**: Found in tears, saliva, and breast milk (the 'Mucosal' shield).\n3. **IgM**: The 'First Responder' (a giant 10-handed pentamer).\n4. **IgE**: Responsible for fighting parasites and (accidentally) causing allergies.\n5. **IgD**: Acts as a receptor on 'virgin' B-cells.",
+        "clinical_relevance": "**Blood Titers**: During a clinical check-up, doctors look for **IgM vs. IgG**. High IgM for 'Virus X' means you have a *current* infection. High IgG means you are *immune* from a past infection or vaccine.",
+        "summary_content": "Antibodies don't 'kill' viruses directly—they **Opsonize** them (tag them for eating) or **Neutralize** them (clog up their entry keys). They are the ultimate 'customizable ammunition' of the human body.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/zg61a3BoR8Y"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41200176/"
+        ],
+        "books": [
+          "Kuby Immunology"
+        ],
+        "keywords": [
+          "immunoglobulin",
+          "isotype",
+          "IgG",
+          "IgE",
+          "Fc region"
+        ],
+        "synonyms": [
+          "immunoglobulins",
+          "gamma globulins"
+        ],
+        "category": "Immunology"
+      }
+    ],
+    "Mechanism": [
+      {
+        "id": "antigen-presentation-mhc-mechanism",
+        "title": "Mechanism of Antigen Presentation (MHC)",
+        "summary": "How cells 'scream for help' by displaying pieces of an invader on their surface for the immune system to see.",
+        "definition": "Antigen presentation is the process by which 'MHC' proteins capture intracellular or extracellular peptide fragments and display them on the cell surface to T-cells.",
+        "core_concept": "**The MHC Handshake**: T-cells are 'legally blind'—they cannot see viruses floating by. They can ONLY see a virus if it is 'presented' on a specialized biological 'Serving Platter' called MHC (Major Histocompatibility Complex).",
+        "mechanism": "1. **MHC Class I**: Exists on **ALL** nucleated cells. If a cell is infected (e.g., with a virus), it puts a piece of the virus on MHC-I. This is a 'Kill Me' signal for **Cytotoxic T-cells**.\n2. **MHC Class II**: Exists ONLY on 'Professional' immune cells (Macrophages, B-cells). They eat the germ and show the 'Wanted Poster' to **Helper T-cells** to start the war.",
+        "clinical_relevance": "**Organ Transplant Rejection**: Every human has a unique set of MHC proteins (like a biological ID card). When you transplant a kidney, the recipient's T-cells see the 'Foreign' MHC as a 'giant multi-cellular invader' and attack it, which is why 'Matching' is a clinical requirement.",
+        "summary_content": "MHC proteins are the 'bridge' between the inside of a cell and the immune system. They ensure that the immune system always knows exactly what is happening inside the body's tissues, allowing for the precise targeted destruction of infected cells.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/j_kSmmEpvQk"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41798914/"
+        ],
+        "books": [
+          "Roitt's Essential Immunology"
+        ],
+        "keywords": [
+          "MHC-I",
+          "MHC-II",
+          "T-cell receptor",
+          "epitope",
+          "handshake"
+        ],
+        "synonyms": [
+          "immune display mechanics",
+          "antigen recognition"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "complement-cascade-mechanism-mac",
+        "title": "Mechanism of the Complement Cascade",
+        "summary": "The automatic 'exploding' chemical reaction in the blood that can shred bacteria in seconds.",
+        "definition": "The complement system is a part of the immune system that enhances (complements) the ability of antibodies and phagocytic cells to clear microbes.",
+        "core_concept": "**The Cascade Effect**: Complement proteins (C1-C9) float in the blood like 'inactive grenades'. Once the first one is 'pulled' (by an antibody or a germ surface), it triggers an unstoppable chain reaction.",
+        "mechanism": "1. **Opsonization (C3b)**: The germ gets 'slathered' in protein 'honey' that makes it easier for phagocytes to eat it.\n2. **Chemotaxis (C5a)**: A chemical 'smell' is released that calls millions of neutrophils to the site.\n3. **MAC (C5b-C9)**: The final proteins assemble into a 'drill' (the **Membrane Attack Complex**) that physically bores a hole in the bacteria, causing it to explode (Lysis).",
+        "clinical_relevance": "**Complement Deficiency**: Patients missing C5-C9 are highly susceptible to **Neisseria** infections (Meningitis). Without the 'MAC drill', their immune system cannot physically kill this specific tough-walled bacteria, leading to repeated life-threatening brain infections.",
+        "summary_content": "Complement is the body's 'Non-cellular Infantry'. It provides a rapid, chemical-based attack that bridges the gap between the innate and adaptive systems, ensuring that germs are slowed down and tagged before they can spread.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/2-57bqFSJ1E"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12567617/"
+        ],
+        "books": [
+          "Janeway's Immunobiology"
+        ],
+        "keywords": [
+          "C3b",
+          "MAC",
+          "lysis",
+          "cascade",
+          "opsonization"
+        ],
+        "synonyms": [
+          "complement system mechanics",
+          "blood immunity cascade"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "t-cell-activation-costimulation-mechanism",
+        "title": "Mechanism of T-Cell Activation: The Two-Key System",
+        "summary": "The biological 'Safety Lock' that prevents T-cells from accidentally attacking the body's own tissues.",
+        "definition": "T-cell activation is the process by which a naive T-cell becomes an 'Effector' cell, requiring matching of its receptor and a 'Co-stimulatory' signal.",
+        "core_concept": "**The Two-Key Rule**: To prevent 'Friendly Fire', a T-cell needs two signals to 'fire'. Signal 1 is finding its matching antigen. Signal 2 (Co-stimulation) is a 'Confirmation' from the immune cell that says 'Yes, I am sure this is a real threat'.",
+        "mechanism": "1. **Signal 1**: T-Cell Receptor (TCR) binds to MHC+Antigen.\n2. **Signal 2**: **B7** on the presenter cell binds to **CD28** on the T-cell.\n3. **Anergy**: If the T-cell gets Signal 1 but NO Signal 2, it goes into 'Permanent Sleep' (Anergy). This is how the body 'tolerates' its own harmless proteins.",
+        "clinical_relevance": "**Checkpoint Inhibitors (Cancer)**: Cancer cells 'hack' this system. They send a 'False Signal 2' (PD-L1) that tells T-cells 'Everything is fine'. Modern clinical drugs (like Keytruda) block this false signal, 'Unleashing' the T-cells to finally see and destroy the tumor.",
+        "summary_content": "Activation is a high-stakes decision. By requiring two separate chemical 'keys', the immune system ensures that it only launches its massive destructive power against real, verified pathogens, protecting the host's healthy organs from autoimmune damage.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/gR84OJ_EGxk"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13066252/"
+        ],
+        "books": [
+          "The Immune System - Peter Parham"
+        ],
+        "keywords": [
+          "TCR",
+          "CD28",
+          "costimulation",
+          "anergy",
+          "checkpoint"
+        ],
+        "synonyms": [
+          "T-lymphocyte activation",
+          "immune handshake mechanism"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "v-d-j-recombination-mechanism-diversity",
+        "title": "Mechanism of Antibody Diversity (V-D-J)",
+        "summary": " The genetic 'shuffling' that allows a human to create 100 trillion unique antibodies from only a few hundred genes.",
+        "definition": "V(D)J recombination is a unique form of genetic recombination that occurs only in developing B and T-cells to create the massive diversity of the immune repertoire.",
+        "core_concept": "**Genetic Origami**: The body doesn't have enough genes to make a 'special' antibody for every virus. Instead, it has boxes of 'Segments' (V, D, and J). Each new B-cell picks one segment from each box at random to build a 'Unique Receptor'.",
+        "mechanism": "1. **RAG Enzymes**: These 'DNA-cutters' physically slice the DNA strands.\n2. **Random Joining**: Segments are stitched together. This creates a unique 'ID' for that cell.\n3. **Junctional Diversity**: The 'stitching' is messy, adding or deleting a few random 'letters' at the join, which increases diversity by a factor of 1000.",
+        "clinical_relevance": "**SCID (Bubble Boy)**: Children born with broken RAG enzymes cannot 'shuffle their deck'. They can't make any functional B or T-cells. Without an immediate bone marrow transplant, they will clinical infection from 'anything' and die within months of birth.",
+        "summary_content": "V(D)J recombination is a purposeful, controlled 'Mutation' of your own DNA. It ensures that the human race is 'prepared' for viruses that don't even exist yet, by building a library of defenses that is mathematically larger than the number of stars in the galaxy.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/h9mqsllg1Cs"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41898796/"
+        ],
+        "books": [
+          "Molecular Biology of the Cell - Alberts"
+        ],
+        "keywords": [
+          "RAG",
+          "recombination",
+          "VDJ",
+          "diversity",
+          "gene shuffling"
+        ],
+        "synonyms": [
+          "somatic recombination",
+          "immune gene rearrangement"
+        ],
+        "category": "Immunology"
+      }
+    ],
+    "Regulation": [
+      {
+        "id": "immune-tolerance-central-peripheral-regulation",
+        "title": "Regulation of Tolerance: Self vs. Non-Self",
+        "summary": "The critical selection process that 'educates' immune cells to ignore your own body while attacking germs.",
+        "definition": "Immune tolerance is a state of unresponsiveness of the immune system to substances or tissues that have the potential to induce an immune response.",
+        "core_concept": "**Negative Selection**: In the Thymus (for T-cells) and Bone Marrow (for B-cells), young cells are 'tested'. If they react to the body's own 'Self' proteins, they are immediately forced to commit 'Suicide' (Apoptosis). Only 'Safe' cells are allowed into the blood.",
+        "mechanism": "1. **Central Tolerance**: Occurs in the 'Primary Organs'. High-affinity 'Self' reactors are deleted.\n2. **Peripheral Tolerance**: Occurs in the blood. If a 'dangerous' cell slips through, **Regulatory T-cells (Tregs)** follow it around and physically 'mute' its ability to start a fire.",
+        "clinical_relevance": "**Autoimmune Disease**: When this regulation fails, a 'Firefighter' starts attacking the 'House'. In **Type 1 Diabetes**, T-cells have lost tolerance for Insulin-producing cells and destroy them. In **Rheumatoid Arthritis**, they have lost tolerance for joint tissue.",
+        "summary_content": "Tolerance is the most important 'Regulatory' rule in the body. It transforms the immune system from a 'blind' destructive force into a 'discriminate' protector, defining the 'Self' as a neutral zone that must never be harmed.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/afM6_VFaIss"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13061671/"
+        ],
+        "books": [
+          "The End of Self-Help - Dr. James Hill"
+        ],
+        "keywords": [
+          "thymus",
+          "negative selection",
+          "Treg",
+          "apoptosis",
+          "MHC"
+        ],
+        "synonyms": [
+          "immunological self-tolerance",
+          "immune education regulation"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "cytokine-regulation-feedback-pro-anti",
+        "title": "Regulation via Cytokines: Pro- vs. Anti-Inflammatory",
+        "summary": "The chemical 'Twitter' feed of the immune system that turns the volume of the response up or down.",
+        "definition": "Cytokines are small signaling proteins that regulate the intensity and duration of the immune response by modulating cell behavior.",
+        "core_concept": "**The Balance**: It's a tug-of-war. **Pro-inflammatory** cytokines (IL-1, TNF) 'Turn Up' the fire to kill germs. **Anti-inflammatory** cytokines (IL-10, TGF-beta) 'Turn Down' the fire once the fight is over to prevent organ damage.",
+        "mechanism": "1. **Release**: Infected cells or macrophages release 'Alarms' (IL-1).\n2. **Cascade**: This triggers more cells to arrive and release their own cytokines.\n3. **Resolution**: Once the germ is gone, Helper T-cells switch gears and release 'The Peace signal' (IL-10), which tells the immune system to 'Stand Down' and start the repair process.",
+        "clinical_relevance": "**Cytokine Storm**: In severe COVID-19 or Sepsis, the 'Turn Up' signal gets stuck. The body makes so many pro-inflammatory cytokines that the 'fire' burns the patient's own lungs and kidneys, a failure of **Regulation** that can be fatal.",
+        "summary_content": "Cytokines are the language of immunity. Precise regulation of this 'language' ensures that inflammation is a 'surgical strike' rather than a 'scorched earth' policy, protecting the host's delicate tissues during the war against pathogens.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/TAqO0Mq19JQ"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41958655/"
+        ],
+        "books": [
+          "The Cytokine Handbook - Thomson"
+        ],
+        "keywords": [
+          "TNF",
+          "interleukin",
+          "IL-10",
+          "inflammation",
+          "resolution"
+        ],
+        "synonyms": [
+          "immune signaling regulation",
+          "cytokine balance"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "regulation-of-antibody-class-switching",
+        "title": "Regulation of Antibody Class Switching",
+        "summary": "How B-cells 'change the handle' of their antibody weapon to best match the type of germ they are fighting.",
+        "definition": "Class switch recombination (CSR) is a biological mechanism that changes a B-cell's production of immunoglobulin from one isotype to another (e.g., IgM to IgG).",
+        "core_concept": "**Adapting to the Enemy**: The 'Sticky Tip' stays the same, but the 'Base' (Fc region) is swapped. If the germ is in the gut, the cell switches to **IgA**; if it's a parasite, it switches to **IgE**.",
+        "mechanism": "1. **Signals**: Helper T-cells release specific cytokines (like IL-4).\n2. **DNA Splicing**: The B-cell physically 'cuts' its own DNA to remove the 'IgM gene' and replace it with the chosen 'IgG/A/E gene'.\n3. **Permanence**: Once a cell switches, it cannot go back to being an IgM producer.",
+        "clinical_relevance": "**Hyper-IgM Syndrome**: A clinical condition where B-cells can't switch. They are 'stuck' making only IgM. Because IgM is too big to leave the blood and go into the tissues, these patients have no 'localized' defense and suffer from constant infections of the lungs and skin.",
+        "summary_content": "Class switching is the 'versatility' of the immune system. It allows the same specific recognition 'ID' to be used in multiple different tactical ways—as a blood fighter (IgG), a mucosal shield (IgA), or a parasite-hunter (IgE).",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Antibody_IgG1_surface.png/1280px-Antibody_IgG1_surface.png"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/h9mqsllg1Cs"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/7486511"
+        ],
+        "books": [
+          "Molecular Biology of the Gene - Watson"
+        ],
+        "keywords": [
+          "isotype",
+          "IgA",
+          "IgE",
+          "CSR",
+          "cytokines"
+        ],
+        "synonyms": [
+          "isotype switching",
+          "B-cell versatility"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "regulation-h-l-a-diversity",
+        "title": "Regulation of HLA Diversity",
+        "summary": " The genetic regulation of 'Human Leukocyte Antigens' that determines our unique biological fingerprint and transplant compatibility.",
+        "definition": "HLA (Human Leukocyte Antigen) system is the human version of the MHC, regulated by a massive cluster of genes on Chromosome 6.",
+        "core_concept": "**Polygenism and Polymorphism**: Every person has multiple 'HLA genes' (A, B, C, DR, etc.), and each gene has thousands of possible versions (alleles) in the population. It is mathematically nearly impossible for two unrelated people to have the same HLA 'code'.",
+        "mechanism": "1. **Co-dominant Expression**: You express both the maternal and paternal HLA genes on every cell, maximizing the 'variety' of serving platters available to catch different viruses.\n2. **Haplotypes**: HLA genes are so close together that they are usually inherited as a 'block' or haplotype from each parent.",
+        "clinical_relevance": "**HLA and Disease Associations**: Specific HLA codes clinical 'predispositions'. If you have **HLA-B27**, you have a 100x higher risk for **Ankylosing Spondylitis** (a severe autoimmune spine disease). This allows for early genetic screening in families.",
+        "summary_content": "The regulation of HLA ensures that as a species, humans are diverse. By having millions of different HLA combinations in the population, it is impossible for a single 'super-virus' to hide from every human's immune system, ensuring the survival of the species.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/4kW7-xQO-Rs"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41909811/"
+        ],
+        "books": [
+          "HLA in Health and Disease - Robert Lechler"
+        ],
+        "keywords": [
+          "HLA-B27",
+          "haplotype",
+          "polymorphism",
+          "transplant",
+          "MHC"
+        ],
+        "synonyms": [
+          "HLA gene control",
+          "histocompatibility regulation"
+        ],
+        "category": "Immunology"
+      }
+    ],
+    "Clinical": [
+      {
+        "id": "hiv-aids-molecular-immunology-clinical",
+        "title": "HIV and AIDS: The Collapse of Control",
+        "summary": "A viral 'Special Ops' mission that specifically targets and destroys the general of the immune army—the Helper T-cell.",
+        "definition": "AIDS (Acquired Immunodeficiency Syndrome) is a chronic, potentially life-threatening condition caused by the Human Immunodeficiency Virus (HIV) which damages the immune system.",
+        "core_concept": "**The CD4 Target**: HIV uses its GP120 protein to 'lock' onto the **CD4 receptor**—found only on Helper T-cells. By killing the cell that coordinates the war, the rest of the immune system (phagocytes, B-cells) becomes 'leaderless' and stops working.",
+        "mechanism": "1. **Reverse Transcription**: HIV turns its RNA into DNA and inserts itself *permanently* into the human genome.\n2. **Latency**: The virus can hide for years inside T-cells.\n3. **T-cell Depletion**: Eventually, the production of new T-cells cannot keep up with the destruction. When the **CD4 count drops below 200**, the patient has clinical AIDS.",
+        "clinical_relevance": "**Opportunistic Infections**: Patients with AIDS don't die of the virus; they die of harmless 'germs' like fungal pneumonia (PCP) or rare cancers (Kaposi Sarcoma) that a healthy immune system would normally kill in seconds.",
+        "summary_content": "HIV represents the ultimate 'immune hack'. By destroying the master regulatory cell (Helper T), the virus essentially 'unplugs' the entire immune system, leaving the body defenseless against the biological world.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/HIV-budding-Color.jpg/1280px-HIV-budding-Color.jpg"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/5g1ijpBI6Dk"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41781051/"
+        ],
+        "books": [
+          "And the Band Played On - Randy Shilts"
+        ],
+        "keywords": [
+          "CD4 count",
+          "GP120",
+          "retrovirus",
+          "opportunistic",
+          "latency"
+        ],
+        "synonyms": [
+          "HIV infection",
+          "acquired immunodeficiency"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "anaphylaxis-type1-hypersensitivity-clinical",
+        "title": "Anaphylaxis: The Allergic Explosion",
+        "summary": "What happens when IgE and Mast Cells 'over-react' to a harmless peanut or bee sting, causing a whole-body emergency.",
+        "definition": "Anaphylaxis is a severe, potentially life-threatening allergic reaction (Type 1 Hypersensitivity) that occurs rapidly after exposure to an allergen.",
+        "core_concept": "**De-granulation**: Upon the 'second' exposure to an allergen, **IgE** antibodies sitting on **Mast Cells** snap together. This causes the cell to 'puke' (De-granulate) thousands of chemical bombs called **Histamine** all at once.",
+        "mechanism": "1. **Vasodilation**: Blood vessels open wide; blood pressure crashes (Shock).\n2. **Bronchoconstriction**: Airways tighten shut; the patient cannot breathe.\n3. **Angioedema**: Rapid swelling of the lips, tongue, and throat.",
+        "clinical_relevance": "**Epinephrine (Epi-Pen)**: The only clinical treatment. Epinephrine works as a 'physiological antagonist'—it does the exact opposite of histamine: it clamps the vessels (raising pressure) and forces the airways open, buying the patient time to get to a hospital.",
+        "summary_content": "Anaphylaxis is an 'Immunological Error'. The body mistakenly uses its powerful 'anti-parasite' weapons (IgE/Mast Cells) against a harmless protein, causing a systemic regulatory failure that can kill an adult in under 15 minutes.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/kO9sqzjjuuA"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13066213/"
+        ],
+        "books": [
+          "The Allergic March - Dr. Robert Wood"
+        ],
+        "keywords": [
+          "IgE",
+          "mast cell",
+          "histamine",
+          "epinephrine",
+          "allergen"
+        ],
+        "synonyms": [
+          "allergic shock",
+          "Type 1 hypersensitivity"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "rheumatoid-arthritis-autoimmunity-clinical",
+        "title": "Rheumatoid Arthritis (RA): Joint Autoimmunity",
+        "summary": "A chronic clinical condition where the immune system loses tolerance and slowly 'digests' the lining of the joints.",
+        "definition": "Rheumatoid Arthritis is a chronic inflammatory disorder that can affect more than just your joints, specifically an autoimmune attack on the 'Synovium' (joint lining).",
+        "core_concept": "**Rheumatoid Factor**: B-cells accidentally produce an antibody (RF) that attacks *other* human antibodies. These 'Immune Complexes' settle in the joints, triggering a permanent, non-stop inflammatory inferno.",
+        "mechanism": "1. **Pannus Formation**: The synovium grows into a thick, tumor-like mass of immune cells.\n2. **Bone Erosion**: Immune cells release 'enzymes' that physically eat the cartilage and bone.\n3. **Ulnar Drift**: The permanent destruction and scarring cause the fingers to 'drift' sideways out of the hand.",
+        "clinical_relevance": "**Biologics (TNF-Blockers)**: The clinical breakthrough of the decade. By injecting antibodies (like Humira/Enbrel) that 'mop up' the pro-inflammatory **TNF** before it can trigger the joints, we can stop the damage in its tracks and prevent permanent deformity.",
+        "summary_content": "RA is a failure of 'Self-Tolerance'. It transforms the body's primary defense system into a slow-moving destructive force that, if left untreated, results in the total destruction of the skeletal system's functional joints.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/EB5zxdAQGzU"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41948113/"
+        ],
+        "books": [
+          "Kelley and Firestein's Textbook of Rheumatology"
+        ],
+        "keywords": [
+          "synovium",
+          "TNF",
+          "rheumatoid factor",
+          "pannus",
+          "autoimmune"
+        ],
+        "synonyms": [
+          "autoimmune arthritis",
+          "RA disease"
+        ],
+        "category": "Immunology"
+      },
+      {
+        "id": "vaccine-types-mrna-clinical",
+        "title": "Vaccines: Artificial Immunization",
+        "summary": " The clinical use of the 'Memory' mechanism to protect millions from infectious diseases without them ever getting sick.",
+        "definition": "Vaccination is the administration of a vaccine to help the immune system develop protection from a disease, using safe versions or pieces of a pathogen.",
+        "core_concept": "**The Safe Stimulus**: A vaccine provides the 'Antigen' without the 'Pathogen'. It gives the immune system the 'Wanted Poster' so it can build 'Memory B and T cells' safely, providing 'Immunity' without the risk of real disease.",
+        "mechanism": "1. **Live-Attenuated**: A weak, non-dangerous version (e.g., MMR). Provides the strongest 'education'.\n2. **Inactivated**: A 'dead' virus (e.g., Polio). Safer for weak immune systems.\n3. **Subunit**: Just a piece of the germ's shell (e.g., Hep B).\n4. **mRNA (Modern)**: The vaccine provides the 'instructions' (mRNA) so your *own* cells temporarily build one piece of the virus protein (Spike) for the immune system to practice on.",
+        "clinical_relevance": "**Herd Immunity**: When enough of a population is vaccinated (usually ~90%), the virus has nowhere to hide. This protects 'un-vaccinatable' people (like newborns or cancer patients) by breaking the chain of clinical transmission.",
+        "summary_content": "Vaccines are the single most successful clinical intervention in human history. By exploiting the mathematical power of immunological memory, they have eradicated diseases like Smallpox and virtually eliminated Polio and Measles from most of the globe.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/LK-QG5XXgjQ"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13068133/"
+        ],
+        "books": [
+          "The Vaccine Book - Dr. Robert Sears"
+        ],
+        "keywords": [
+          "antigen",
+          "memory",
+          "mRNA vaccine",
+          "herd immunity",
+          "isotype"
+        ],
+        "synonyms": [
+          "immunization",
+          "inoculation"
+        ],
+        "category": "Immunology"
+      }
+    ]
+  }
+}

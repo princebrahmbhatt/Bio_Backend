@@ -1,0 +1,543 @@
+{
+  "version": "2.0",
+  "category": "Cardiology",
+  "levels": {
+    "Foundation": [
+      {
+        "id": "cardiac-anatomy-valves",
+        "title": "Cardiac Anatomy and Valvular Structure",
+        "summary": "The fundamental architecture of the heart, focusing on chambers, valves, and blood flow pathways.",
+        "definition": "The heart is a four-chambered muscular organ designed to pump blood through the circulatory system. Anatomically, it is divided into two superior **atria** (receiving chambers) and two inferior **ventricles** (pumping chambers).",
+        "core_concept": "The heart operates as a 'dual-pump' system. The right side manages the **Pulmonary Circuit** (low pressure), while the left side manages the **Systemic Circuit** (high pressure). The one-way flow is maintained by four valves: Tricuspid, Pulmonary, Mitral, and Aortic.",
+        "mechanism": "1. **Deoxygenated blood** enters the Right Atrium via the Venae Cavae.\n2. It passes through the **Tricuspid Valve** into the Right Ventricle.\n3. Contraction pushes blood through the **Pulmonary Valve** to the lungs.\n4. **Oxygenated blood** returns to the Left Atrium.\n5. It passes through the **Mitral Valve** into the thick-walled Left Ventricle.\n6. Powerful contraction ejects blood through the **Aortic Valve** into the Systemic circulation.",
+        "clinical_relevance": "**Valvular Heart Disease**: Dysfunction of these structures (Stenosis or Regurgitation) leads to heart failure. For example, Mitral Stenosis increases pulmonary pressure, leading to shortness of breath (Dyspnea). Clinical diagnosis often starts with 'Auscultation' (listening for murmurs).",
+        "summary_content": "Understanding the anatomical layout and valve mechanics is essential for diagnosing structural heart defects and flow-related pathologies. The left ventricle is the strongest chamber, reflecting its duty to pump against systemic resistance.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/f/f1/Polychaeta_anatomy_en.svg"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/dgAbpwp9gF8"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7737039/"
+        ],
+        "books": [
+          "Guyton and Hall Textbook of Medical Physiology",
+          "Netter's Atlas of Human Anatomy"
+        ],
+        "keywords": [
+          "atria",
+          "ventricle",
+          "mitral",
+          "aortic",
+          "circulatory system"
+        ],
+        "synonyms": [
+          "heart structure",
+          "cardiac morphology"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "cardiac-conduction-system-sa",
+        "title": "The Cardiac Conduction System",
+        "summary": "The electrical wiring of the heart that ensures synchronized contraction of chambers.",
+        "definition": "The cardiac conduction system is a collection of specialized heart muscle cells that initiate and distribute electrical impulses (Action Potentials) to trigger contraction.",
+        "core_concept": "**Autorhythmicity**: The heart generates its own beat. The **Sinoatrial (SA) Node** acts as the natural pacemaker because it has the fastest intrinsic rate of firing.",
+        "mechanism": "1. **SA Node Start**: Impulse begins in the right atrium.\n2. **Internodal Pathways**: Impulse spreads across both atria, causing contraction.\n3. **AV Node Delay**: The impulse slows at the Atrioventricular node to allow the ventricles to fill with blood.\n4. **Bundle of His**: Impulse travels down the interventricular septum.\n5. **Purkinje Fibers**: Rapid distribution of the impulse to the ventricular walls, causing synchronized 'bottom-up' contraction.",
+        "clinical_relevance": "**Arrhythmias**: Errors in this 'wiring' cause irregular heartbeats. 'Heart Block' occurs when the AV node fails to pass the signal. 'Atrial Fibrillation' involves chaotic electrical activity in the atria, increasing the risk of stroke due to blood pooling.",
+        "summary_content": "The electrical system ensures that atria contract before ventricles, maximizing cardiac output. The SA node sets the pace, but the AV node provides the critical 'safety delay' for mechanical filling.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/2027_Phases_of_the_Cardiac_Cycle.jpg/1280px-2027_Phases_of_the_Cardiac_Cycle.jpg"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/1kX6Tp8CWFw"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41964592"
+        ],
+        "books": [
+          "Braunwald's Heart Disease: A Textbook of Cardiovascular Medicine"
+        ],
+        "keywords": [
+          "SA node",
+          "AV node",
+          "Purkinje",
+          "action potential",
+          "pacemaker"
+        ],
+        "synonyms": [
+          "heart wiring",
+          "electrical heart system"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "intro-cardiac-muscle-histology",
+        "title": "Myocardial Histology: Intercalated Discs",
+        "summary": "The microscopic structure of heart muscle that allows it to act as a single functional unit.",
+        "definition": "Cardiac muscle (Myocardium) is a specialized, involuntary, striated muscle found only in the heart, characterized by branching fibers and Intercalated Discs.",
+        "core_concept": "**Functional Syncytium**: Because cardiomyocytes are electrically connected, they contract as a single unit. This prevents 'partial' heart beats and ensures maximum pumping force.",
+        "mechanism": "**Intercalated Discs** contain two vital structures:\n1. **Desmosomes**: Mechanical 'glues' that prevent cells from pulling apart during heavy contraction.\n2. **Gap Junctions**: Electrical channels that allow ions to flow directly between cells, enabling near-instantaneous spread of the action potential.",
+        "clinical_relevance": "**Myocardial Infarction (MI)**: During a heart attack, lack of oxygen kills these cells. Because they are post-mitotic (don't divide), the dead cells are replaced with non-contractile scar tissue (fibrosis), permanently reducing the heart's pumping efficiency.",
+        "summary_content": "The unique histology of the myocardium—especially the gap junctions within intercalated discs—is what allows thousands of individual cells to function as one powerful, synchronized pump.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/5/5d/The_frog_-_an_introduction_to_anatomy_and_histology_%281885%29_%2814578875868%29.jpg"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/uDXq6bcAkCg"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41877731/"
+        ],
+        "books": [
+          "Wheater's Functional Histology"
+        ],
+        "keywords": [
+          "cardiomyocyte",
+          "gap junction",
+          "desmosome",
+          "syncytium"
+        ],
+        "synonyms": [
+          "heart muscle microscopic",
+          "myocardial cell structure"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "coronary-circulation-foundation",
+        "title": "Coronary Arteries and Perfusion",
+        "summary": "The specific vascular network that supplies the heart muscle itself with oxygen-rich blood.",
+        "definition": "Coronary circulation is the circulation of blood in the blood vessels that supply the heart muscle (myocardium).",
+        "core_concept": "**Diastolic Perfusion**: Uniquely, the coronary arteries receive most of their blood flow during 'Diastole' (heart relaxation). During 'Systole' (contraction), the powerful muscle squeezes the vessels shut.",
+        "mechanism": "1. **Left Main Coronary**: Branches into the Left Anterior Descending (LAD) and Circumflex arteries, supplying the 'front' and 'side' of the left ventricle.\n2. **Right Coronary Artery (RCA)**: Supplies the right ventricle and the SA/AV nodes (in most people).\n3. **Coronary Sinus**: The major venous collector that returns deoxygenated blood from the muscle directly into the Right Atrium.",
+        "clinical_relevance": "**Coronary Artery Disease (CAD)**: Plaque buildup (Atherosclerosis) restricts flow. Sudden blockage of the LAD is often called the 'Widow Maker' because it knocks out the primary pumping muscle of the left ventricle.",
+        "summary_content": "The heart has the highest oxygen extraction rate of any organ. Because it only feeds itself during rest (diastole), high heart rates or clogged arteries rapidly lead to 'Ischemia' (oxygen deprivation).",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/A_man_having_a_Heart_Attack.png/1280px-A_man_having_a_Heart_Attack.png"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/TEcPhovaAg4"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12854847/"
+        ],
+        "books": [
+          "Hurst's The Heart"
+        ],
+        "keywords": [
+          "LAD",
+          "perfusion",
+          "diastole",
+          "ischemia",
+          "atherosclerosis"
+        ],
+        "synonyms": [
+          "heart blood supply",
+          "myocardial perfusion"
+        ],
+        "category": "Cardiology"
+      }
+    ],
+    "Mechanism": [
+      {
+        "id": "cardiac-cycle-wiggers-diagram",
+        "title": "The Cardiac Cycle and Wiggers Diagram",
+        "summary": "The step-by-step mechanical and electrical events that occur during a single heartbeat.",
+        "definition": "The cardiac cycle describes the sequence of events from the beginning of one heartbeat to the beginning of the next, encompassing both Systole (contraction) and Diastole (filling).",
+        "core_concept": "**Pressure Flow**: Blood moves only from areas of high pressure to areas of low pressure. Valves open and close based entirely on these pressure gradients between chambers.",
+        "mechanism": "1. **Isovolumetric Contraction**: All valves closed; ventricle pressure rises sharply.\n2. **Ventricular Ejection**: Aortic valve opens; blood rushes into circulation.\n3. **Isovolumetric Relaxation**: All valves closed; ventricle pressure drops.\n4. **Ventricular Filling**: Mitral valve opens; blood enters from the atrium.",
+        "clinical_relevance": "**Heart Sounds**: The 'Lubb' (S1) is the sound of the AV valves closing. The 'Dupp' (S2) is the semilunar valves closing. Extra sounds (S3 or S4) can indicate fluid overload or a 'stiff' ventricle, often seen in heart failure.",
+        "summary_content": "The Wiggers Diagram tracks pressure, volume, EKG, and heart sounds simultaneously. It reveals that the longest phase of the cycle is Diastole, which is critical for ventricular filling and coronary perfusion.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Wiggers_Diagram_2.svg/1280px-Wiggers_Diagram_2.svg.png"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/xamYVlNF5Zo"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41953378/"
+        ],
+        "books": [
+          "Guyton and Hall Textbook of Medical Physiology"
+        ],
+        "keywords": [
+          "systole",
+          "diastole",
+          "isovolumetric",
+          "S1 S2",
+          "Wiggers"
+        ],
+        "synonyms": [
+          "heartbeat mechanics",
+          "pressure-volume loop"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "cardiac-output-frank-starling",
+        "title": "Cardiac Output and Frank-Starling Law",
+        "summary": "How the heart regulates the volume of blood pumped per minute based on the body's needs.",
+        "definition": "Cardiac Output (CO) is the total volume of blood pumped by the ventricle per minute. It is calculated as **Heart Rate (HR) x Stroke Volume (SV)**.",
+        "core_concept": "**Preload and the Frank-Starling Law**: The more the heart muscle is stretched by incoming blood (Preload), the more powerfully it contracts. 'The heart pumps what it receives'.",
+        "mechanism": "1. **Heart Rate**: Influenced by the Sympathetic (increases) and Parasympathetic (decreases) nervous systems.\n2. **Stroke Volume**: Influenced by Preload (filling), Contractility (force), and Afterload (resistance).\n3. **The Rubber Band Analogy**: Just like a rubber band, a moderate stretch increases recoil force; however, over-stretching (as in dilated cardiomyopathy) leads to a loss of power.",
+        "clinical_relevance": "**Heart Failure with Reduced Ejection Fraction (HFrEF)**: When contractility fails, the Stroke Volume drops. The body compensates by increasing Heart Rate, but this eventually exhausts the heart, leading to pulmonary edema (fluid in lungs).",
+        "summary_content": "Cardiac output is highly dynamic. The Frank-Starling mechanism allows the heart to automatically adjust its output to match the volume of blood returning from the veins, ensuring balance between systemic and pulmonary flows.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Starling_RAP_combined.svg/1280px-Starling_RAP_combined.svg.png"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/0O3FfHPE9PU"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6990138/"
+        ],
+        "books": [
+          "Lilly - Pathophysiology of Heart Disease"
+        ],
+        "keywords": [
+          "preload",
+          "afterload",
+          "contractility",
+          "stroke volume",
+          "cardiac output"
+        ],
+        "synonyms": [
+          "heart pumping math",
+          "stroke volume regulation"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "hemodynamics-blood-flow-physics",
+        "topic": "Mechanism of Hemodynamics",
+        "title": "Mechanism of Hemodynamics",
+        "summary": "The physical laws (Poiseuille’s Law) that govern the pressure and flow of blood through the vessels.",
+        "definition": "Hemodynamics is the study of the physical factors that govern blood flow, primarily pressure, resistance, and the geometry of the vessels.",
+        "core_concept": "**Poiseuille’s Law**: Resistance to flow is inversely proportional to the 'fourth power' of the radius ($1/r^4$). This means a tiny decrease in a vessel's diameter causes a massive increase in resistance and blood pressure.",
+        "mechanism": "1. **Laminar vs. Turbulent Flow**: Normal blood flow is 'layered' (laminar). High velocity or obstructions cause 'turbulence' (noise), which clinicians hear as murmurs or bruits.\n2. **Compliance**: Large arteries (like the aorta) are highly elastic, allowing them to absorb the 'shock' of systolic pressure and maintain flow during diastole.",
+        "clinical_relevance": "**Hypertension**: Chronic narrowing of small arteries (arterioles) increases 'Total Peripheral Resistance' (TPR), forcing the heart to work harder. This leads to Left Ventricular Hypertrophy (thickening of the heart wall), a precursor to heart failure.",
+        "summary_content": "Hemodynamics explains why vessel diameter is the ultimate regulator of blood pressure. Even small changes in arterial 'tone' have exponential effects on the workload of the heart and the health of the organs.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/j_s5p0mLZ7s"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8638472/"
+        ],
+        "books": [
+          "The Cardiovascular System at a Glance"
+        ],
+        "keywords": [
+          "laminar",
+          "turbulent",
+          "resistance",
+          "Poiseuille",
+          "compliance"
+        ],
+        "synonyms": [
+          "blood flow physics",
+          "vascular resistance"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "myocardial-action-potential-mechanics",
+        "title": "Mechanism of the Myocardial Action Potential",
+        "summary": "The ionic shifts across cell membranes that allow the heart to execute contraction and relaxation.",
+        "definition": "A myocardial action potential is a brief change in voltage across the cardiomyocyte membrane, characterized by a unique 'Plateau Phase' caused by calcium entry.",
+        "core_concept": "**The Calcium Plateau**: Unlike skeletal muscle or nerves, heart muscle stays 'polarized' longer. This prevents 'Tetanus' (cramping), ensuring the heart always relaxes and fills before contracting again.",
+        "mechanism": "Phase 0: Rapid depolarization (Sodium influx).\nPhase 1: Brief repolarization (Potassium efflux).\nPhase 2: **Plateau phase** (Calcium influx balanced by potassium efflux).\nPhase 3: Rapid repolarization (Potassium efflux).\nPhase 4: Resting potential.",
+        "clinical_relevance": "**Long QT Syndrome**: Delay in the repolarization (Phase 3) extends the electrical cycle. This provides a 'window of vulnerability' for dangerous, life-threatening arrhythmias like Torsades de Pointes.",
+        "summary_content": "The cardiac action potential is highly specialized. The entry of Calcium during the plateau phase is what triggers the physical contraction (Excitation-Contraction Coupling), making calcium the vital link between electrical and mechanical heart function.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/SinusRhythmLabels.svg/1280px-SinusRhythmLabels.svg.png"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/Jk_9IhHVOTk"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41745334/"
+        ],
+        "books": [
+          "Berne & Levy Physiology"
+        ],
+        "keywords": [
+          "depolarization",
+          "calcium",
+          "plateau phase",
+          "sodium channel",
+          "potassium"
+        ],
+        "synonyms": [
+          "heart cell voltage",
+          "cardiac ionic currents"
+        ],
+        "category": "Cardiology"
+      }
+    ],
+    "Regulation": [
+      {
+        "id": "baroreceptor-reflex-regulation",
+        "title": "Short-Term Regulation: Baroreceptor Reflex",
+        "summary": "The second-to-second nervous system control that maintains stable Blood Pressure during posture changes.",
+        "definition": "The baroreceptor reflex is a rapid-response feedback loop that senses changes in blood pressure and adjusts heart rate and vessel tone to compensate.",
+        "core_concept": "**Negative Feedback**: Sensors in the **Carotid Sinus** and **Aortic Arch** detect the 'stretch' of the artery. If stretch falls (low pressure), the brain triggers a sympathetic 'surge' to raise pressure.",
+        "mechanism": "1. **Low Pressure detected**: Less firing from baroreceptors.\n2. **Medulla Processing**: The brain's cardiovascular center reduces Vagal tone and increases Sympathetic output.\n3. **Response**: Heart rate increases, and vessels constrict (Vasoconstriction), restoring pressure within seconds.",
+        "clinical_relevance": "**Orthostatic Hypotension**: When this reflex is slow (due to aging or medication), standing up quickly causes a sudden drop in blood pressure, leading to dizziness or fainting (Syncope).",
+        "summary_content": "The baroreceptor reflex is the primary 'thermostat' for blood pressure. It is designed for speed, allowing us to maintain brain perfusion whether we are lying down, standing up, or running.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/ajLgwCygHsc"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41918566/"
+        ],
+        "books": [
+          "Guyton and Hall Textbook of Medical Physiology"
+        ],
+        "keywords": [
+          "carotid sinus",
+          "medulla",
+          "vasoconstriction",
+          "syncope",
+          "vagus nerve"
+        ],
+        "synonyms": [
+          "blood pressure reflex",
+          "cardiovascular feedback"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "raas-system-long-term-regulation",
+        "title": "Long-Term Regulation: RAAS System",
+        "summary": "The hormonal system managed by the kidneys to regulate systemic blood pressure and fluid balance over hours and days.",
+        "definition": "The Renin-Angiotensin-Aldosterone System (RAAS) is a signaling pathway that increases blood pressure and blood volume through salt and water retention.",
+        "core_concept": "**Kidney Control**: The kidneys sense low flow (low pressure) and release **Renin**, triggering a cascade that ends in powerful vasoconstriction and salt retention.",
+        "mechanism": "1. **Renin** converts Angiotensinogen to Angiotensin I.\n2. **ACE (Lungs)** converts Angiotensin I to **Angiotensin II**.\n3. **Angiotensin II** is a massive vasoconstrictor and triggers **Aldostrone** release (Adrenal glands).\n4. **Aldosterone** causes the kidneys to reabsorb Sodium and Water, increasing overall blood volume.",
+        "clinical_relevance": "**ACE Inhibitors**: Drugs like Lisinopril block this system. They are the 'Gold Standard' for treating hypertension and protecting the heart from the damaging remodeling caused by chronic Angiotensin II exposure.",
+        "summary_content": "While the nervous system handles gravity (standing up), the RAAS system handles 'Hydration and Salt'. Overactivity of this system is a primary contributor to chronic high blood pressure and heart failure progression.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/BVUeCLt68Ik"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41895823/"
+        ],
+        "books": [
+          "The Kidney: Physiology and Pathophysiology"
+        ],
+        "keywords": [
+          "renin",
+          "angiotensin",
+          "aldosterone",
+          "ACE inhibitor",
+          "blood volume"
+        ],
+        "synonyms": [
+          "kidney heart regulation",
+          "fluid-electrolyte heart control"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "autonomic-nervous-regulation-heart",
+        "title": "Autonomic Nervous Control of the Heart",
+        "summary": "How the brain's 'Fight or Flight' and 'Rest and Digest' systems fine-tune cardiac performance.",
+        "definition": "Autonomic regulation is the extrinsic control of heart activity via the Sympathetic and Parasympathetic nervous systems.",
+        "core_concept": "**Sympathetic (Excitatory)** vs. **Parasympathetic (Inhibitory)**. Sympathetic nerves use **Norepinephrine** to 'push' the heart; the Vagus nerve uses **Acetylcholine** to 'brake' it.",
+        "mechanism": "1. **Sympathetic**: Binds to **Beta-1 receptors**, increasing Heart Rate (Chronotropy) and Contractility (Inotropy).\n2. **Parasympathetic**: Binds to **M2 receptors**, slowing the SA node and the AV node delay phase.\n3. **Vagal Tone**: At rest, the 'brakes' (Vagus) are on, keeping our heart rate at 60-100 instead of the SA node's inherent 100+.",
+        "clinical_relevance": "**Beta-Blockers**: These drugs (like Metoprolol) sit on those Beta-1 receptors, blocking the adrenaline surge. This 'quiets' the heart, making them life-saving for patients with fast arrhythmias or recovering from heart attacks.",
+        "summary_content": "The heart has an internal rhythm, but the brain provides the necessary adjustments for exercise or sleep. A high 'Heart Rate Variability' (the balance between these systems) is a key marker of a healthy, resilient cardiovascular system.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/1503_Connections_of_the_Parasympathetic_Nervous_System.jpg/1280px-1503_Connections_of_the_Parasympathetic_Nervous_System.jpg"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/KiouveG278Y"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/38980204"
+        ],
+        "books": [
+          "Neuroscience - Purves"
+        ],
+        "keywords": [
+          "vagus nerve",
+          "norepinephrine",
+          "beta-1",
+          "chronotropy",
+          "inotropy"
+        ],
+        "synonyms": [
+          "nervous system heart control",
+          "sympathetic heart regulation"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "anp-bnp-natriuretic-regulation",
+        "title": "Natriuretic Peptides: ANP and BNP",
+        "summary": "The 'anti-RAAS' hormones produced by the heart itself to lower blood pressure when it gets too high.",
+        "definition": "ANP (Atrial Natriuretic Peptide) and BNP (B-type Natriuretic Peptide) are hormones secreted by the heart in response to excessive 'stretch' (volume overload).",
+        "core_concept": "**Volume Safety Valve**: When the heart is too 'full' of blood, it senses the stretch and releases these peptides. They act like 'Natural Diuretics', forcing the kidneys to dump salt and water.",
+        "mechanism": "1. **Atrial Stretch**: Triggers ANP.\n2. **Ventricular Stretch**: Triggers BNP.\n3. **Action**: They inhibit Renin/Aldosterone, dilate blood vessels, and increase kidney filtration (GFR), ultimately reducing blood volume and pressure.",
+        "clinical_relevance": "**BNP Level (Lab Test)**: Doctors measure BNP in the blood to diagnose **Acute Heart Failure**. A very high BNP level is a clear clinical indicator that the heart is struggling under fluid overload and needs diuretics instantly.",
+        "summary_content": "ANP and BNP represent the heart's ability to act as an endocrine organ. They provide an essential check against the RAAS system, preventing excessive fluid accumulation and protecting the heart from catastrophic pressure spikes.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/FzeL1fcBwnE"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12594092/"
+        ],
+        "books": [
+          "Cardiovascular Physiology Concepts - Richard Klabunde"
+        ],
+        "keywords": [
+          "BNP lab test",
+          "diuresis",
+          "atrial stretch",
+          "natriuresis",
+          "fluid overload"
+        ],
+        "synonyms": [
+          "heart hormones",
+          "voluem overload peptides"
+        ],
+        "category": "Cardiology"
+      }
+    ],
+    "Clinical": [
+      {
+        "id": "myocardial-infarction-clinical-diagnosis",
+        "title": "Acute Myocardial Infarction (AMI)",
+        "summary": "The clinical presentation, diagnosis, and immediate treatment of a 'Heart Attack'.",
+        "definition": "A Myocardial Infarction (MI) is the necrosis (death) of heart muscle cells caused by a sudden, complete blockage of a coronary artery, usually due to a ruptured plaque.",
+        "core_concept": "**Time is Muscle**: The longer the artery is blocked, the more heart muscle dies permanently. Diagnosis is based on the 'M triad': Symptoms (Chest pain), EKG changes (ST-elevation), and Lab tests (Troponin).",
+        "mechanism": "1. **Plaque Rupture**: Triggers a blood clot (thrombosis).\n2. **Ischemia**: No oxygen. Cells switch to anaerobic metabolism (acid buildup).\n3. **Cell Death**: Membrane rupture releases **Cardiac Troponin** proteins into the blood.\n4. **Scarring**: Within weeks, the dead area is replaced with fibrous tissue that cannot contract.",
+        "clinical_relevance": "**STEMI vs. NSTEMI**: A 'STEMI' shows a 'tombstone' EKG and requires immediate 'Reperfusion' (opening the artery with a balloon/stent) within 90 minutes. 'NSTEMI' is a partial blockage but still requires aggressive medical management.",
+        "summary_content": "MI remains a leading cause of death. Clinical focus is on 'Rule In/Rule Out' using Troponin levels and immediate Intervention (Stenting) to save the salvageable muscle around the dead zone.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/T_b9U5gn_Zk"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41443140"
+        ],
+        "books": [
+          "The Only EKG Book You'll Ever Need"
+        ],
+        "keywords": [
+          "ST-elevation",
+          "troponin",
+          "stent",
+          "thrombosis",
+          "angina"
+        ],
+        "synonyms": [
+          "heart attack",
+          "coronary occlusion"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "congestive-heart-failure-chf-clinical",
+        "title": "Congestive Heart Failure (CHF)",
+        "summary": " The systemic syndrome where the heart can no longer pump enough blood to meet the metabolic demands of the body.",
+        "definition": "Heart failure is a multifaceted clinical syndrome characterized by a reduced ability of the ventricles to fill with (Diastolic) or eject (Systolic) blood.",
+        "core_concept": "**Pumping vs. Filling**: 'Systolic failure' is a weak heart (HFrEF); 'Diastolic failure' is a stiff heart that can't expand (HFpEF). Both lead to 'Congestion'—blood backing up into the lungs or legs.",
+        "mechanism": "1. **Backward failure**: Pressure builds in atria, then into the pulmonary/systemic veins.\n2. **Forward failure**: Reduced blood to kidneys and muscles.\n3. **Fluid Leak**: High venous pressure forces fluid into tissues, causing **Edema**.",
+        "clinical_relevance": "**Symptoms**: Shortness of breath when lying flat (Orthopnea), swollen ankles (Pitting Edema), and fatigue. Treatment involves **Diuretics** (to remove fluid) and agents to decrease the workload on the heart (ACE inhibitors).",
+        "summary_content": "CHF is the 'common endpoint' for many heart diseases. Management focuses on balancing fluid levels and blocking the body's 'maladaptive' hormonal compensation (like RAAS) that actually makes the failure worse long-term.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/Gsu8NT1yYes"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12912152/"
+        ],
+        "books": [
+          "Braunwald's Heart Disease"
+        ],
+        "keywords": [
+          "edema",
+          "orthopnea",
+          "ejection fraction",
+          "diuretic",
+          "congestion"
+        ],
+        "synonyms": [
+          "cardiac failure",
+          "fluid overload heart disease"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "valvular-aortic-stenosis-clinical",
+        "title": "Aortic Stenosis: The Aging Valve",
+        "summary": "The narrowing of the heart's main exit door, often caused by calcification in the elderly.",
+        "definition": "Aortic Stenosis (AS) is the narrowing of the aortic valve opening, which obstructs blood flow from the left ventricle into the aorta.",
+        "core_concept": "**Pressure Overload**: The left ventricle has to generate extreme pressure (often >200 mmHg) just to squeeze blood through the 'pinhole' opening of a calcified valve.",
+        "mechanism": "1. **Cause**: Age-related calcium buildup or congenital 'Bicuspid' valve.\n2. **Ventricular Squeeze**: Causes the wall to thicken (Hypertrophy).\n3. **Flow failure**: Eventually, the heart 'gives up', leading to the classic SAD triad (Syncope, Angina, Dyspnea).",
+        "clinical_relevance": "**Auscultation**: A classic 'Crescendo-Decrescendo' systolic murmur at the upper right sternal border. If severe, the only treatment is **Valve Replacement** (TAVR or Open Surgery)—there is no medicine to clear the calcium.",
+        "summary_content": "Aortic stenosis represents a mechanical failure of the heart's plumbing. Due to its chronic nature, the heart compensates for years to avoid failure, but once symptoms appear, the mortality rate is high without mechanical intervention.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/3t1n5szXriQ"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41893448/"
+        ],
+        "books": [
+          "Lilly - Pathophysiology of Heart Disease"
+        ],
+        "keywords": [
+          "calcification",
+          "murmur",
+          "TAVR",
+          "bicuspid",
+          "hypertrophy"
+        ],
+        "synonyms": [
+          "narrow heart valve",
+          "aortic valve calcification"
+        ],
+        "category": "Cardiology"
+      },
+      {
+        "id": "hypertension-silent-killer-clinical",
+        "title": "Hypertension: The Cardiovascular Load",
+        "summary": "The chronic clinical state of high blood pressure and its destructive impact on the heart, brain, and kidneys.",
+        "definition": "Hypertension (HTN) is a chronic medical condition in which the blood pressure in the arteries is persistently elevated (usually defined as >140/90 mmHg).",
+        "core_concept": "**The Silent Killer**: Most people with HTN have zero symptoms until they have a heart attack, stroke, or kidney failure. It acts as a chronic 'stress test' on every vessel in the body.",
+        "mechanism": "1. **Increased Afterload**: The heart must pump harder against high systemic resistance.\n2. **Endothelial Damage**: High-pressure 'shears' the inner lining of arteries, accelerating atherosclerosis.\n3. **Organ Damage**: Small vessels in the brain and kidneys burst or clog under the pressure.",
+        "clinical_relevance": "**Lifestyle and DASH Diet**: Lowering sodium and increasing exercise are first-line. If failed, a combination of medications (Thiazides, ACE inhibitors, Calcium Channel Blockers) is used to prevent the long-term 'remodeling' of the heart.",
+        "summary_content": "Hypertension is the single most modifiable risk factor for global cardiovascular death. Clinical control is not about feeling better today, but about preventing catastrophic failure of the heart and brain in ten years.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/rtPQHDWg-6M"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13062242/"
+        ],
+        "books": [
+          "Kaplan's Clinical Hypertension"
+        ],
+        "keywords": [
+          "systolic",
+          "diastolic",
+          "DASH diet",
+          "afterload",
+          "stroke risk"
+        ],
+        "synonyms": [
+          "high blood pressure",
+          "arterial hypertension"
+        ],
+        "category": "Cardiology"
+      }
+    ]
+  }
+}

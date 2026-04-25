@@ -1,0 +1,496 @@
+{
+  "version": "1.0",
+  "category": "Cell Biology",
+  "topics": [
+    {
+      "id": "cell-theory-foundation",
+      "topic": "The Cell Theory",
+      "category": "Cell Biology",
+      "level": "Foundation",
+      "keywords": [
+        "prokaryotes",
+        "eukaryotes",
+        "organelles",
+        "plasma membrane",
+        "cellular unit"
+      ],
+      "synonyms": [
+        "foundations of cytology",
+        "cell biology principles"
+      ],
+      "summary": "The unifying principle of biology stating that all living organisms are composed of cells, the basic unit of life.",
+      "details": "### Definition\nCell theory is a fundamental biological theory that states that all organisms are made up of one or more cells, and that cells are the basic structural and functional units of all living organisms.\n\n### Core Concept\nModern cell theory adds that energy flow occurs within cells, DNA is passed between cells, and all cells have the same basic chemical composition.\n\n### Mechanism\nThe primary distinction is between Prokaryotes (simple, no nucleus) and Eukaryotes (complex, nucleus-bound). Eukaryotic cells use specialized organelles to compartmentalize chemical reactions, allowing for greater size and complexity.\n\n### Clinical Relevance\nUnderstanding that the cell is the unit of life is essential for pharmacology: most drugs work by targeting specific cellular structures or signaling pathways to alter total organ function.\n\n### Summary\nCell theory provides the conceptual baseline for all biological study, reducing the complexity of life to the behavior of its individual microscopic building blocks.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/L3nH3KTNS3E"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41781591"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "plasma-membrane-structure",
+      "topic": "Structure of the Plasma Membrane",
+      "category": "Cell Biology",
+      "level": "Foundation",
+      "keywords": [
+        "fluid mosaic",
+        "phospholipid bilayer",
+        "cholesterol",
+        "integral proteins",
+        "glycocalyx"
+      ],
+      "synonyms": [
+        "cell membrane architecture",
+        "cytoplasmic membrane"
+      ],
+      "summary": "The dynamic, semi-permeable boundary of the cell, organized as a phospholipid bilayer with embedded proteins and carbohydrates.",
+      "details": "### Definition\nThe plasma membrane is the outer boundary of the cell that regulates the transport of materials entering and exiting the cell.\n\n### Core Concept\nThe 'Fluid Mosaic Model' describes the membrane as a sea of lipids in which proteins 'float,' allowing for both structural integrity and rapid lateral movement.\n\n### Mechanism\nPhospholipids form a bilayer with hydrophobic tails facing inward. Integral proteins span the membrane to act as channels or pumps. Carbohydrate chains attached to proteins (glycoproteins) form the glycocalyx, a sugary coating used for cell-to-cell recognition.\n\n### Clinical Relevance\nThe glycocalyx is essential for immune self-recognition. In many autoimmune diseases, the immune system mistakenly targets these surface carbohydrate/protein markers, leading to tissue destruction.\n\n### Summary\nThe plasma membrane is far from a passive bag; it is a highly active, selective filter and communication center that defines the life/non-life boundary.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/1/1a/Anatomy_and_physiology_of_animals_structure_plasma_membrane.jpg"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/K0HDlWx4Xxk"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/35839338"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "cytoskeleton-structure",
+      "topic": "The Cytoskeleton",
+      "category": "Cell Biology",
+      "level": "Foundation",
+      "keywords": [
+        "microtubules",
+        "actin filaments",
+        "intermediate filaments",
+        "tubulin",
+        "motor proteins"
+      ],
+      "synonyms": [
+        "cellular scaffolding",
+        "intracellular structural framework"
+      ],
+      "summary": "The network of protein fibers that provides structural support, facilitates intracellular transport, and enables cellular movement.",
+      "details": "### Definition\nThe cytoskeleton is a complex dynamic network of interlinking protein filaments and tubules that extend throughout the cytoplasm.\n\n### Core Concept\nIt is not a static scaffold but a highly dynamic system that can rapidly assemble and disassemble to change cell shape or move cargo.\n\n### Mechanism\nIt consists of three main components: 1) Microtubules (hollow tubulin tubes for transport), 2) Microfilaments (actin for contraction and shape changes), and 3) Intermediate filaments (for tensile strength and anchoring organelles).\n\n### Clinical Relevance\nCancer drugs like Taxol work by stabilizing microtubules, preventing them from disassembling. This halts the cell cycle during mitosis, effectively stopping the cancer cell from dividing.\n\n### Summary\nThe cytoskeleton provides the internal order and mechanical force needed for a cell to maintain its Three-dimensional structure and move materials internally.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/Msn9eOa2i8I"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41983703"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "eukaryotic-organelles",
+      "topic": "Eukaryotic Organelles",
+      "category": "Cell Biology",
+      "level": "Foundation",
+      "keywords": [
+        "nucleus",
+        "mitochondria",
+        "ER",
+        "Golgi",
+        "lysosomes",
+        "peroxisomes"
+      ],
+      "synonyms": [
+        "cellular subunits",
+        "intracellular compartments"
+      ],
+      "summary": "The specialized, membrane-bound structures within eukaryotic cells that perform dedicated metabolic and regulatory functions.",
+      "details": "### Definition\nOrganelles are specialized subunits within a cell that have a specific function and are usually separately enclosed within their own lipid bilayers.\n\n### Core Concept\nCompartmentalization allows for incompatible chemical reactions (like synthesis and digestion) to occur simultaneously in the same cell.\n\n### Mechanism\nKey organelles include: The Nucleus (DNA storage), Mitochondria (energy production), Endoplasmic Reticulum (ER—protein/lipid synthesis), Golgi Apparatus (packaging and shipping), and Lysosomes (waste digestion).\n\n### Clinical Relevance\nMitochondrial diseases (like LHON) result from defects in these 'power plants,' leading to severe energy failure in high-demand tissues like the brain and central nervous system.\n\n### Summary\nThe organization of a cell into specialized organelles is the foundation of the biological efficiency that allows for the complexity of multicellular life.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/2/27/Eukaryotic_Flagellum_TEM_and_Diagram.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/7FN1NBoV2u0"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41935501"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "protein-sorting-mechanism",
+      "topic": "Protein Sorting and Trafficking",
+      "category": "Cell Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "signal sequence",
+        "vesicles",
+        "clathrin",
+        "exocytosis",
+        "endocytosis"
+      ],
+      "synonyms": [
+        "intracellular transport",
+        "protein routing"
+      ],
+      "summary": "The molecular 'addressing' system and vesicle transport mechanisms that ensure proteins reach their correct cellular destinations.",
+      "details": "### Definition\nProtein trafficking is the process of moving proteins to the specific organelles or extracellular locations where they are required to function.\n\n### Core Concept\nNewly synthesized proteins contain a 'signal sequence'—a biological ZIP code that tells the cell where the protein belongs.\n\n### Mechanism\nProteins destined for secretion enter the Rough ER, travel to the Golgi in COPII vesicles, and are then packaged into secretory vesicles for exocytosis. Internal cargo is moved via motor proteins (dynein/kinesin) walking along microtubule tracks.\n\n### Clinical Relevance\nI-cell disease is a fatal condition where the 'addressing' enzyme for the lysosome is missing. Enzymes are accidentally secreted instead of sent to lysosomes, leading to a toxic buildup of waste inside cells.\n\n### Summary\nWithout a precise sorting and transport mechanism, the cell's specialized organelles would lack the functional proteins they need to operate.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/8/8e/Crystal_structure_of_Sec23aSec24aSec22_complexed_with_a_C-terminal_II_sorting_motif_-_Vesicle-trafficking_protein_SEC22b_5VNG.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/K2bGjTaNsnM"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41454471"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "mitochondrial-bioenergetics",
+      "topic": "Mitochondrial Bioenergetics",
+      "category": "Cell Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "ATP",
+        "chemiosmosis",
+        "proton pump",
+        "intermembrane space",
+        "matrix"
+      ],
+      "synonyms": [
+        "mitochondrial function",
+        "cellular energy mechanics"
+      ],
+      "summary": "The mechanism of energy conversion within mitochondria, where raw nutrients are transformed into the universal energy currency, ATP.",
+      "details": "### Definition\nBioenergetics is the study of how energy flows through living systems at the cellular and molecular level.\n\n### Core Concept\nMitochondria generate ATP through a process of chemiosmosis, converting chemical energy from food into an electrochemical gradient across a membrane.\n\n### Mechanism\nThe inner mitochondrial membrane is highly folded (cristae) to increase surface area. Protons (H+) are pumped into the intermembrane space, creating a massive concentration gradient. They then flow back into the matrix through ATP synthase, which spins to mechanically produce ATP.\n\n### Clinical Relevance\nMitochondrial 'uncouplers' are substances that allow protons to leak back across the membrane without going through ATP synthase. The energy is released as heat instead of ATP, which can lead to life-threatening hyperthermia.\n\n### Summary\nMitochondria represent the ultimate biological energy converters, acting as the microscopic engines that power every active cellular process.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/P2WD9jFePwo"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41985672"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "cell-cycle-mitosis",
+      "topic": "The Cell Cycle and Mitosis",
+      "category": "Cell Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "interphase",
+        "prophase",
+        "metaphase",
+        "anaphase",
+        "telophase",
+        "cytokinesis"
+      ],
+      "synonyms": [
+        "cell division phases",
+        "mitotic cycle"
+      ],
+      "summary": "The precisely ordered phases of growth and division that allow a single cell to create two genetically identical daughter cells.",
+      "details": "### Definition\nThe cell cycle is the series of events that take place in a cell leading to its division and duplication of its DNA.\n\n### Core Concept\nMitosis is the specific phase where the duplicated chromosomes are physically pulled apart into two separate nuclei.\n\n### Mechanism\nThe cycle consists of Interphase (G1, S, G2) and the M-phase (Mitosis). During Mitosis (PMAT), the spindle apparatus attaches to chromosomes, aligns them at the center, and pulls chromatids to opposite poles before the cell pinches in two (cytokinesis).\n\n### Clinical Relevance\nUnregulated progression through the cell cycle is the hallmark of cancer. Loss of checkpoint control allows cells to divide continuously despite massive DNA damage or environmental stress.\n\n### Summary\nThe cell cycle is a highly regulated, high-stakes process that ensures genetic continuity while allowing for the growth and repair of multicellular organisms.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/LUDws4JrIiI"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/38307244"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "signal-transduction-pathways",
+      "topic": "Signal Transduction Pathways",
+      "category": "Cell Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "ligands",
+        "receptors",
+        "phosphorylation cascade",
+        "second messengers",
+        "amplification"
+      ],
+      "synonyms": [
+        "cellular communication",
+        "intracellular signaling"
+      ],
+      "summary": "The conversion of an extracellular signal into a specific intracellular response through a cascade of molecular interactions.",
+      "details": "### Definition\nSignal transduction is the process by which a chemical or physical signal is transmitted through a cell as a series of molecular events.\n\n### Core Concept\nCells sense their environment using surface receptors. A tiny external signal (ligand) can trigger a massive internal response through signal amplification.\n\n### Mechanism\nCommon pathways involve G-protein coupled receptors (GPCRs) and protein kinases. A kinase attaches a phosphate group to another protein, changing its shape and function. This phosphorylation cascade continues until transcription factors are activated or metabolic enzymes are altered.\n\n### Clinical Relevance\nMany toxins, like Cholera toxin, work by permanently locking a signaling protein in the 'on' position. This leads to continuous, uncontrolled signaling (e.g., permanent chloride secretion, causing massive diarrhea).\n\n### Summary\nSignal transduction is how cells 'think' and 'respond,' allowing them to coordinate their behavior in the context of a larger tissue or organ system.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/zYX5a65LrXs"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41781406"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "cell-death-regulation",
+      "topic": "Regulation of Cell Death: Apoptosis",
+      "category": "Cell Biology",
+      "level": "Regulation",
+      "keywords": [
+        "programmed cell death",
+        "caspases",
+        "mitochondrial outer membrane permeabilization",
+        "Bcl-2",
+        "pyknosis"
+      ],
+      "synonyms": [
+        "cell suicide",
+        "controlled cellular disassembly"
+      ],
+      "summary": "The active, genetically programmed process of self-destruction that removes damaged or unnecessary cells while preventing tissue inflammation.",
+      "details": "### Definition\nApoptosis is a form of programmed cell death that occurs in multicellular organisms as a controlled, clean method of cell removal.\n\n### Core Concept\nUnlike necrosis (uncontrolled death/spillage), apoptosis involves the systematic shrinkage and fragmentation of the cell into 'apoptotic bodies' that are eaten by neighboring cells.\n\n### Mechanism\nIt is regulated by the Bcl-2 family of proteins. Pro-apoptotic signals cause the mitochondria to leak cytochrome c into the cytoplasm. This activates 'Caspases,' the enzymatic executioners that shred the cell's DNA and cytoskeleton.\n\n### Clinical Relevance\nFailure of apoptosis regulation is catastrophic: too little death leads to cancer (immortal cells), while too much death leads to neurodegeneration (loss of neurons in Alzheimer's).\n\n### Summary\nApoptosis is an essential regulatory process that maintains healthy tissue by balancing the birth of new cells with the timely removal of old or damaged ones.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/9ZoZx2FK9DE"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13025011/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "autophagy-regulation",
+      "topic": "Regulation by Autophagy",
+      "category": "Cell Biology",
+      "level": "Regulation",
+      "keywords": [
+        "lysosomal degradation",
+        "recycling",
+        "autophagosome",
+        "starvation response",
+        "protein aggregates"
+      ],
+      "synonyms": [
+        "cellular recycling",
+        "self-eating mechanism"
+      ],
+      "summary": "The 'self-eating' process used by cells to recycle damaged organelles and proteins during times of nutrient stress or damage.",
+      "details": "### Definition\nAutophagy is the natural, regulated mechanism of the cell that disassembles unnecessary or dysfunctional components.\n\n### Core Concept\nIt serves as the cellular 'waste disposal' and 'recycling center,' allowing cells to survive starvation by breaking down non-essential parts for fuel.\n\n### Mechanism\nit involves wrapping domestic cargo in a double-membrane vesicle called an autophagosome, which then fuses with a lysosome. Acidic enzymes inside digest the cargo into basic building blocks (amino acids, lipids) that are returned to the cytoplasm for reuse.\n\n### Clinical Relevance\nDefective autophagy is linked to Parkinson's disease. Without this clearing mechanism, toxic protein aggregates (Lewy bodies) build up in neurons, eventually killing them.\n\n### Summary\nAutophagy provides the essential quality control and resource management needed to keep a cell healthy and functional over long periods.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/9ZoZx2FK9DE"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41957523"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "membrane-potential-regulation",
+      "topic": "Regulation of Membrane Potential",
+      "category": "Cell Biology",
+      "level": "Regulation",
+      "keywords": [
+        "Na+/K+ pump",
+        "ion channels",
+        "resting potential",
+        "depolarization",
+        "hyperpolarization"
+      ],
+      "synonyms": [
+        "electrochemical balance",
+        "membrane voltage control"
+      ],
+      "summary": "The active regulation of the electrical charge difference across the cell membrane, essential for energy storage and rapid signaling.",
+      "details": "### Definition\nMembrane potential regulation is the process of maintaining a specific electrical voltage across the plasma membrane relative to the extracellular environment.\n\n### Core Concept\nAll living cells maintain a membrane potential, but 'excitable' cells like neurons and muscles can rapidly change this potential to send signals.\n\n### Mechanism\nThe Na+/K+ ATPase pump consumes about 25% of all cellular energy to maintain high K+ inside and high Na+ outside. Gated ion channels can open or close in response to voltage, chemicals, or pressure, allowing ions to flow and changing the membrane potential instantly.\n\n### Clinical Relevance\nDigitalis (a heart medication) work by partially inhibiting the Na+/K+ pump. This indirectly increases intracellular calcium, making the heart muscle contract more forcefully in patients with heart failure.\n\n### Summary\nThe regulation of membrane potential provides the cellular battery needed to drive everything from nutrient uptake to the fastest thoughts in the brain.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/Jk_9IhHVOTk"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41346323"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "nuclear-transport-regulation",
+      "topic": "Regulation of Nuclear Transport",
+      "category": "Cell Biology",
+      "level": "Regulation",
+      "keywords": [
+        "nuclear pore complex",
+        "importin",
+        "exportin",
+        "Ran GTPase",
+        "nucleoplasm"
+      ],
+      "synonyms": [
+        "nucleocytoplasmic transport",
+        "nuclear gating"
+      ],
+      "summary": "The highly selective gating of molecules entering and exiting the nucleus, protecting the genome and regulating gene expression.",
+      "details": "### Definition\nNuclear transport refers to the mechanisms by which proteins and RNA are moved between the cytoplasm and the nucleus through the nuclear pore complex.\n\n### Core Concept\nmolecules smaller than 40kDa can diffuse freely, but larger functional proteins require 'shuttle' molecules and active energy to pass through the heavily guarded pores.\n\n### Mechanism\nProteins destined for the nucleus contain a Nuclear Localization Signal (NLS), which binds to 'Importin.' The Ran GTPase system provides the directional energy by maintaining a concentration gradient of Ran-GTP between the nucleus and cytoplasm, driving the import/export cycle.\n\n### Clinical Relevance\nCertain viruses, like the flu or HIV, have evolved 'decoy' NLS sequences that hijack the cell's own importins to smuggle the viral genome into the nucleus for replication.\n\n### Summary\nBy strictly controlling the movement of transcription factors and RNA, nuclear transport provides a critical layer of regulation for the genetic activity of the cell.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/rCNlG_j_gSM"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41581872"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "cancer-cell-biology",
+      "topic": "Biology of the Cancer Cell",
+      "category": "Cell Biology",
+      "level": "Clinical",
+      "keywords": [
+        "oncogenes",
+        "tumor suppressors",
+        "contact inhibition",
+        "angiogenesis",
+        "metastasis"
+      ],
+      "synonyms": [
+        "malignant cytology",
+        "onco-biology"
+      ],
+      "summary": "The specific cellular deviations that characterize malignancy, including uncontrolled growth, immortality, and the ability to invade distant tissues.",
+      "details": "### Definition\nCancer cell biology is the study of the unique cellular and molecular characteristics that distinguish malignant cells from their healthy counterparts.\n\n### Core Concept\nCancer cells ignore the 'social rules' of the multi-cellular tissue. They achieve 'replicative immortality' primarily by activating the enzyme telomerase to keep their DNA young forever.\n\n### Mechanism\nKey deviations include: 1) Self-sufficiency in growth signals, 2) Evading apoptosis, 3) Inducing angiogenesis (new blood vessels), and 4) Tissue invasion and metastasis. They also lose 'contact inhibition,' allowing them to pile up into tumors rather than forming a single layer.\n\n### Clinical Relevance\nTargeted therapies like Gleevec work by specifically blocking the hyperactive signaling proteins found only in cancer cells, slowing the growth of the tumor without killing healthy cells.\n\n### Summary\nCancer represents the absolute breakdown of the regulatory systems that usually ensure cells work together for the benefit of the organism as a whole.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/1mo80kTZgW4"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/39689262"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "lysosomal-storage-diseases",
+      "topic": "Lysosomal Storage Diseases",
+      "category": "Cell Biology",
+      "level": "Clinical",
+      "keywords": [
+        "Tay-Sachs",
+        "Gaucher",
+        "enzyme deficiency",
+        "waste accumulation",
+        "neurodegeneration"
+      ],
+      "synonyms": [
+        "inherited metabolic cytology",
+        "cytoplasmic waste disorders"
+      ],
+      "summary": "The clinical consequences of genetic defects in lysosomal enzymes, leading to the toxic accumulation of undigested metabolic waste within cells.",
+      "details": "### Definition\nLysosomal storage diseases (LSDs) are a group of inherited metabolic disorders caused by a failure of the cell's recycling center, the lysosome.\n\n### Core Concept\nWhen a specific digestive enzyme is missing, the substance it usually breaks down builds up and eventually kills the cell. Most LSDs affect the brain, as neurons are particularly sensitive to waste buildup.\n\n### Mechanism\nIn Tay-Sachs disease, a missing enzyme leads to the accumulation of lipids (gangliosides) in the brain, leading to rapid neurodegeneration and early death. In Gaucher disease, waste accumulates in white blood cells, leading to liver and spleen enlargement.\n\n### Clinical Relevance\nEnzyme Replacement Therapy (ERT) is now available for some LSDs. It involving injecting the missing enzyme into the patient, where it is taken up by the cells and sent to the lysosomes to clear the waste.\n\n### Summary\nLSDs demonstrate the vital importance of the cell's 'cleanup' systems, where the failure of a single digestive enzyme can lead to total system failure.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/2z3nSnBe8Vg"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12902244/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "viral-cell-hijacking",
+      "topic": "Viral Hijacking of Cell Machinery",
+      "category": "Cell Biology",
+      "level": "Clinical",
+      "keywords": [
+        "endocytosis",
+        "reverse transcriptase",
+        "budding",
+        "lysis",
+        "host factors"
+      ],
+      "synonyms": [
+        "virology cytology",
+        "viral-host interaction"
+      ],
+      "summary": "The cellular-level mechanics of how viruses enter, take over, and eventually destroy or permanently alter the host cell for their own replication.",
+      "details": "### Definition\nViral hijacking is the process by which a virus co-opts the cellular mechanisms of its host for its own genetic replication and protein synthesis.\n\n### Core Concept\nViruses are 'obligate intracellular parasites.' They lack their own metabolism and must use the host's ribosomes, energy, and enzymes to reproduce.\n\n### Mechanism\nViruses entry via receptor-mediated endocytosis or membrane fusion. Once inside, they release their genome. Retroviruses (like HIV) use reverse transcriptase to insert their DNA into the host genome. New viral particles are then assembled and released either by popping the cell (lysis) or pinching off the membrane (budding).\n\n### Clinical Relevance\nAnti-viral drugs work by targeting these specific hijacking steps. For instance, 'fusion inhibitors' keep the virus from ever entering the cell, while 'protease inhibitors' prevent the virus from assembling properly.\n\n### Summary\nViruses expose the vulnerability of the cell's highly efficient production machinery, which can be easily repurposed by a foreign genetic intruder.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/45/Herpes_simplex_virus_TEM_B82-0474_lores.jpg"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/xvWdIi6_fGg"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200216/"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    },
+    {
+      "id": "stem-cell-biology-clinical",
+      "topic": "Stem Cell Biology and Regeneration",
+      "category": "Cell Biology",
+      "level": "Clinical",
+      "keywords": [
+        "pluripotent",
+        "differentiation",
+        "regeneration",
+        "bone marrow transplant",
+        "iPS cells"
+      ],
+      "synonyms": [
+        "regenerative cytology",
+        "developmental cell biology"
+      ],
+      "summary": "The study of undifferentiated cells that can develop into specialized cell types and their revolutionary use in treating organ failure and tissue damage.",
+      "details": "### Definition\nStem cells are unspecialized cells that have the capacity to self-renew and to differentiate into one or more types of specialized cells.\n\n### Core Concept\nPluripotent stem cells (like embryonic stem cells) can become any cell in the body. Multipotent stem cells (like adult marrow cells) are more limited but still essential for daily tissue repair.\n\n### Mechanism\nRegeneration depends on 'asymmetric division,' where a stem cell divides to create one new stem cell and one cell that goes on to differentiate into a specialized tissue cell (like a red blood cell or neuron).\n\n### Clinical Relevance\niPS (Induced Pluripotent Stem) cells involve taking a regular adult skin cell and 'reprogramming' it back into a stem cell. This allows for the creation of patient-specific tissues for transplant without the risk of immune rejection.\n\n### Summary\nStem cell biology represents the frontier of modern medicine, aiming to move beyond treating symptoms to actually rebuilding diseased or damaged organ systems from the cellular level up.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/uUH5YI5dTOg"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/39570547"
+      ],
+      "books": [
+        "Molecular Biology of the Cell (Alberts)",
+        "Campbell Biology"
+      ]
+    }
+  ]
+}

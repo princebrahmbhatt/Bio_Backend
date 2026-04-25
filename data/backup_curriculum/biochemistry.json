@@ -1,0 +1,491 @@
+{
+  "version": "2.0",
+  "category": "Biochemistry",
+  "levels": {
+    "Foundation": [
+      {
+        "id": "biochem-amino-acids-foundation",
+        "title": "Amino Acids: The Building Blocks",
+        "summary": " The 20 fundamental molecular units that combine into the infinite variety of functional proteins.",
+        "definition": "Amino acids are organic compounds containing an amino group (-NH2), a carboxyl group (-COOH), and a side chain (R group) that is specific to each amino acid.",
+        "core_concept": "**The 'R' Group**: While the 'backbone' of every amino acid is the same, the 'R' group determines its personality—is it oily (Hydrophobic), acidic, or basic? This determines how the final protein will fold.",
+        "mechanism": "1. **Peptide Bond**: Dehydration synthesis reaction that links amino acids together.\n2. **Essential vs. Non-essential**: Humans can only build 11 amino acids; the other 9 (Essential) must be eaten in the diet.\n3. **Amphoterism**: They can act as both an acid and a base, allowing them to act as the body's primary 'Buffer' system.",
+        "clinical_relevance": "**Phenylketonuria (PKU)**: A genetic disorder where the body cannot process the amino acid Phenylalanine. If not corrected by diet, this amino acid builds up to toxic levels in the brain, causing severe intellectual disability. All babies are clinically screened for PKU at birth.",
+        "summary_content": "Amino acids are the 'Letters' of the biological alphabet. The sequence of these 20 units (Primary Structure) dictates the entire higher-level 3D shape and chemical function of the resulting protein.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/Pk4d9lY48GI"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41502210"
+        ],
+        "books": [
+          "Lehninger Principles of Biochemistry",
+          "Biochemistry - Stryer"
+        ],
+        "keywords": [
+          "R-group",
+          "peptide bond",
+          "essential",
+          "buffer",
+          "ammonia"
+        ],
+        "synonyms": [
+          "protein building blocks",
+          "biological monomers"
+        ]
+      },
+      {
+        "id": "enzyme-basics-foundation-biochem",
+        "title": "Enzymes: Biological Catalysts",
+        "summary": " The molecular machines that lower the energy 'price' of chemical reactions, making life possible.",
+        "definition": "Enzymes are protein molecules that act as biological catalysts, increasing the rate of chemical reactions without being consumed in the process.",
+        "core_concept": "**Lowering Activation Energy**: Chemical reactions are like 'hills'. Normally, they require too much heat/energy for a human cell. Enzymes provide a 'tunnel' through the hill, allowing the reaction to happen at body temperature.",
+        "mechanism": "1. **Active Site**: A specific pocket in the protein where the 'Substrate' (the thing being changed) fits perfectly ('Lock and Key').\n2. **Induced Fit**: The enzyme physically 'squeezes' the substrate to put stress on its chemical bonds.\n3. **Product Release**: The changed molecule is released, and the enzyme immediately resets to find the next substrate.",
+        "clinical_relevance": "**Enzyme Inhibitors as Drugs**: Most drugs in a pharmacy are enzyme blockers. For example, **Statins** block the HMG-CoA Reductase enzyme in the liver, physically stopping the production of cholesterol and preventing heart disease.",
+        "summary_content": "Life is a series of chemical reactions that would take 1,000 years to happen naturally. Enzymes accelerate these reactions by factors of billions, turning static chemistry into dynamic biology.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/LC5I8BsO18I"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11244229/"
+        ],
+        "books": [
+          "The Machinery of Life - David Goodsell"
+        ],
+        "keywords": [
+          "catalyst",
+          "active site",
+          "activation energy",
+          "substrate",
+          "inhibition"
+        ],
+        "synonyms": [
+          "biological catalysts",
+          "protein machines"
+        ]
+      },
+      {
+        "id": "metabolism-atp-energy-foundation",
+        "title": "ATP: The Universal Energy Currency",
+        "summary": "The rechargeable molecular battery that powers every single biological action from blinking to thinking.",
+        "definition": "Adenosine Triphosphate (ATP) is a high-energy molecule found in every cell. Its job is to store and supply the cell with needed energy.",
+        "core_concept": "**Phosphate Repulsion**: ATP has three phosphate groups packed together like a compressed spring. Because they are all negatively charged, they 'hate' being near each other. Cutting one off (hydrolysis) releases a massive burst of mechanical energy.",
+        "mechanism": "1. **Charging (Synthesis)**: The cell uses energy from food (glucose) to force a third phosphate onto ADP (loading the spring).\n2. **Spending (Hydrolysis)**: When energy is needed, the cell clips the bond, creating ADP and a 'Pi' (unloaded spring) and releasing exactly 7.3 kcal of energy.",
+        "clinical_relevance": "**Cyanide Poisoning**: Cyanide is a 'Currency Counterfeiter'. It blocks the enzyme (**Cytochrome C**) that built the ATP. The body has plenty of food (glucose), but it can no longer turn it into 'Cold Hard Cash' (ATP). The cell 'starves' in the middle of plenty and dies in minutes.",
+        "summary_content": "ATP is the universal facilitator of biology. No matter if you are a bacteria, a tree, or a human, your cells all 'speak the same language' of ATP, making it the most successful molecular design in the history of life.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/PK6HmIe2EAg"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/40643313"
+        ],
+        "books": [
+          "The Vital Question - Nick Lane"
+        ],
+        "keywords": [
+          "phosphate",
+          "ADP",
+          "hydrolysis",
+          "cyanide",
+          "homeostasis"
+        ],
+        "synonyms": [
+          "cellular energy",
+          "adenosine triphosphate"
+        ]
+      },
+      {
+        "id": "carbohydrate-structure-foundation-biochem",
+        "title": "Carbohydrates: Sugars and Starches",
+        "summary": " The primary fuel source and structural support molecules consisting of carbon, hydrogen, and oxygen.",
+        "definition": "Carbohydrates are biomolecules consisting of carbon (C), hydrogen (H) and oxygen (O) atoms, usually with a hydrogen–oxygen atom ratio of 2:1 (as in water).",
+        "core_concept": "**Glycosidic Bonds**: Carbohydrates can be simple 'Monosaccharides' (like **Glucose**, for fast fuel) or complex 'Polysaccharides' (like **Glycogen**, for long-term storage in the liver).",
+        "mechanism": "1. **Glucose**: Six-carbon ring, the primary fuel for the brain.\n2. **Fructose**: Fruit sugar, processed differently in the liver.\n3. **Polymers**: Plants link these into 'Cellulose' for wood/fiber; humans link them into 'Glycogen' for muscle/liver storage.",
+        "clinical_relevance": "**Lactose Intolerance**: A clinical failure to produce the enzyme 'Lactase'. Without it, the disaccharide sugar in milk cannot be 'cut' in half. It travels to the large intestine where bacteria ferment it, causing gas, bloating, and diarrhea.",
+        "summary_content": "Carbohydrates are the body's 'short-term' energy warehouse. While fats store energy for weeks, sugars are designed to be burned immediately to keep the blood glucose stable and the brain functioning.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/JxK5rZxbyQY"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11996817/"
+        ],
+        "books": [
+          "Biochemistry of Carbohydrates - Peter Kennedy"
+        ],
+        "keywords": [
+          "glucose",
+          "glycogen",
+          "sucrose",
+          "lactose",
+          "monosaccharide"
+        ],
+        "synonyms": [
+          "sugars",
+          "saccharides"
+        ]
+      }
+    ],
+    "Mechanism": [
+      {
+        "id": "glycolysis-step-by-step-mechanism",
+        "title": "Mechanism of Glycolysis",
+        "summary": "The ancient, 10-step manual for breaking down a molecule of glucose into energy, occurring in the cytoplasm.",
+        "definition": "Glycolysis is a metabolic pathway that converts glucose (C6H12O6) into pyruvate, releasing free energy used to form the high-energy molecules ATP and NADH.",
+        "core_concept": "**Investment and Payoff**: You have to spend money to make money. The first steps of glycolysis actually *consumer* 2 ATP to 'prime' the glucose molecule before it can be 'cracked' open to release 4 ATP.",
+        "mechanism": "1. **Glucose Activation**: Hexokinase adds a phosphate to glucose (Energy Invested).\n2. **The Cleavage**: The 6-carbon sugar is split into two 3-carbon pieces.\n3. **The Harvest**: High-energy electrons are caught by **NAD+**; phosphates are transferred to ADP to make **ATP**.\n4. **End Product**: Two molecules of **Pyruvate**.",
+        "clinical_relevance": "**The Warburg Effect**: Cancer cells 'addicted' to glycolysis. Even when oxygen is plenty, they choose to run glycolysis 200x faster than normal cells. Doctors use this clinically in **PET Scans**—they inject 'Glowing Glucose' into the patient, and the cancer lights up because it's eating all the sugar.",
+        "summary_content": "Glycolysis is the 'Emergency Power' system. It doesn't require oxygen, meaning it can provide a quick burst of energy for a 100m sprint, although it is 15 times less efficient than the oxygen-using pathways.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/gggC9vctvBQ"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41047442"
+        ],
+        "books": [
+          "The Vital Question - Nick Lane"
+        ],
+        "keywords": [
+          "pyruvate",
+          "NAD+",
+          "ATP",
+          "investment phase",
+          "cytoplasm"
+        ],
+        "synonyms": [
+          "glucose breakdown",
+          "anaerobic energy pathway"
+        ]
+      },
+      {
+        "id": "citric-acid-cycle-krebs-mechanism",
+        "title": "The Krebs Cycle: The Carbon Smasher",
+        "summary": "The hub of metabolism where fuel is stripped of its high-energy electrons and turned into CO2.",
+        "definition": "The Citric Acid Cycle (Krebs Cycle) is a series of chemical reactions used by all aerobic organisms to generate energy through the oxidation of acetyl-CoA.",
+        "core_concept": "**The Electron Harvest**: The goal of the Krebs cycle is NOT to make ATP. The goal is to 'strip' the high-energy electrons away from carbon atoms and put them into 'wagons' (**NADH** and **FADH2**) to be carried to the final energy factory.",
+        "mechanism": "1. **Step 1**: Acetyl-CoA (2C) joins with Oxaloacetate (4C) to make **Citric Acid** (6C).\n2. **Carbon Loss**: Two carbons are clipped off and breathed out as **CO2** (The primary source of the air you exhale).\n3. **Redox**: NAD+ is reduced to NADH.\n4. **Reset**: The cycle returns to Oxaloacetate to start again.",
+        "clinical_relevance": "**Thiamine (Vitamin B1) Deficiency**: The entry into this cycle requires B1. Chronic alcoholics often develop a deficiency, leading to **Wernicke-Korsakoff Syndrome**. Their brains literally 'run out of fuel' because they can't start the Krebs cycle, causing permanent memory loss and confusion.",
+        "summary_content": "The Krebs cycle is the 'Grand Central Station' of your cells. It's not just for sugar; your body turns fat (Ketones) and proteins into Acetyl-CoA and feeds them into this same cycle to extract energy.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/rr7IRYLqleg"
+        ],
+        "articles": [],
+        "books": [
+          "Life Ascending - Nick Lane"
+        ],
+        "keywords": [
+          "acetyl-CoA",
+          "CO2",
+          "NADH",
+          "mitochondria",
+          "oxidative"
+        ],
+        "synonyms": [
+          "TCA cycle",
+          "Krebs cycle mechanics"
+        ]
+      },
+      {
+        "id": "oxidative-phosphorylation-etc-mechanism",
+        "title": "Oxidative Phosphorylation: The ATP Factory",
+        "summary": "The final, oxygen-dependent stage of metabolism that generates 90% of the body's energy.",
+        "definition": "Oxidative phosphorylation is a process in which ATP is formed as a result of the transfer of electrons from NADH or FADH2 to O2 by a series of electron carriers.",
+        "core_concept": "**Chemiosmosis**: It's like a 'Hydroelectric Dam'. The cell pumps 'Protons' (H+) into a tight space, creating a massive 'pressure'. The only way out is through a tiny spinning turbine called **ATP Synthase**, which makes ATP as it spins.",
+        "mechanism": "1. **The Chain**: Electrons flow through four protein complexes (I-IV).\n2. **Proton Pumping**: The energy from the electrons is used to pump H+ across the membrane.\n3. **Oxygen (The Final Sink)**: Oxygen catches the 'tired' electrons at the end, turning into **Water**. Without O2, the whole line stops immediately.\n4. **ATP Synthase**: The protons rush back through the turbine, snapping phosphates onto ADP.",
+        "clinical_relevance": "**Cyanide and Rotenone**: These 'Inhibitors' clog the chain. Carbon Monoxide also blocks Complex IV. This 'stops the turbine', causing the cell to crash and die almost instantly. This is why we need to breathe: we need oxygen purely to catch the electrons at the end of the line.",
+        "summary_content": "Oxidative phosphorylation is the masterpiece of bioenergetics. It represents the conversion of 'Chemical Pressure' (the proton gradient) into 'Physical Motion' (The ATPase turbine) into 'Biological Storage' (ATP).",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/jU2lnPwTXP0"
+        ],
+        "articles": [],
+        "books": [
+          "Power, Sex, Suicide: Mitochondria and the Meaning of Life - Nick Lane"
+        ],
+        "keywords": [
+          "mitochondria",
+          "ATP synthase",
+          "electron chain",
+          "oxygen",
+          "gradient"
+        ],
+        "synonyms": [
+          "ETC",
+          "chemiosmotic coupling"
+        ]
+      },
+      {
+        "id": "enzyme-kinetics-michaelis-menten-mechanism",
+        "title": "Mechanism of Enzyme Kinetics",
+        "summary": "The mathematical rules that predict how fast an enzyme can work and when it will reach its 'Max Speed'.",
+        "definition": "Enzyme kinetics is the study of the chemical reactions that are catalyzed by enzymes, specifically the speed (Velocity) at which they operate.",
+        "core_concept": "**Vmax and Km**: $Vmax$ is the 'Top Speed' of the enzyme when it's totally saturated. $Km$ is the 'Affinity'—it tells us how much 'fuel' (substrate) we need to reach half-speed. A low $Km$ means the enzyme is very 'sticky' and efficient.",
+        "mechanism": "1. **Competitive Inhibition**: A drug 'competes' for the same active site. $Km$ increases (you need more fuel to fight the drug), but $Vmax$ stays the same.\n2. **Non-competitive Inhibition**: A drug binds elsewhere and 'breaks' the enzyme's shape. $Vmax$ drops (the factory is broken), and no amount of extra fuel can fix it.",
+        "clinical_relevance": "**Methanol Poisoning**: If someone drinks toxic methanol, doctors give them **Ethanol** (regular alcohol). Why? Ethanol is a 'Competitive Inhibitor'. It occupies the enzyme (Alcohol Dehydrogenase) so it can't process the toxic methanol into blindness-causing acid, giving the kidneys time to safely pee out the methanol.",
+        "summary_content": "Understanding enzyme kinetics is the difference between 'Toxic' and 'Therapeutic' in clinical medicine. It allows scientists to design drugs that perfectly 'tweak' the speed of the body's machinery without breaking it.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/X_YXTWU2maY"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/26402311"
+        ],
+        "books": [
+          "Biochemical Calculations - Irwin Segel"
+        ],
+        "keywords": [
+          "Vmax",
+          "Km",
+          "Michaelis-Menten",
+          "inhibition",
+          "affinity"
+        ],
+        "synonyms": [
+          "enzyme velocity math",
+          "MM kinetics"
+        ]
+      }
+    ],
+    "Regulation": [
+      {
+        "id": "regulation-glycogen-metabolism-hormones",
+        "title": "Regulation of Glycogen: Storage vs. Release",
+        "summary": "The reciprocal regulation that ensures the liver either stores sugar or releases it, but never both at the same time.",
+        "definition": "Glycogen regulation is the hormonal control of 'Glycogenolysis' (breakdown) and 'Glycogenesis' (building) via the phosphorylation of enzymes.",
+        "core_concept": "**Opposite Switches**: One hormone (Glucagon) 'Phosphorylates' (adds a phosphate to) the enzymes. This turns the 'Breakdown' enzyme ON and the 'Building' enzyme OFF. High sugar (Insulin) does the exact opposite.",
+        "mechanism": "1. **Fasting**: Glucagon and Epinephrine trigger **cAMP**. This activates **Phosphorylase kinase**, which starts the massive release of sugar from the liver.\n2. **Feeding**: Insulin activates **Protein Phosphatase 1**, which 'strips' the phosphates off, turning off the breakdown and starting the 'Storage' machinery.",
+        "clinical_relevance": "**Von Gierke Disease**: A genetic clinical condition where the 'Release' enzyme (Glucose-6-phosphatase) is broken. The child can 'Store' sugar perfectly, but they cannot 'Release' it. Between meals, their blood sugar crashes dangerously, requiring them to drink cornstarch every 4 hours to survive.",
+        "summary_content": "Glycogen regulation is the ultimate example of 'Economic Efficiency'. By using the same chemical 'Switch' (phosphate) to turn one factory on and the other off, the cell prevents a 'Futile Cycle' and ensures energy is always headed in the right direction.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/NL6ETs9k3Wk"
+        ],
+        "articles": [],
+        "books": [
+          "Biochemistry - Berg & Tymoczko"
+        ],
+        "keywords": [
+          "glycogen",
+          "phosphorylation",
+          "AMP",
+          "insulin",
+          "fasting"
+        ],
+        "synonyms": [
+          "glucose storage regulation",
+          "glycogen control"
+        ]
+      },
+      {
+        "id": "regulation-allosteric-feedback-inhibition",
+        "title": "Regulation via Allosteric Modulators",
+        "summary": " The 'Automatic Shut-off' system where the final product of a factory travels back to the beginning to tell it to stop.",
+        "definition": "Allosteric regulation is the regulation of an enzyme by binding an effector molecule at a site other than the enzyme's active site (the allosteric site).",
+        "core_concept": "**Feedback Inhibition**: If you have 1,000 molecules of ATP, you don't need to burn any more sugar. ATP travels back to the very first step of glycolysis (PFK) and 'sticks' to a side-pocket on the enzyme, physically 'warping' its shape so it can't work anymore.",
+        "mechanism": "1. **Negative Allosteric**: Binding 'closes' the active site. (e.g., ATP on PFK).\n2. **Positive Allosteric**: Binding 'opens' the active site, making it more efficient. (e.g., AMP on PFK signals 'We are low on energy, speed up!').",
+        "clinical_relevance": "**Drug Design**: Most modern 'Clean' drugs are allosteric. Because they don't bind to the active site, they don't 'turn off' the protein completely; they just 'turn the volume down'. This allows for more precise clinical control with fewer side effects than traditional 'Competitive' blockers.",
+        "summary_content": "Allosteric regulation is the cell's 'Real-time Dashboard'. It allows enzymes to instantly sense the chemical environment (pH, energy levels, waste products) and adjust their speed in milliseconds without needing orders from the brain or nucleus.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/UWrJssS76XE"
+        ],
+        "articles": [],
+        "books": [
+          "The Dynamics of Living Systems - George Green"
+        ],
+        "keywords": [
+          "PFK",
+          "ATP",
+          "allosteric",
+          "feedback inhibition",
+          "modulator"
+        ],
+        "synonyms": [
+          "feedback control mechanics",
+          "enzymatic volume control"
+        ]
+      },
+      {
+        "id": "cholesterol-regulation-statins-hpa",
+        "title": "Regulation of Cholesterol: SREBP and Statins",
+        "summary": "How your cells sense when they have enough fat and turn off the internal fat factories.",
+        "definition": "Cholesterol homeostasis is the regulatory process that manages the synthesis, absorption, and transport of cholesterol within the body.",
+        "core_concept": "**Transcription Control**: If a cell is low on cholesterol, a protein called **SREBP** travels to the nucleus and turns 'ON' the gene for HMG-CoA Reductase (the fat factory). When cholesterol is high, it 'Handcuffs' SREBP to the ER, stopping the factory.",
+        "mechanism": "1. **HMG-CoA Reductase**: The 'Rate-limiting' step. This is the master switch for making your own cholesterol.\n2. **LDL Receptors**: The cell also regulates how many 'Vacuum Cleaners' (receptors) it puts on the surface to pull cholesterol out of the blood.",
+        "clinical_relevance": "**The Statin Loophole**: When you take a **Statin**, you block the factory. The cell senses it's 'Poor' and panics—it puts thousands of *extra* LDL receptors on its surface. These then 'suck' all the bad LDL out of your blood, which is the actual clinical reason statins lower your heart attack risk.",
+        "summary_content": "Cholesterol is a vital structural molecule for every cell membrane. Regulation ensures that the body maintains a balance between the 'Manufactured' cholesterol (liver) and 'Imported' cholesterol (diet), ensuring membranes are neither too runny nor too stiff.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/nurZ2nNovp8"
+        ],
+        "articles": [],
+        "books": [
+          "Williams Textbook of Endocrinology"
+        ],
+        "keywords": [
+          "statin",
+          "LDL",
+          "HMG-CoA",
+          "SREBP",
+          "hypolipidemic"
+        ],
+        "synonyms": [
+          "lipid regulation",
+          "sterol homeostasis"
+        ]
+      },
+      {
+        "id": "regulation-metabolic-ph-buffering",
+        "title": "Regulation of pH: The Bicarbonate Buffer",
+        "summary": "The vital chemical regulation that keeps your blood at exactly pH 7.4—any higher or lower and your proteins would melt.",
+        "definition": "The bicarbonate buffer system is an acid-base homeostatic mechanism involving the balance of carbonic acid (H2CO3) and bicarbonate (HCO3−) to maintain pH.",
+        "core_concept": "**Breathing vs. Peeing**: The lungs handle the 'Fast' regulation (breathing out acid as CO2). The kidneys handle the 'Slow' regulation (peeing out acid or saving bicarbonate 'shield' molecules).",
+        "mechanism": "1. **The Equation**: $CO_2 + H_2O \\leftrightarrow H_2CO_3 \\leftrightarrow H^+ + HCO_3^-$ \n2. **Alkalosis**: To stop your blood from being too basic, you slow your breathing to keep CO2 (acidic) in.\n3. **Acidosis**: To stop your blood from being too acidic, you breathe faster (hyperventilate) to dump CO2.",
+        "clinical_relevance": "**Diabetic Ketoacidosis (DKA)**: If a diabetic's blood becomes way too acidic, they develop 'Kussmaul Breathing'—deep, rapid, gasping breaths. This is a desperate clinical attempt by the regulatory system to 'blow off' as much CO2 acid as possible to save the patient's life.",
+        "summary_content": "pH regulation is the 'Stage' on which all other biochemistry happens. Without the bicarbonate buffer, the natural acids produced by muscle movement and digestion would rapidly drop your blood pH to fatal levels.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/oJ5jc0nH3h0"
+        ],
+        "articles": [],
+        "books": [
+          "The ABC of Acid-Base - John Davenport"
+        ],
+        "keywords": [
+          "pH",
+          "bicarbonate",
+          "CO2",
+          "homeostasis",
+          "Kussmaul"
+        ],
+        "synonyms": [
+          "blood pH control",
+          "buffer mechanics"
+        ]
+      }
+    ],
+    "Clinical": [
+      {
+        "id": "clinical-biochem-lactic-acidosis",
+        "title": "Lactic Acidosis: Metabolism in Crisis",
+        "summary": "The clinical state of oxygen failure, where the body is forced into 'Survival Mode' and produces toxic amounts of acid.",
+        "definition": "Lactic acidosis is a form of metabolic acidosis that occurs when there is excessive accumulation of L-lactate in the blood due to tissue 'Hypoxia' (lack of oxygen).",
+        "core_concept": "**The 'End of the Line'**: If you have no oxygen, the Electron Chain stops. The cell is forced to run *only* glycolysis. To keep glycolysis going, it must 'dump' its waste into **Lactic Acid**. If this happens across the whole body (Sepsis), the blood turns acidic, and the heart stops.",
+        "mechanism": "1. **Pyruvate to Lactate**: An emergency backup reaction that resets the NAD+ needed for sugar-burning.\n2. **Type A (Hypoxic)**: Caused by shock, hemorrhage, or heart failure.\n3. **Type B (Metabolic)**: Caused by drugs (like Metformin) or toxins that poison the mitochondria.",
+        "clinical_relevance": "**Sepsis Triage**: In the Emergency Room, the 'Lactate Level' is the most important lab. A high lactate (e.g. >4) is a clinical 'Red Alert' that the patient's organs are literally 'suffocating' even if they are still breathing, requiring immediate high-pressure fluids and antibiotics.",
+        "summary_content": "Lactic acidosis is the final biological 'white flag'. It indicates that the primary energy factories of the cell (Mitochondria) have completely failed and that the body is now running on a desperate, self-destructive backup system.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/2gui6XodFhY"
+        ],
+        "articles": [],
+        "books": [
+          "Critical Care Medicine - Parrillo & Dellinger"
+        ],
+        "keywords": [
+          "lactate",
+          "hypoxia",
+          "sepsis",
+          "anaerobic",
+          "shock"
+        ],
+        "synonyms": [
+          "lactic acid crisis",
+          "hypoxic metabolic failure"
+        ]
+      },
+      {
+        "id": "jaundice-bilirubin-biochem-clinical",
+        "title": "Jaundice: The Bilirubin Breakdown",
+        "summary": "The yellowing of the skin and eyes caused by the liver's inability to process the 'rust' from old red blood cells.",
+        "definition": "Jaundice (Icterus) is a clinical yellowing of the skin and sclera caused by high levels of **Bilirubin**, a yellow pigment formed from the breakdown of Heme.",
+        "core_concept": "**The Liver's Garbage Disposal**: Heme (iron protein) is toxic. The liver must 'Conjugate' it (add a sugar to it) to make it water-soluble so we can poop it out. If the liver is sick (Hepatitis), the 'garbage' builds up in the blood and leaks into the skin.",
+        "mechanism": "1. **Pre-hepatic**: Too many red blood cells dying (Hemolysis).\n2. **Hepatic**: The liver 'factory' is broken (Cirrhosis, Virus).\n3. **Post-hepatic**: The 'waste pipe' (Bile duct) is blocked by a gallstone.",
+        "clinical_relevance": "**Newborn Jaundice**: Babies' liver 'factories' aren't running at full speed yet. To fix the clinical yellowing, we put them under **Blue Light (Phototherapy)**. The light physically 'warps' the toxic bilirubin into a shape that the baby *can* pee out even without a working liver factory.",
+        "summary_content": "Jaundice is a visual 'Check Engine' light for the liver and gallbladder. By distinguishing between 'Conjugated' and 'Unconjugated' bilirubin in the lab, clinicians can pinpoint the exact location of the 'plumbing error' in the body's recycling system.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/_-JFqnBYmzc"
+        ],
+        "articles": [],
+        "books": [
+          "Schiff's Diseases of the Liver"
+        ],
+        "keywords": [
+          "bilirubin",
+          "heme",
+          "conjugation",
+          "phototherapy",
+          "liver"
+        ],
+        "synonyms": [
+          "icterus",
+          "hyperbilirubinemia clinical"
+        ]
+      },
+      {
+        "id": "vitamin-deficiency-scurvy-clinical",
+        "title": "Vitamin Key: Scurvy and B12 Anemia",
+        "summary": " The clinical impact of missing 'Co-enzymes'—the tiny helper molecules that enzymes need to function.",
+        "definition": "Vitamins are organic molecules that are essential micronutrients which an organism needs in small quantities for the proper functioning of its metabolism.",
+        "core_concept": "**The 'Hammer' needs a Handle**: Enzymes are the hammers; vitamins are the 'Handles' (co-enzymes). Without the handle, the hammer is useless. **Vitamin C** is the handle for the enzyme that builds **Collagen** (the 'glue' that holds your skin and vessels together).",
+        "mechanism": "1. **Scurvy (No Vit C)**: Collagen falls apart. Teeth fall out, old scars reopen, and blood vessels burst spontenously.\n2. **B12 Anemia**: B12 is needed for the enzyme that builds DNA for red blood cells. Without it, the body makes 'Mega' (giant) blood cells that don't work (**Pernicious Anemia**).",
+        "clinical_relevance": "**Alcoholism and B-Vitamins**: Chronic alcohol use blocks the absorption of B-vitamins in the gut. This leads to specialized clinical states like **Wernicke Encephalopathy**, where the brain literally disconnects from reality due to a lack of energy-processing 'handles'.",
+        "summary_content": "Vitamins represent the integration of 'Diet' and 'Biochemistry'. They are living proof that our biological machinery is not self-contained—it requires a constant input of complex molecules from the outside world to stay functional.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/HDtXNo-FQno"
+        ],
+        "articles": [],
+        "books": [
+          "Modern Nutrition in Health and Disease - Ross"
+        ],
+        "keywords": [
+          "scurvy",
+          "collagen",
+          "B12",
+          "co-enzyme",
+          "anemia"
+        ],
+        "synonyms": [
+          "micronutrient deficiency",
+          "vitamins in clinic"
+        ]
+      },
+      {
+        "id": "atherosclerosis-lipid-biochem-clinical",
+        "title": "Atherosclerosis: Lipid Biochemistry in the Wall",
+        "summary": "The clinical progression of plaque formation in the arteries, turning fatty 'junk' into life-threatening blockages.",
+        "definition": "Atherosclerosis is a pattern of the disease arteriosclerosis characterized by the development of an atheroma (plaque) in the artery wall.",
+        "core_concept": "**Oxidized LDL**: It's not just 'Having LDL' that's bad; it's when the LDL gets **Oxidized** (damaged). The immune system's macrophages 'see' this damaged fat and 'Eat it until they explode', turning into dead 'Foam Cells' that form the core of the plaque.",
+        "mechanism": "1. **Endothelial Injury**: High pressure or smoking 'cracks' the inner lining.\n2. **LDL Entry**: Fat leaks into the wall.\n3. **Foam Cell formation**: Macrophages eat the fat and get stuck.\n4. **Calcification**: The wall hardens like 'Concrete', losing its elasticity.",
+        "clinical_relevance": "**The Rupture**: The real clinical danger isn't the 'narrowing' (Stable Angina); it's when the 'Cap' on the plaque bursts. This triggers an instant blood clot, which is the exact mechanical cause of 95% of **Heart Attacks** and **Ischemic Strokes**.",
+        "summary_content": "Atherosclerosis is a 'Chronic Inflammatory' disease. It represents a perfect storm of bad biochemistry (LDL), poor lifestyle (smoking/high blood pressure), and a misguided immune response that turns our own healing cells into the 'bricks' of arterial wall destruction.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/g3kDdg8r6NY"
+        ],
+        "articles": [],
+        "books": [
+          "Braunwald's Heart Disease"
+        ],
+        "keywords": [
+          "LDL",
+          "foam cell",
+          "macrophage",
+          "oxidation",
+          "plaque rupture"
+        ],
+        "synonyms": [
+          "hardening of arteries",
+          "coronary plaque mechanics"
+        ]
+      }
+    ]
+  }
+}

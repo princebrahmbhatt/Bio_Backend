@@ -1,0 +1,425 @@
+{
+  "version": "1.0",
+  "category": "Biophysics",
+  "topics": [
+    {
+      "id": "intro-biophysics-life-physics",
+      "topic": "Foundations of Biophysics",
+      "category": "Biophysics",
+      "level": "Foundation",
+      "keywords": [
+        "thermodynamics",
+        "molecular forces",
+        "diffusion",
+        "energy",
+        "mechanics"
+      ],
+      "synonyms": [
+        "biological physics basics",
+        "physics of living systems"
+      ],
+      "summary": "The study of the physical principles that govern the structure and function of biological molecules, cells, and organisms.",
+      "details": "### Definition\nBiophysics is the application of the laws of physics to biological systems to understand how they work at a fundamental, mechanical level.\n\n### Core Concept\nBiology is not magic; it is governed by the laws of physics. Biophysics explores how energy (Thermodynamics) and force (Mechanics) shape the behavior of life.\n\n### Mechanism\nKey foundations include: 1) Molecular forces (hydrogen bonds, van der Waals), 2) Diffusion (random movement of molecules), and 3) Bioenergetics (how cells transform energy). Life exists in a state of 'Non-equilibrium thermodynamics'—it must constantly use energy to maintain its complex order against the entropy of the universe.\n\n### Clinical Relevance\nRadiation therapy for cancer is a clinical biophysical intervention. By understanding how high-energy particles interact with and break DNA strands (the physics of radiation), doctors can precisely destroy tumors while minimizing damage to healthy tissue.\n\n### Summary\nBiophysics provides the 'physical equations' of life, revealing the mechanical and energetic rules that all biological systems must follow to survive and reproduce.",
+      "images": [],
+      "videos": [],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4121177/"
+      ],
+      "books": []
+    },
+    {
+      "id": "molecular-biophysics-bonds",
+      "topic": "Forces in Molecular Biophysics",
+      "category": "Biophysics",
+      "level": "Foundation",
+      "keywords": [
+        "hydrogen bonding",
+        "electrostatic",
+        "hydrophobic effect",
+        "thermal energy",
+        "enthalpy"
+      ],
+      "synonyms": [
+        "intermolecular forces",
+        "biomolecular bond physics"
+      ],
+      "summary": "The physical forces that dictate the folding of proteins and the stability of the DNA double helix, operating at the scale of 10^-10 meters.",
+      "details": "### Definition\nMolecular biophysics explores the physical properties and interactions of biological macromolecules as the basis for their biological function.\n\n### Core Concept\nWhile strong 'Covalent' bonds build the molecule, weak 'Non-covalent' forces (hydrogen bonds, ionic, and hydrophobic interactions) are what allow the molecule to fold and move dynamically.\n\n### Mechanism\nThe 'Hydrophobic Effect' is the primary force driving protein folding—non-polar atoms 'hide' from water to minimize the system's energy. 'Thermal Fluctuations' (Brownian motion) mean that at body temperature, molecules are constantly vibrating and bending, providing the 'kick' needed to overcome energy barriers during enzyme reactions.\n\n### Clinical Relevance\nMany drugs work by using these same forces to 'stick' to a protein target. By calculating the 'Binding Enthalpy' (the heat released during binding), biophysicists can predict how tightly a possible drug will hold onto a viral target.\n\n### Summary\nThe physical 'tug-of-war' between these microscopic forces is what allows a static genetic sequence to transform into a dynamic, functional 3D molecular machine.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/KIvBn6gfRgY"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3298552/"
+      ],
+      "books": []
+    },
+    {
+      "id": "membrane-biophysics-fluidity",
+      "topic": "Biophysics of the Cell Membrane",
+      "category": "Biophysics",
+      "level": "Foundation",
+      "keywords": [
+        "lipid bilayer",
+        "fluid mosaic",
+        "diffusion",
+        "permeability",
+        "capacitance"
+      ],
+      "synonyms": [
+        "membrane physics",
+        "lipid dynamics"
+      ],
+      "summary": "The physical organization of the lipid bilayer and the principles of fluidity and electrical capacitance that allow the membrane to act as a living barrier.",
+      "details": "### Definition\nMembrane biophysics is the study of the structure and function of biological membranes using physical and mechanical principles.\n\n### Core Concept\nThe membrane acts as a two-dimensional 'Fluid.' Lipids and proteins can diffuse horizontally across the surface like boats on a lake, but 'flipping' from one side to the other is energetically difficult and rare.\n\n### Mechanism\nThe hydrophobic core of the bilayer creates a high 'Electrical Resistance,' allowing the cell to maintain different charges on the inside and outside. This makes the membrane a 'Capacitor'—a physical device that stores electrical energy, which is essential for the firing of nerves.\n\n### Clinical Relevance\nhigh doses of 'General Anesthetics' are thought to work by dissolving into the lipid bilayer and changing its physical 'fluidity' or 'thickness,' which then disrupts the function of the Ion Channels embedded in the membrane, leading to unconsciousness.\n\n### Summary\nThe cell membrane is a masterstroke of biological engineering—a self-assembling, fluid, electrical barrier that regulates the cell's entire interaction with the outside world.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/aubZU0iWtgI"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/39500386"
+      ],
+      "books": []
+    },
+    {
+      "id": "cellular-biomechanics-cytoskeleton",
+      "topic": "Cellular Biomechanics",
+      "category": "Biophysics",
+      "level": "Foundation",
+      "keywords": [
+        "elasticity",
+        "viscosity",
+        "stress",
+        "strain",
+        "cytoskeleton"
+      ],
+      "synonyms": [
+        "mechanical biology",
+        "cell physics forces"
+      ],
+      "summary": "The physical properties of the cell, focusing on how the internal cytoskeleton generates force and resists deformation.",
+      "details": "### Definition\nCellular biomechanics is the application of classical mechanics to the understanding of the behavior of living cells.\n\n### Core Concept\nCells are 'Viscoelastic'—they act like both a liquid and a solid. The internal 'Cytoskeleton' (microtubules and filaments) provides the 'beams' and 'cables' needed to maintain shape and pull the cell during movement.\n\n### Mechanism\nCells sense and respond to 'Mechanical Stress' through 'Mechanotransduction.' When a cell is stretched, it pulls on proteins that open ion channels, converting a physical tug into a biological signal that can trigger gene expression or cell division.\n\n### Clinical Relevance\nCancer cells are often 'softer' than healthy cells. By measuring the 'Elastic Modulus' (stiffness) of cells using a biophysical tool like Atomic Force Microscopy, doctors can distinguish between benign and malignant tissue at a single-cell level.\n\n### Summary\nBiomechanics reveals that life is not just a chemical soup, but a physical structure that uses tension and compression to grow, move, and sense its environment.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/cMNx17H3dRU"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12754723/"
+      ],
+      "books": []
+    },
+    {
+      "id": "enzyme-kinetics-biophysics-mechanism",
+      "topic": "Mechanisms of Enzyme Kinetics",
+      "category": "Biophysics",
+      "level": "Mechanism",
+      "keywords": [
+        "Michaelis-Menten",
+        "Km",
+        "Vmax",
+        "activation energy",
+        "transition state"
+      ],
+      "synonyms": [
+        "enzyme mechanics",
+        "biochemical reaction rates"
+      ],
+      "summary": "The physical mathematics of biological catalysis, focusing on how enzymes lower activation energy and the limits of reaction speed.",
+      "details": "### Definition\nEnzyme kinetics is the study of the rates of chemical reactions that are catalyzed by enzymes, using mathematical models like Michaelis-Menten.\n\n### Core Concept\nEnzymes work by 'stabilizing the Transition State'—the physical 'half-way point' of a reaction. This lowers the 'Activation Energy' needed, allowing reactions to happen millions of times faster than they would alone.\n\n### Mechanism\n'Vmax' is the maximum speed the enzyme can work when it's totally saturated with food. 'Km' measures the enzyme's 'affinity'—how much food is needed to reach half-speed. 'Allosteric' regulation involves a molecule binding away from the active site to physically distort the enzyme's shape, toggling it on or off.\n\n### Clinical Relevance\nMost pharmaceutical drugs are 'Enzyme Inhibitors.' By understanding the kinetics, we can design 'Competitive Inhibitors' (which block the active site) or 'Non-competitive Inhibitors' (which slow down the Vmax), allowing for precise control over out-of-control biological pathways.\n\n### Summary\nEnzyme kinetics provides the quantitative 'operating manual' for the cell's metabolic engines, allowing for the precise prediction and control of biological work.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/X_YXTWU2maY"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/39270911"
+      ],
+      "books": []
+    },
+    {
+      "id": "nerve-impulse-action-potential-biophys",
+      "topic": "Mechanism of the Action Potential",
+      "category": "Biophysics",
+      "level": "Mechanism",
+      "keywords": [
+        "Nernst equation",
+        "Goldman",
+        "voltage-gate",
+        "depolarization",
+        "resistance"
+      ],
+      "synonyms": [
+        "electrical signaling mechanics",
+        "neuron biophysics"
+      ],
+      "summary": "The biophysical mechanism of electrical signaling in neurons, driven by the regulated flow of ions across a high-resistance membrane.",
+      "details": "### Definition\nThe action potential is an explosion of electrical activity that is created by a depolarizing current, serving as the universal language of the nervous system.\n\n### Core Concept\nThe resting neuron is a 'Battery' with a charge of roughly -70mV. This is maintained by the Na+/K+ pump and the physical laws of diffusion and electromagnetism (calculated via the Nernst Equation).\n\n### Mechanism\nWhen a threshold is reached, 'Voltage-Gated' sodium channels snap open, allowing positive ions to rush in (Depolarization). This is a purely physical 'chain reaction'—the charge from one patch of membrane triggers the next, allowing the signal to move at speeds up to 100 meters per second.\n\n### Clinical Relevance\n'Local Anesthetics' like Lidocaine work by physically 'plugging' these voltage-gated sodium channels. The nerve can still receive the 'Pain' signal, but it can no longer generate the electrical 'impulse' to send that information to the brain.\n\n### Summary\nNerve signaling is a masterpiece of electrical engineering, using simple ion gradients and gated proteins to create a high-speed, long-distance communication network.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/MZz4OUOyFvg"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11035070/"
+      ],
+      "books": []
+    },
+    {
+      "id": "muscle-contraction-sliding-filament",
+      "topic": "Mechanism of Muscle Contraction",
+      "category": "Biophysics",
+      "level": "Mechanism",
+      "keywords": [
+        "myosin",
+        "actin",
+        "cross-bridge",
+        "ATP hydrolysis",
+        "power stroke"
+      ],
+      "synonyms": [
+        "musculoskeletal mechanics",
+        "slidling filament theory"
+      ],
+      "summary": "The molecular 'rowing' mechanism of myosin motors pulling on actin filaments to convert chemical energy (ATP) into physical movement.",
+      "details": "### Definition\nMuscle contraction is the activation of tension-generating sites within muscle fibers, explained by the 'Sliding Filament Theory'.\n\n### Core Concept\nMuscle doesn't 'shrink'; it 'slides.' Thick filaments (Myosin) and thin filaments (Actin) overlap and pull on each other to shorten the entire fiber.\n\n### Mechanism\nMyosin acts as a 'Molecular Motor.' In the 'Power Stroke,' it uses the energy from ATP to physically bend and pull the actin filament. Hundreds of thousands of these tiny pulls happen simultaneously, generating enough force to lift a car or pump blood to the brain.\n\n### Clinical Relevance\n'Rigor Mortis' (stiffness after death) is a biophysical event. Without new ATP, the myosin motors cannot 'release' the actin filaments, leaving the muscles 'locked' in their last position until the proteins themselves eventually decompose.\n\n### Summary\nMuscle contraction is the ultimate biophysical 'output,' where the sub-microscopic actions of individual molecules accumulate to create the large-scale movement of the entire organism.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/xiLGxB8XwuY"
+      ],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "protein-folding-kinetics-mechanics",
+      "topic": "Mechanism of Protein Folding",
+      "category": "Biophysics",
+      "level": "Mechanism",
+      "keywords": [
+        "Levinthal's paradox",
+        "folding funnel",
+        "energy landscape",
+        "chaperones",
+        "misfolding"
+      ],
+      "synonyms": [
+        "proteodynamics",
+        "structural assembly mechanics"
+      ],
+      "summary": "The physical process of a random polypeptide chain assuming its functional 3D shape by 'rolling down' a thermodynamic energy landscape.",
+      "details": "### Definition\nProtein folding is the physical process by which a polypeptide Assume its functional three-dimensional structure from a random coil.\n\n### Core Concept\n'Levinthal’s Paradox' states that if a protein tried every possible shape, it would take longer than the age of the universe to fold. Instead, biophysicists use the 'Folding Funnel' model—nature uses energy 'shortcuts' to guide the protein to its correct shape in milliseconds.\n\n### Mechanism\nThe protein explores its 'Energy Landscape,' always moving toward the bottom of the 'funnel' (the state of lowest energy/highest stability). 'Chaperone' proteins act as physical 'guides,' preventing the protein from getting 'stuck' in wrong, high-energy shapes (misfolding).\n\n### Clinical Relevance\nMisfolding is lethal. In 'Prion Diseases' (like Creutzfeldt-Jakob), a single misfolded protein acts as a physical 'template,' forcing healthy proteins to misfold into the same toxic shape, leading to rapid and irreversible brain destruction.\n\n### Summary\nProtein folding is a triumph of thermodynamic regulation, showing how life uses the simple laws of energy minimization to create the most complex structures in the universe.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/HSCUAjZQhXI"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9965627/"
+      ],
+      "books": []
+    },
+    {
+      "id": "cardiac-hemodynamics-regulation",
+      "topic": "Regulation of Hemodynamics",
+      "category": "Biophysics",
+      "level": "Regulation",
+      "keywords": [
+        "Poiseuille's law",
+        "compliance",
+        "shear stress",
+        "Reynolds number",
+        "turbulence"
+      ],
+      "synonyms": [
+        "blood flow physics",
+        "vascular regulation"
+      ],
+      "summary": "The physical regulation of blood flow through the vessels, balancing pressure and resistance to ensure every organ receives adequate oxygen.",
+      "details": "### Definition\nHemodynamics is the study of the physical factors that govern blood flow in the circulatory system.\n\n### Core Concept\nFlow is regulated by 'Poiseuille’s Law'—small changes in an artery's 'Radius' have a massive impact on 'Resistance.' Narrowing an artery by just 50% increases resistance by 16 times.\n\n### Mechanism\nRegulation involves 'Compliance'—the ability of large arteries to 'stretch' and store energy during a heartbeat and 'recoil' to keep blood moving during rest. 'Shear Stress' (the friction of blood against the wall) triggers the endothelium to release nitric oxide, which physically relaxes the blood vessel.\n\n### Clinical Relevance\n'Turbulence' (calculated by the Reynolds Number) is a pathological biophysical state. Where arteries branch, flow becomes turbulent, damaging the walls and creating 'stagnant' spots. This is exactly where 'Atherosclerosis' plaques primarily form, showing how physics dictates the location of disease.\n\n### Summary\nThe regulation of hemodynamics is a masterpiece of fluid engineering, allowing the heart to move a viscous fluid through thousands of miles of narrow tubing with minimal energy loss.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/ecXJ7to6Lb4"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41525613"
+      ],
+      "books": []
+    },
+    {
+      "id": "thermodynamic-regulation-of-life",
+      "topic": "Thermodynamics and Homeostasis",
+      "category": "Biophysics",
+      "level": "Regulation",
+      "keywords": [
+        "entropy",
+        "Gibbs free energy",
+        "coupled reactions",
+        "efficiency",
+        "metabolism"
+      ],
+      "synonyms": [
+        "bioenergetic regulation",
+        "homeostatic energy balance"
+      ],
+      "summary": "The regulation of energy use to maintain biological order and delay the inevitable increase of entropy that leads to death.",
+      "details": "### Definition\nBiological thermodynamics is the study of energy transformations in living systems, which must obey the second law of thermodynamics while maintaining extreme internal order.\n\n### Core Concept\nLife is an 'Open System.' We must constantly 'import' high-energy molecules (food/sunlight) and 'export' high-entropy waste (heat/CO2) to maintain our internal complex order.\n\n### Mechanism\nRegulation occurs through 'Coupled Reactions.' The cell takes a reaction that *wants* to happen (hydrolyzing ATP) and 'brackets' it with a reaction that *doesn't* want to happen (building a protein). This ensures that the overall 'Gibbs Free Energy' change is negative, making life 'thermodynamically possible'.\n\n### Clinical Relevance\n'Mitochondrial Disease' is essentially a failure of thermodynamic regulation. The cell cannot move enough energy into the 'coupled' reactions needed for life, leading to a rapid 'increase in entropy' (cellular dysfunction and death) in energy-hungry organs like the brain and heart.\n\n### Summary\nHomeostasis is a full-time thermodynamic job; the moment an organism stops regulating its energy flow, it immediately succumb to the disorder (entropy) of the surrounding universe.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/0aGMiYVRg_E"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11386996/"
+      ],
+      "books": []
+    },
+    {
+      "id": "ion-channel-gating-regulation",
+      "topic": "Regulation of Ion Channel Gating",
+      "category": "Biophysics",
+      "level": "Regulation",
+      "keywords": [
+        "selectivity filter",
+        "ligand-gated",
+        "voltage-sensor",
+        "inactivation",
+        "patch-clamp"
+      ],
+      "synonyms": [
+        "membrane gate regulation",
+        "ion flow control"
+      ],
+      "summary": "The sub-microscopic regulation of ion movement, where specialized proteins 'sense' their environment and snap open or shut to control cellular signaling.",
+      "details": "### Definition\nIon channel gating is the process by which ion channel proteins switch between open and closed 'conformations' (shapes) in response to specific triggers.\n\n### Core Concept\nGates are 'Selective.' A potassium channel has a physical 'Selectivity Filter' that allows tiny K+ ions through but rejects the even tinier Na+ ions because they don't 'fit' the filter's electrical charge.\n\n### Mechanism\nGating is regulated by: 1) Voltage (detecting electrical change), 2) Ligands (binding a specific chemical), or 3) Mechanical stress (physical pulling). Once open, many channels have a 'Ball-and-Chain' timer—a part of the protein that physically swings in and plugs the hole after a few milliseconds to prevent 'over-signaling'.\n\n### Clinical Relevance\n'Channelopathies' are diseases caused by faulty gating. For example, a mutation in a heart sodium channel that makes it 'slow' to close leads to 'Long QT Syndrome,' where the heart's electrical rhythm resets too slowly, potentially causing fatal sudden cardiac arrest.\n\n### Summary\nIon channels are the 'transistors' of the biological computer, providing the high-speed, precisely regulated switching needed for almost all cellular signaling and processing.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/Pl7nzXaVqak"
+      ],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "biophysical-regulation-photon-capture",
+      "topic": "Regulation of Light Capture",
+      "category": "Biophysics",
+      "level": "Regulation",
+      "keywords": [
+        "rhodopsin",
+        "photoisomerization",
+        "signal transduction",
+        "adaptation",
+        "cones",
+        "rods"
+      ],
+      "synonyms": [
+        "visual photophysics",
+        "photon regulation"
+      ],
+      "summary": "The extremely fast biophysical regulation of vision, where a single photon of light physically 'twists' a molecule to trigger a neural signal.",
+      "details": "### Definition\nPhotobiophysics is the study of how biological systems interact with light, specifically the transformation of light energy into electrical signals in the eye.\n\n### Core Concept\nThe eye is a 'Single-Photon' detector. The molecule 'Retinal' (inside Rhodopsin) absorbs a photon and instantly 'twists' (Photoisomerization). This physical change in shape is the 'trigger' for the entire visual nervous system.\n\n### Mechanism\nRegulation involves 'Dark Adaptation.' In bright light, the eye 'bleaches' its sensors to prevent damage; in the dark, it 'up-regulates' sensitivty. This is an incredibly fast 'Feedback Loop' where the signal from the retina controls the physical size of the Pupil (light entry) and the chemical sensitivity of the photoreceptors.\n\n### Clinical Relevance\n'Retinitis Pigmentosa' is a failure of this photobiophysical regulation. The photoreceptor proteins become unstable and fail to regenerate, leading to a progressive 'tunnel vision' and eventual blindness as the light-sensing 'machinery' shuts down.\n\n### Summary\nVision is the highest-speed biophysical regulatory system in the body, converting the physical information of the external light field into the internal mental world of the organism.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/9j6BpanhpKY"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/24721391"
+      ],
+      "books": []
+    },
+    {
+      "id": "medical-imaging-biophysics-clinical",
+      "topic": "Biophysics of Medical Imaging (MRI/CT)",
+      "category": "Biophysics",
+      "level": "Clinical",
+      "keywords": [
+        "NMR",
+        "nuclear spin",
+        "radiofrequency",
+        "X-ray absorption",
+        "Hounsfield units"
+      ],
+      "synonyms": [
+        "radiological physics",
+        "clinical diagnostic biophysics"
+      ],
+      "summary": "The biophysical principles of MRI and CT scanning, using magnets and radiation to look inside the living body without surgery.",
+      "details": "### Definition\nClinical imaging biophysics is the application of radiation physics and nuclear magnetic resonance to create high-resolution images of internal human anatomy.\n\n### Core Concept\nMRI (Magnetic Resonance Imaging) doesn't use radiation; it uses big magnets to 'align' the 'Nuclear Spin' of the water molecules in your body. It then uses a radio pulse to 'knock' them over and measures how fast they 'relax' back into place.\n\n### Mechanism\nIn MRI, different tissues (fat vs muscle) have different 'Relaxation Times' (T1/T2), which the computer converts into a 3D image. In CT (Computed Tomography), the computer measures the 'X-ray Absorption' from 360 degrees, building a 'cross-section' of the body based on the density of the tissues (Hounsfield Units).\n\n### Clinical Relevance\nMRI is a 'miracle' for neurology because it provides incredible contrast in soft tissue. It allows doctors to see a tiny 'Multiple Sclerosis' plaque or a small stroke in the brain with a level of detail that would be impossible with any other physical method.\n\n### Summary\nModern radiology has transformed clinical medicine by using the 'physical signatures' of atoms and radiation to reveal hidden disease with surgical precision and zero physical trauma.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/sTcqtljxLOk"
+      ],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "clinical-hemodynamics-heart-failure",
+      "topic": "Clinical Hemodynamics: Heart Failure",
+      "category": "Biophysics",
+      "level": "Clinical",
+      "keywords": [
+        "Starling's Law",
+        "Preload",
+        "Afterload",
+        "stroke volume",
+        "ejection fraction"
+      ],
+      "synonyms": [
+        "cardiac failure biophysics",
+        "hemodynamic clinical state"
+      ],
+      "summary": "The biophysical breakdown of the heart's pumping capacity, explained through the relationship between volume, pressure, and muscle stretch.",
+      "details": "### Definition\nClinical hemodynamics in heart failure is the study of the failure of the heart to maintain a cardiac output that is sufficient to meet the metabolic needs of the tissues.\n\n### Core Concept\n'Frank-Starling Law' states that a healthy heart pumps harder when it is stretched (more blood in = more blood out). A 'failing' heart has lost this ability; it stretches more and more, but the pump gets *weaker*, not stronger.\n\n### Mechanism\nClinical management focuses on three physical 'knobs': 1) Preload (fluid volume), 2) Afterload (the resistance the heart pumps against), and 3) Inotropy (how hard the heart can squeeze). In heart failure, the 'Ejection Fraction' (the percentage of blood pumped out in one beat) drops below the normal 55%.\n\n### Clinical Relevance\nTreating heart failure often involves taking a 'Diuretic' (to lower the Preload) and an 'ACE inhibitor' (to lower the Afterload/resistance). By physically 'lightening the load' on the weakened heart, we can prevent the further 'vicious cycle' of biophysical stretching and failure.\n\n### Summary\nHeart failure is a mechanical engineering disaster of the circulatory system, where the clinical symptoms are the direct result of a failure to maintain sufficient pressure and flow through a failing pump.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/Gsu8NT1yYes"
+      ],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "biophysical-rehabilitation-physics",
+      "topic": "Clinical Biomechanics: Rehabilitation",
+      "category": "Biophysics",
+      "level": "Clinical",
+      "keywords": [
+        "gait analysis",
+        "torque",
+        "prosthetics",
+        "stress-shielding",
+        "osteoporosis"
+      ],
+      "synonyms": [
+        "physical therapy biophysics",
+        "rehabilitation engineering"
+      ],
+      "summary": "The application of mechanics to post-injury recovery, focusing on 'Gait Analysis' and the physical interaction between bone and metal implants.",
+      "details": "### Definition\nRehabilitation biophysics is the study of the mechanical recovery of the musculoskeletal system following injury, surgery, or prolonged immobility.\n\n### Core Concept\nBone is a 'Living Machine'—it only stays strong if it is regularly stressed (Wolff's Law). If a metal hip replacement is 'too stiff,' it takes all the stress, causing the bone to 'shielded' and waste away (Stress-Shielding).\n\n### Mechanism\n'Gait Analysis' uses high-speed cameras and sensors to measure the 'Torque' (twisting force) on a patient's joints. Clinicians use this biophysical data to design custom braces or 'Prosthetics' that perfectly distribute force, allowing a person to walk normally even with a missing limb.\n\n### Clinical Relevance\nPatients with 'Osteoporosis' have bones that have lost their biophysical 'structural integrity.' Treatment involves 'Weight-Bearing Exercise'—deliberate physical stress that triggers the bone's own 'mecanostat' to build more dense material and reduce fracture risk.\n\n### Summary\nRehabilitative clinical care is the engineering-based 're-tuning' of the human body, using the laws of mechanics to restore function and prevent secondary structural collapse.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/0R95KGJc0GY"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10384445/"
+      ],
+      "books": []
+    },
+    {
+      "id": "biosensors-nanomedicine-clinical",
+      "topic": "Clinical Biophysics: Biosensors",
+      "category": "Biophysics",
+      "level": "Clinical",
+      "keywords": [
+        "transduction",
+        "microfluidics",
+        "nanobots",
+        "glucose sensor",
+        "implantable"
+      ],
+      "synonyms": [
+        "biophysical diagnostics",
+        "sensing technology"
+      ],
+      "summary": "The development of sub-microscopic sensors that can be implanted in the body to monitor biological signals in real-time, providing 'closed-loop' clinical care.",
+      "details": "### Definition\nClinical biosensors are compact analytical devices that combine a biological recognition element with a physical transducer to detect specific chemicals or physiological parameters.\n\n### Core Concept\nA 'Closed-Loop' system: an implantable 'Continuous Glucose Monitor' (CGM) measures blood sugar biophysically every minute and automatically tells an 'Insulin Pump' when to deliver a dose, perfectly mimicking a healthy pancreas.\n\n### Mechanism\nThe sensor converts a chemical change (blood sugar) into an electrical current (transduction). Modern 'Microfluidics' allow for a 'Lab-on-a-Chip'—a tiny device that can perform a complex blood panel from a single drop of blood using only a few milliwatts of power.\n\n### Clinical Relevance\nBiosensors are transforming the management of 'Chronic Disease.' Instead of a patient seeing a doctor twice a year, they are 'continuously' monitored. If their 'biophysical vital signs' (e.g., heart rhythm or lung fluid) deviate from normal, an alert is sent instantly to their care team, preventing an emergency hospital visit.\n\n### Summary\nImplantable biophysics is the future of 'Precision Health,' where constant, real-time sensing of the body's internal physical world allows for proactive, life-saving clinical interventions before symptoms even develop.",
+      "images": [],
+      "videos": [],
+      "articles": [],
+      "books": []
+    }
+  ]
+}

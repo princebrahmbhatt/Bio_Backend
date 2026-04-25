@@ -1,0 +1,494 @@
+{
+  "version": "2.0",
+  "category": "Molecular Biology",
+  "levels": {
+    "Foundation": [
+      {
+        "id": "dna-structure-double-helix-foundation",
+        "title": "DNA Structure: The Double Helix",
+        "summary": " The molecular blueprint of life—how information is physically stored in the 'twisted ladder' of base pairs.",
+        "definition": "Deoxyribonucleic acid (DNA) is a molecule that carries the genetic instructions used in the growth, development, functioning, and reproduction of all known living organisms.",
+        "core_concept": "**Complementary Base Pairing**: DNA is not held together by strong glue; it is held by 'Complementary' handshakes. A always grabs T, and C always grabs G. This simple rule allows perfectly faithful copying of the entire genome.",
+        "mechanism": "1. **Nucleotides**: The building blocks—a sugar, a phosphate, and a 'Base' (A, T, C, G).\n2. **Antiparallel Strands**: The two sides of the ladder run in opposite directions (5' to 3').\n3. **Hydrogen Bonding**: These 'weak' bonds allow the helix to 'unzip' easily for reading while staying stable enough for long-term storage.",
+        "clinical_relevance": "**UV Damage and Skin Cancer**: High-energy UV light physically 'melts' two T's together (Thymine Dimers). This 'bump' in the DNA road causes the reader to make mistakes, which is the direct molecular origin of most clinical skin cancers.",
+        "summary_content": "DNA is the 'Hard Drive' of the cell. Its structure is a masterpiece of efficiency, allowing 2 meters of information to be packed into a microscopic nucleus while remaining perfectly readable to the cell's machinery.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/b/b8/DNA-structure-and-bases.png"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/hCUce36Ganc"
+        ],
+        "articles": [],
+        "books": [
+          "The Double Helix - James Watson",
+          "Molecular Biology of the Gene - Watson"
+        ],
+        "keywords": [
+          "helix",
+          "nucleotide",
+          "base pair",
+          "antiparallel",
+          "hydrogen bond"
+        ],
+        "synonyms": [
+          "genetic blueprint",
+          "DNA double helix"
+        ]
+      },
+      {
+        "id": "rna-types-messenger-transfer-foundation",
+        "title": "RNA Types: mRNA, tRNA, and rRNA",
+        "summary": " The versatile single-stranded molecules that act as the 'working copies' and 'construction tools' of the genome.",
+        "definition": "Ribonucleic acid (RNA) is a nucleic acid similar to DNA but usually single-stranded and containing Uracil (U) instead of Thymine (T).",
+        "core_concept": "**The 'Intermediate' Copy**: Why have RNA? DNA is too precious to leave the 'safe' (nucleus). The cell makes a temporary 'working copy' (mRNA) that travels to the factory (ribosome), ensuring the master blueprint is never damaged.",
+        "mechanism": "1. **mRNA (Messenger)**: The blueprint copy that carries instructions to the ribosome.\n2. **tRNA (Transfer)**: The 'Adapter'. It matches a specific code to a specific amino acid.\n3. **rRNA (Ribosomal)**: The actual physical machine that stitches the amino acids into a protein.",
+        "clinical_relevance": "**The mRNA Vaccine**: This clinical breakthrough uses a 'synthetic' piece of mRNA to teach your cells to build one harmless piece of a virus. Your cells act as the 'factory', building the 'Wanted Poster' internally to train your immune system.",
+        "summary_content": "RNA is the 'Software' of the cell. It is dynamic, temporary, and incredibly diverse, encompassing everything from simple message-carrying to complex, hair-thin molecular machines.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/JQIwwJqF5D0"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11802351/"
+        ],
+        "books": [
+          "RNA: Life's Indispensable Molecule - James Darnell"
+        ],
+        "keywords": [
+          "mRNA",
+          "tRNA",
+          "rRNA",
+          "uracil",
+          "ribose"
+        ],
+        "synonyms": [
+          "ribonucleic acids",
+          "working copies of DNA"
+        ]
+      },
+      {
+        "id": "central-dogma-foundation-molbio",
+        "title": "The Central Dogma: DNA to Protein",
+        "summary": " The fundamental flow of information in all earthly life: DNA makes RNA, and RNA makes Protein.",
+        "definition": "The Central Dogma of Molecular Biology describes the two-step process, transcription and translation, by which the information in genes flows into proteins.",
+        "core_concept": "**Universality**: Every living thing on Earth, from the smallest bacteria to the blue whale, uses this exact same 'flow chart'. This is why we can put a human gene into a bacteria and have the bacteria 'print' human insulin.",
+        "mechanism": "1. **Transcription (Nucleus)**: DNA is copied into mRNA.\n2. **Translation (Cytoplasm)**: Ribosomes 'read' the mRNA and build a protein sequence.\n3. **Folding**: The protein sequence spontaneously folds into a functional 3D shape.",
+        "clinical_relevance": "**Retroviruses (HIV)**: Viruses like HIV 'break' the Central Dogma. They use an enzyme called **Reverse Transcriptase** to turn RNA back into DNA, permanently 'hacking' the host's genetic vault.",
+        "summary_content": "The Central Dogma is the 'Constitution' of biology. It defines the hierarchy of information, ensuring that protein functional machines are always built faithfully from the stable genetic records of the nucleus.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/KIvBn6gfRgY"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10226590/"
+        ],
+        "books": [
+          "The Eighth Day of Creation - Horace Freeland Judson"
+        ],
+        "keywords": [
+          "transcription",
+          "translation",
+          "replication",
+          "dogma",
+          "folding"
+        ],
+        "synonyms": [
+          "genetic flow of information",
+          "molecular hierarchy"
+        ]
+      },
+      {
+        "id": "chromatin-histones-packaging-foundation",
+        "title": "Chromatin and Histone Packaging",
+        "summary": "How 2 meters of DNA is packed into a 6-micrometer nucleus using specialized protein 'spools'.",
+        "definition": "Chromatin is a complex of DNA and protein (Histones) found in eukaryotic cells. Its primary function is packaging very long DNA molecules into a more compact, denser shape.",
+        "core_concept": "**Accessibility vs. Density**: DNA can't be packed *too* tightly, or the cell can't read it. The cell uses **Histones** as spools. When the thread is wrapped tight (Heterochromatin), it is 'Silent'. When it is loose (Euchromatin), it is 'Active'.",
+        "mechanism": "1. **Nucleosome**: The 'Beads on a string'—8 histone proteins wrapped in 147 base pairs of DNA.\n2. **Histone Tails**: Chemical 'Tags' (Methyl/Acetyl) are added to the tails to signal 'Open' or 'Close'.\n3. **Looping**: Further folding of the string into the 3D chromosome shape.",
+        "clinical_relevance": "**Epigenetics and Cancer**: In some clinical cancers, the 'Zip-tie' proteins that keep growth-suppressor genes 'Open' are damaged. The genes get 'locked' in the tight packaging, effectively turning off the cell's ability to stop tumors.",
+        "summary_content": "DNA packaging is a dynamic filing system. The cell doesn't just pack the DNA to save space; it uses the tightness of the packaging as a 'Master Switch' to define which genes the cell is allowed to use.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/OqRt723t33o"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5855851/"
+        ],
+        "books": [
+          "Epigenetics - David Allis"
+        ],
+        "keywords": [
+          "histone",
+          "nucleosome",
+          "heterochromatin",
+          "euchromatin",
+          "methylation"
+        ],
+        "synonyms": [
+          "DNA packaging",
+          "nucleosome structure"
+        ]
+      }
+    ],
+    "Mechanism": [
+      {
+        "id": "dna-replication-fork-mechanism-stages",
+        "title": "Mechanism of DNA Replication",
+        "summary": " The high-speed molecular assembly line that copies 3 billion base pairs in hours with near-zero errors.",
+        "definition": "DNA replication is the biological process of producing two identical replicas of DNA from one original DNA molecule, occurring in the 'S phase' of the cell cycle.",
+        "core_concept": "**Semi-Conservative**: The cell doesn't 'make a copy' from scratch. It splits the old ladder in half and builds a 'New' side onto each 'Old' side. Every cell in your body contains 'grandfathered' DNA strands from your original embryo.",
+        "mechanism": "1. **Helicase**: The 'Unzipper' that breaks the hydrogen bonds.\n2. **DNA Polymerase**: The 'Builder' that reads the code and adds the matching base.\n3. **Okazaki Fragments**: Because DNA can only be built in one direction, the 'backward' side of the fork is built in small disconnected 'stretches' that are later glued together by **Ligase**.\n4. **Proofreading**: Polymerase acts as its own 'Auto-correct', checking and fixing errors as it goes.",
+        "clinical_relevance": "**Fluoroquinolone Antibiotics**: Drugs like Ciprofloxacin work by 'jamming' the bacterial version of the 'Unzipper' (DNA Gyrase). The bacteria's DNA becomes tangled and breaks, making it impossible for the infection to spread.",
+        "summary_content": "Replication is a miracle of speed and accuracy. It operates at 50 base pairs per second. Without the specialized family of enzymes—the unzipper, the builder, and the glue—the massive task of copying the genome would be slow and disaster-prone.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/xvWdIi6_fGg"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/40238882"
+        ],
+        "books": [
+          "Molecular Biology of the Cell - Alberts"
+        ],
+        "keywords": [
+          "helicase",
+          "polymerase",
+          "ligase",
+          "Okazaki",
+          "replication fork"
+        ],
+        "synonyms": [
+          "DNA copying mechanics",
+          "S-phase replication"
+        ]
+      },
+      {
+        "id": "transcription-initiation-elongation-mechanism",
+        "title": "Mechanism of Transcription",
+        "summary": "How 'RNA Polymerase' reads a gene to create a transient mRNA copy.",
+        "definition": "Transcription is the first step of gene expression, in which a particular segment of DNA is copied into RNA by the enzyme RNA polymerase.",
+        "core_concept": "**Promoter Recognition**: How does the cell know where a gene starts? It looks for a 'Landing Pad'—a specific DNA sequence called a **TATA box**. Once the polymerase lands there, it knows it is at the start of the 'recipe'.",
+        "mechanism": "1. **Initiation**: **RNA Polymerase** binds to the promoter line with the help of 'Transcription Factors'.\n2. **Elongation**: The enzyme moves along the DNA, building an RNA chain that matches the gene.\n3. **Termination**: The enzyme hits a 'Stop' signal and falls off, releasing the fresh RNA copy.",
+        "clinical_relevance": "**Death Cap Mushroom (Alpha-Amanitin)**: This mushroom toxin specifically kills you by 'locking' your RNA Polymerase II. Your cells cannot make any NEW proteins. Your liver dies first, because it is the body's largest protein factory, leading to clinical multi-organ failure.",
+        "summary_content": "Transcription is the 'Reader' of the genome. It transforms static genetic info into mobile, actionable messages, allowing the cell to change its protein production in real-time in response to its environment.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/ZrCx98CtJ_4"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41170544"
+        ],
+        "books": [
+          "Molecular Biology - Robert Weaver"
+        ],
+        "keywords": [
+          "RNA polymerase",
+          "TATA box",
+          "promoter",
+          "elongation",
+          "mRNA"
+        ],
+        "synonyms": [
+          "gene reading mechanics",
+          "RNA synthesis"
+        ]
+      },
+      {
+        "id": "translation-ribosome-tRNA-mechanism",
+        "title": "Mechanism of Translation: Protein Synthesis",
+        "summary": "The 'Universal Translator' where the ribosome reads the genetic language and outputs the language of proteins.",
+        "definition": "Translation is the process in which ribosomes in the cytoplasm or ER synthesize proteins after the process of transcription of DNA to RNA.",
+        "core_concept": "**The Triplet Code**: The genetic code is written in 'Words' of 3 letters (Codons). One codon (e.g., AUG) always means 'Start'; another (e.g., UAA) means 'Stop'. This ensure every ribosome in every organism 'hears' the same message.",
+        "mechanism": "1. **Charging**: tRNA picks up its specific amino acid.\n2. **A-P-E Sites**: The ribosome has three slots. The new tRNA enters at 'A', builds the bond at 'P', and the 'spent' tRNA exits at 'E'.\n3. **Translocation**: The ribosome 'clicks' forward by exactly three letters to read the next codon.",
+        "clinical_relevance": "**Antibiotic Specificity**: Many clinical antibiotics (like Tetracycline or Azithromycin) work by physically 'plugging' the A-site of *Bacterial* ribosomes. Because our human ribosomes have a slightly different shape, the drug kills the bacteria without stopping our own protein production.",
+        "summary_content": "Translation is where 'Code' becomes 'Life'. By perfectly matching a 3-letter genetic instruction to a physical amino acid, the ribosome builds the nanomachines—the proteins—that carry out every physical process in the body.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/80kxa1zApUM"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2665143/"
+        ],
+        "books": [
+          "The Ribosome: Structure, Function, Antibiotics - Rodnina"
+        ],
+        "keywords": [
+          "codon",
+          "anticodon",
+          "ribosome",
+          "peptide bond",
+          "AUG"
+        ],
+        "synonyms": [
+          "protein synthesis mechanics",
+          "genetic code reading"
+        ]
+      },
+      {
+        "id": "pcr-dna-amplification-mechanism",
+        "title": "Mechanism of PCR: DNA Amplification",
+        "summary": " The laboratory technique that allows scientists to take a single molecule of DNA and make a billion copies in an afternoon.",
+        "definition": "Polymerase Chain Reaction (PCR) is a method widely used to rapidly make millions to billions of copies of a specific DNA sample.",
+        "core_concept": "**Thermal Cycling**: PCR is 'DNA replication in a test tube'. Instead of using enzymes to unzip the DNA, we use **Heat** (Melting). Then we use a special 'Heat-proof' polymerase from hot-spring bacteria (**Taq**) to build the copies.",
+        "mechanism": "1. **Denaturation (95°C)**: Heat splits the DNA strands.\n2. **Annealing (55°C)**: Short 'Primers' bind to the start of the sequence you want to copy.\n3. **Extension (72°C)**: Taq polymerase builds the new strands.\n4. **Exponential Growth**: You repeat this 30 times. 1 copy -> 2 -> 4 -> ... -> 1 Billion.",
+        "clinical_relevance": "**Viral Load Testing**: PCR is the clinical 'Gold Standard' for diagnosing HIV or COVID-19. It can find even a 'Single Virus' in a patient's blood by amplifying its genetic signature until it is large enough for a light sensor to see.",
+        "summary_content": "PCR changed world. It is the molecular tool behind forensics, paternity tests, and modern diagnosis. By mastering the cycle of heat and cooling, we can 'zoom in' on any tiny piece of genetic information with 100% accuracy.",
+        "images": [],
+        "videos": [],
+        "articles": [],
+        "books": [
+          "PCR Technology - Henry Erlich"
+        ],
+        "keywords": [
+          "Taq",
+          "primer",
+          "thermocycler",
+          "denaturation",
+          "amplification"
+        ],
+        "synonyms": [
+          "DNA amplification mechanics",
+          "thermal cycling PCR"
+        ]
+      }
+    ],
+    "Regulation": [
+      {
+        "id": "lac-operon-gene-regulation-mechanism",
+        "title": "Regulation via Operons (The Lac Operon)",
+        "summary": " The original model of gene regulation: how a bacteria 'decides' to turn its digestive genes on only when food is present.",
+        "definition": "The lac operon is an operon required for the transport and metabolism of lactose in E. coli and many other enteric bacteria.",
+        "core_concept": "**Conditional Logic**: The bacteria doesn't want to waste energy building 'milk-digesters' if there is no milk. The system uses a 'Repressor'—a physical lock that stays on the DNA unless **Lactose** is present to physically move it out of the way.",
+        "mechanism": "1. **The Repressor**: Sits on the 'Operator' site, blocking RNA Polymerase.\n2. **Induction**: Lactose binds to the repressor, causing it to 'fall off'.\n3. **Transcription**: The enzyme is now free to fly down the DNA and build the digestion proteins.",
+        "clinical_relevance": "**The Logic of Life**: The Lac Operon proved that genes aren't 'always running'. It founded the clinical concept of **Gene Therapy**—the idea that we can design 'Switches' that turn a therapeutic gene ON only when a specific disease marker or drug is present.",
+        "summary_content": "Operons are the 'Simple Switches' of life. They demonstrate that gene expression is a carefully regulated, cost-benefit calculation, ensuring that the organism never wastes precious ATP on proteins it doesn't currently need.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/N7_K0yl0Egk"
+        ],
+        "articles": [],
+        "books": [
+          "The Lac Operon: A Short History of a Genetic Paradigm - Muller-Hill"
+        ],
+        "keywords": [
+          "operon",
+          "repressor",
+          "operator",
+          "lactose",
+          "induction"
+        ],
+        "synonyms": [
+          "bacterial gene control",
+          "lac operon regulation"
+        ]
+      },
+      {
+        "id": "microrna-regulation-silencing-mechanism",
+        "title": "Regulation via miRNA: Gene Silencing",
+        "summary": "The 'Molecular Shredder'—how small RNA pieces can physically intercept and destroy messages before they reach the factory.",
+        "definition": "MicroRNA (miRNA) are small single-stranded non-coding RNA molecules that function in RNA silencing and post-transcriptional regulation of gene expression.",
+        "core_concept": "**Interception**: Just because the nucleus makes an mRNA 'message' doesn't mean it becomes a protein. **miRNAs** are like 'secret police' that find the message in the cytoplasm, stick to it, and tell a specialized machine (**RISC**) to shred it.",
+        "mechanism": "1. **Drosha/Dicer**: Enzymes that cut long RNA into short 21-letter 'Wanted Posters'.\n2. **RISC Complex**: The executioner. It carries the miRNA around to find a match.\n3. **Silencing**: If the miRNA matches an mRNA message, the RISC either 'cuts' the message or 'blocks' the ribosome from landing.",
+        "clinical_relevance": "**miRNA in Diagnostics**: Clinically, specific miRNAs 'leak' into the blood in response to heart attacks or specific cancers. Doctors can now use these 'circulating miRNAs' as high-precision liquid biopsies to find hidden diseases earlier than ever before.",
+        "summary_content": "miRNA is a 'Fine-Tuning' regulator. It allows the cell to 'change its mind' after transcription, providing an extra layer of control that makes the complex organization of multicellular life possible.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/1mo80kTZgW4"
+        ],
+        "articles": [],
+        "books": [
+          "MicroRNA: Biology and Clinical Applications - Santulli"
+        ],
+        "keywords": [
+          "miRNA",
+          "RISC",
+          "Dicer",
+          "silencing",
+          "post-transcriptional"
+        ],
+        "synonyms": [
+          "RNA interference",
+          "gene silencing regulation"
+        ]
+      },
+      {
+        "id": "telomere-regulation-aging-telomerase",
+        "title": "Telomere Regulation: The Cellular Clock",
+        "summary": "The protective 'Cap' on the ends of chromosomes that regulates how many times a cell is allowed to divide.",
+        "definition": "Telomeres are repetitive DNA sequences (TTAGGG) at the ends of chromosomes that protect them from deterioration or from fusion with neighboring chromosomes.",
+        "core_concept": "**The Hayflick Limit**: Every time a cell divides, it loses a tiny bit of its 'Cap'. When the cap is gone, the DNA is exposed and the cell 'decides' to stop dividing forever (**Senescence**). This is the molecular definition of 'Aging'.",
+        "mechanism": "1. **The End-Replication Problem**: DNA Polymerase can't copy the very last 50 letters of a strand.\n2. **Telomerase**: A specialized 'rechargeable' enzyme that can add length *back* to the cap.\n3. **Switch-off**: In most adult cells, the Telomerase gene is PERMANENTLY turned off to prevent old, damaged cells from living forever.",
+        "clinical_relevance": "**The Cancer Hack**: 90% of all cancers 'Re-activate' the Telomerase regulator. This 'recharges' their clock every division, making them **Immortality**. This clinical 'infinite life' is the reason tumors can grow so large and stay alive for decades.",
+        "summary_content": "Telomeres are the body's 'Warranty Expiration' date. By regulating how much 'Cap' a cell is born with and how fast it burns through it, the body ensures that old, potentially mutated cells are retired before they can become dangerous.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/R5YiO6rKr-w"
+        ],
+        "articles": [],
+        "books": [
+          "The Telomere Effect - Elizabeth Blackburn"
+        ],
+        "keywords": [
+          "telomere",
+          "telomerase",
+          "senescence",
+          "aging",
+          "Hayflick limit"
+        ],
+        "synonyms": [
+          "chromosome cap regulation",
+          "cellular aging clock"
+        ]
+      },
+      {
+        "id": "p53-regulation-dna-repair-apoptosis",
+        "title": "The p53 Pathway: DNA Repair Regulation",
+        "summary": " The 'Guardian of the Genome' that regulates the choice between 'Repair' and 'Death' in a damaged cell.",
+        "definition": "The p53 pathway is a regulatory network centered on the transcription factor p53, which controls the cell's response to DNA damage and stress.",
+        "core_concept": "**Binary Logic**: p53 is a 'Sensor'. If damage is 'low', it turns ON **DNA Repair** genes. If damage is 'high' (beyond repair), it turns ON **Apoptosis** genes to kill the cell before it becomes a cancer threat.",
+        "mechanism": "1. **MDM2 (The Brake)**: Normally, MDM2 kills p53 so it doesn't build up. \n2. **Damage Signal**: Stress (like UV or chemicals) breaks the bond between p53 and MDM2.\n3. **Accumulation**: p53 levels spike and it travels to the nucleus to act as a 'Master Key' for hundreds of protective genes.",
+        "clinical_relevance": "**The Elephant Paradox**: Why do elephants rarely get cancer despite having 100x more cells than humans? They have **20 copies** of the p53 gene. Even if they lose one or two to mutation, their regulatory 'Guardian' system is so robust it kills every single cancer cell before it can grow.",
+        "summary_content": "p53 is the most important 'Choice-maker' in molecular biology. Its ability to distinguish between 'Repairable' and 'Dangerous' ensures that the genome remains stable across trillions of cell divisions over the human lifespan.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/sr-ajrgvg5s"
+        ],
+        "articles": [],
+        "books": [
+          "The Biology of Cancer - Robert Weinberg"
+        ],
+        "keywords": [
+          "p53",
+          "MDM2",
+          "DNA repair",
+          "apoptosis",
+          "checkpoint"
+        ],
+        "synonyms": [
+          "genome protection regulation",
+          "p53-mediated repair"
+        ]
+      }
+    ],
+    "Clinical": [
+      {
+        "id": "crispr-gene-editing-clinical-molbio",
+        "title": "CRISPR-Cas9: Molecular Surgery",
+        "summary": " The revolutionary clinical tool that allows us to 'Ctrl+F' a specific piece of bad DNA and physically 'Rewrite' it in a living patient.",
+        "definition": "CRISPR-Cas9 is a technology that allows scientists to precisely edit parts of the genome by 'cutting' specific DNA sequences and allowing the cell to repair them.",
+        "core_concept": "**The Guide Dog**: CRISPR uses a short 'Guide RNA' that is a perfect match for the broken gene. It carries a 'Molecular Scissors' (**Cas9**) directly to that spot. It is the only tool that can find one single line of code in the 3-billion-line book of our DNA.",
+        "mechanism": "1. **Targeting**: The Guide RNA binds to the matching DNA sequence.\n2. **The Cut**: Cas9 creates a 'Double Strand Break'.\n3. **The Edit**: We provide a 'Good' copy of the DNA, and the cell's own repair machinery 'pastes' it into the gap, fixing the genetic error forever.",
+        "clinical_relevance": "**Sickle Cell Cure**: In 2023, the first clinical CRISPR cure (Casgevy) was approved. It edits a patient mebone marrow cells to 'turn back on' the healthy **Fetal Hemoglobin** gene, effectively 'curing' Sickle Cell disease by hacking the patient's own genetic regulation.",
+        "summary_content": "CRISPR is the future of medicine. It transforms genetics from a 'Destiny that we must accept' into a 'Software that we can patch'. It holds the promise of permanently curing almost every genetic disease known to man.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/c/c8/A_text_book_of_operative_surgery_and_surgical_anatomy_%281878%29_%2814577874970%29.jpg"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/S6dFxCaYq0M"
+        ],
+        "articles": [],
+        "books": [
+          "The Code Breaker - Walter Isaacson",
+          "A Crack in Creation - Jennifer Doudna"
+        ],
+        "keywords": [
+          "Cas9",
+          "guide RNA",
+          "base editing",
+          "gene therapy",
+          "Doudna"
+        ],
+        "synonyms": [
+          "CRISPR gene editing",
+          "molecular genome surgery"
+        ]
+      },
+      {
+        "id": "huntington-disease-repeat-expansion-clinical",
+        "title": "Huntington’s: The Trinucleotide Repeat",
+        "summary": "A clinical disaster of 'Molecular Stuttering' where a single genetic sequence repeats too many times, creating a brain-killing protein.",
+        "definition": "Huntington's Disease is a neurodegenerative disorder caused by an inherited defect in a single gene (HTT), specifically multiple repeats of the CAG sequence.",
+        "core_concept": "**The Threshold**: Everyone has the CAG repeat (usually 10-25 times). If you have **36 or more**, the resulting protein becomes 'sticky and toxic'. It is a 'Gains of Function' mutation—the protein moves from 'Helpful' to 'Brain Killer'.",
+        "mechanism": "1. **Slippage**: During replication, the polymerase 'stutters' on the CAGCAGCAG repeat, accidentally adding *more* repeats.\n2. **Anticipation**: Because the stutter gets worse every generation, children of patients often get a *higher* number of repeats and get sick *earlier* than their parents.",
+        "clinical_relevance": "**The Unrelenting Progress**: clinically, patients experience 'Chorea' (uncontrollable dance-like movements) and dementia. Currently, if a person has 40+ repeats, it is 100% clinicial certain they will develop the disease; there is no 'Regulatory bypass' to stop the toxic protein buildup yet.",
+        "summary_content": "Huntington's shows the fragility of the genetic code. A 'typographical error' that changes '20 repeats' to '40 repeats' is enough to trigger a global, irreversible collapse of the human nervous system.",
+        "images": [],
+        "videos": [],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12499884/"
+        ],
+        "books": [
+          "Huntington's Disease - Bates, Harper & Jones"
+        ],
+        "keywords": [
+          "CAG repeat",
+          "chorea",
+          "anticipation",
+          "polyglutamine",
+          "dominant"
+        ],
+        "synonyms": [
+          "trinucleotide repeat disorder",
+          "Huntingtons chorea"
+        ]
+      },
+      {
+        "id": "brca1-cancer-dna-repair-clinical",
+        "title": "BRCA and Breast Cancer: Repair Defect",
+        "summary": "The clinical cost of losing the body's 'DNA Repair' engine, leading to a massive spike in women's cancer risk.",
+        "definition": "BRCA1 and BRCA2 are human genes that produce tumor suppressor proteins. These proteins help repair damaged DNA.",
+        "core_concept": "**The Two-Hit Hypothesis**: We all have two copies of the BRCA gene. If you are born with one 'Broken' (Inhibited) copy, you are safe for now. But as soon as *one* cell in your breast or ovary accidentally breaks its *second* copy, that cell can no longer repair itself and instantly becomes a cancer.",
+        "mechanism": "1. **Homologous Recombination**: The BRCA protein acts as the 'Superglue' for double-strand breaks.\n2. **Error Accumulation**: Without BRCA, the cell is forced to use 'messy' repair methods that introduce mutations every time the DNA breaks.",
+        "clinical_relevance": "**Clinical Screening (Angelina Jolie Effect)**: Families with a history of breast/ovarian cancer are clinically screened for BRCA mutations. If a mutation is found, the risk can be as high as 80%, often leading patients to choose 'Prophylactic Surgery' to remove the risk-tissues before cancer can start.",
+        "summary_content": "BRCA demonstrates that cancer is not just 'bad luck'; it is a failure of the molecular 'Safety Equipment'. By identifying these missing safety features early, clinical medicine can intervene before the cellular errors reach a tipping point.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/1mo80kTZgW4"
+        ],
+        "articles": [],
+        "books": [
+          "The Emperor of All Maladies - Siddhartha Mukherjee"
+        ],
+        "keywords": [
+          "BRCA1",
+          "BRCA2",
+          "DNA repair",
+          "tumor suppressor",
+          "breast cancer"
+        ],
+        "synonyms": [
+          "BRCA mutation syndrome",
+          "breast-ovarian cancer susceptibility"
+        ]
+      },
+      {
+        "id": "pcr-forensics-short-tandem-repeat-clinical",
+        "title": "Forensics: The STR Fingerprint",
+        "summary": "How molecular biology is used in the courtroom to identify a specific human with 1-in-a-trillion accuracy.",
+        "definition": "Short Tandem Repeat (STR) analysis is a molecular biology method used to compare specific loci on DNA from two or more samples.",
+        "core_concept": "**Hyper-Variation**: Most of our DNA is the same, but in 'Non-coding' regions, we have 'Stutter' sequences that vary wildly in length between people. One person might have 10 'CAG' repeats; another has 11. By checking 13 of these spots, the chances of two people matching are lower than the number of humans on Earth.",
+        "mechanism": "1. **Collection**: Even a single skin cell or drop of sweat contain enough DNA.\n2. **PCR Amplification**: The STR spots are 'copied' billions of times using PCR until they are easy to see.\n3. **Electrophoresis**: The DNA is 'raced' through a gel. Shorter pieces run faster. This creates a 'Barcode' unique to that human.",
+        "clinical_relevance": "**The Innocence Project**: Over 300 clinical 'Convicted Felons' have been exonerated using this technology. By testing 20-year-old evidence, molecular biology can prove with clinical certainty that a person was NOT at a crime scene, overriding even eyewitness testimony.",
+        "summary_content": "Molecular forensics is the ultimate application of genetic variation. It proves that our uniqueness is not just in our faces, but is etched into the physical 'Stutters' and 'Spaces' between our genes, providing an unbreakable biological record of identity.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/eYPfY-Rfxrw"
+        ],
+        "articles": [],
+        "books": [
+          "Forensic Biology - Richard Li"
+        ],
+        "keywords": [
+          "STR",
+          "electrophoresis",
+          "CODIS",
+          "amplification",
+          "allele"
+        ],
+        "synonyms": [
+          "DNA fingerprinting",
+          "genetic forensics"
+        ]
+      }
+    ]
+  }
+}

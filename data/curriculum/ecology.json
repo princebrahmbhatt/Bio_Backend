@@ -1,0 +1,491 @@
+{
+  "version": "1.0",
+  "category": "Ecology",
+  "topics": [
+    {
+      "id": "intro-ecology-hierarchy",
+      "topic": "The Hierarchy of Ecology",
+      "category": "Ecology",
+      "level": "Foundation",
+      "keywords": [
+        "organism",
+        "population",
+        "community",
+        "ecosystem",
+        "biosphere"
+      ],
+      "synonyms": [
+        "ecological levels",
+        "biological organization levels"
+      ],
+      "summary": "The structural levels of ecological study, from the individual organism to the global biosphere.",
+      "details": "### Definition\nEcology is the scientific study of the interactions between organisms and their environment, organized into a hierarchical structure of increasing complexity.\n\n### Core Concept\nThe hierarchy consists of: 1) Organismal (individual behavior/physiology), 2) Population (groups of the same species), 3) Community (interacting species), 4) Ecosystem (biotic and abiotic factors), and 5) Biosphere (global interactions).\n\n### Mechanism\nAt each level, new 'emergent properties' appear that cannot be predicted by studying the level below. For example, 'Birth Rate' is a property of a population, not an individual organism.\n\n### Clinical Relevance\nThe 'Human Microbiome' is a microscopic ecosystem. Understanding the hierarchy of these microbes (populations of bacteria forming a community in the gut) is essential for treating systemic diseases like IBS or obesity.\n\n### Summary\nThe ecological hierarchy provides the organizing framework needed to study the vast and complex interactions that sustain life across different scales of space and time.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/OfV3VNgjpvw"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9804605/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "abiotic-biotic-factors",
+      "topic": "Biotic and Abiotic Factors",
+      "category": "Ecology",
+      "level": "Foundation",
+      "keywords": [
+        "limiting factors",
+        "temperature",
+        "water",
+        "nutrients",
+        "species interactions"
+      ],
+      "synonyms": [
+        "environmental components",
+        "ecological determinants"
+      ],
+      "summary": "The living (biotic) and non-living (abiotic) components of the environment that determine where life can exist and thrive.",
+      "details": "### Definition\nAbiotic factors are the non-living chemical and physical parts of the environment. Biotic factors are the living components.\n\n### Core Concept\nLife is shaped by 'Limiting Factors'—the resources in shortest supply (like water in a desert or nitrogen in a forest) that restrict population growth.\n\n### Mechanism\nAbiotic factors like temperature, sunlight, and soil pH dictate which species can survive in a specific biome. Biotic factors include food sources, competition, and pathogens. These two sets of factors are in constant interaction: plants (biotic) can change the local humidity (abiotic) through transpiration.\n\n### Clinical Relevance\nVitamin D deficiency is an example of an abiotic factor (sunlight) directly impacting human biological health. Environmental health studies how these abiotic shifts—like rising temperatures—can expand the range of disease-carrying insects.\n\n### Summary\nThe distribution and abundance of all life on Earth are dictated by the interplay between the physical constraints of the planet and the biological needs of the organisms inhabiting it.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Pollination_Diagram.svg/1280px-Pollination_Diagram.svg.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/rwCqIYc6FLc"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13030581/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "energy-flow-trophic-levels",
+      "topic": "Energy Flow and Trophic Levels",
+      "category": "Ecology",
+      "level": "Foundation",
+      "keywords": [
+        "producers",
+        "consumers",
+        "decomposers",
+        "food web",
+        "10% rule"
+      ],
+      "synonyms": [
+        "ecology energetics",
+        "food chain basics"
+      ],
+      "summary": "The unidirectional flow of energy through ecosystems, moving from sunlight to primary producers and up through various consumer levels.",
+      "details": "### Definition\nTrophic levels are the hierarchical levels in an ecosystem, comprising organisms that share the same function in the food chain and the same nutritional relationship to the primary sources of energy.\n\n### Core Concept\nEnergy flow is inefficient. According to the '10% Rule,' only about 10% of the energy at one trophic level is transferred to the next; the rest is lost as heat.\n\n### Mechanism\n1) Producers (autotrophs—plants/algae) capture solar energy. 2) Primary Consumers (herbivores). 3) Secondary/Tertiary Consumers (carnivores). 4) Decomposers (fungi/bacteria) recycle the matter back into the soil, though they cannot recycle the energy itself.\n\n### Clinical Relevance\nBioaccumulation of toxins (like Mercury in fish) is a direct consequence of trophic flow. Because top predators eat so many lower-level organisms, any persistent toxin in the system becomes 'biomagnified' at the highest level.\n\n### Summary\nEnergy provides the fuel for the biosphere, move unidirectionally through life until it is eventually dissipated back into space as heat.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/TitrRpMUt0I"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/39401604"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "biomes-of-the-world",
+      "topic": "Global Biomes and Ecosystems",
+      "category": "Ecology",
+      "level": "Foundation",
+      "keywords": [
+        "tundra",
+        "rainforest",
+        "desert",
+        "temperate",
+        "aquatic"
+      ],
+      "synonyms": [
+        "ecozones",
+        "biological regions"
+      ],
+      "summary": "The major regional ecological communities of the world, classified by their dominant vegetation and adapted to specific climatic conditions.",
+      "details": "### Definition\nA biome is a large naturally occurring community of flora and fauna occupying a major habitat.\n\n### Core Concept\nBiomes are primarily determined by average temperature and precipitation. Similar biomes can exist on different continents if the climate is the same (e.g., deserts in Africa and America).\n\n### Mechanism\nTropical Rainforests have high temperature and rainfall, leading to massive biodiversity. Tundras are cold and dry with permafrost. Aquatic biomes (marine and freshwater) cover 75% of the Earth and are structured by light penetration and nutrient availability.\n\n### Clinical Relevance\nClimate change is shifting biome boundaries. This 'biome migration' is bringing tropical diseases (like Zika or Malaria) into previously temperate regions as the abiotic conditions become suitable for the vectors.\n\n### Summary\nBiomes represent the Earth's major 'life zones,' providing diverse environmental templates that have driven the evolution of the planet's vast biological diversity.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/A495e31cDdE"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41844591/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "nutrient-cycling-mechanism",
+      "topic": "Mechanisms of Nutrient Cycling",
+      "category": "Ecology",
+      "level": "Mechanism",
+      "keywords": [
+        "Nitrogen cycle",
+        "Carbon cycle",
+        "Phosphorus",
+        "decomposition",
+        "fixation"
+      ],
+      "synonyms": [
+        "biogeochemical cycles",
+        "matter recycling"
+      ],
+      "summary": "The cyclic movement of essential chemical elements between the biotic and abiotic parts of the ecosystem.",
+      "details": "### Definition\nA biogeochemical cycle is the pathway by which a chemical substance moves through both the biotic (biosphere) and abiotic (lithosphere, atmosphere, and hydrosphere) compartments of Earth.\n\n### Core Concept\nUnlike energy, matter is recycled. Every atom in your body has been recycled through the biosphere millions of times over billions of years.\n\n### Mechanism\nIn the Nitrogen cycle, bacteria 'fix' atmospheric N2 into a form plants can use. In the Carbon cycle, photosynthesis removes CO2 from the air, and respiration/combustion returns it. Phosphorus is cycled primarily through the weathering of rocks and uptake by roots.\n\n### Clinical Relevance\nExcessive nutrient runoff (Nitrates/Phosphates) from agriculture leads to 'Eutrophication' in water bodies. This causes massive algal blooms that use up all the oxygen when they die, creating 'Dead Zones' where fish cannot survive.\n\n### Summary\nNutrient cycles act as the massive global recycling system of life, ensuring that the limited supply of essential atoms remains continuously available for new growth.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/uip4Q6t7yfQ"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41746386/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "population-growth-models",
+      "topic": "Mechanisms of Population Growth",
+      "category": "Ecology",
+      "level": "Mechanism",
+      "keywords": [
+        "exponential growth",
+        "logistic growth",
+        "carrying capacity",
+        "K-selection",
+        "r-selection"
+      ],
+      "synonyms": [
+        "demographic mechanics",
+        "population dynamics models"
+      ],
+      "summary": "The mathematical and biological models of how populations grow over time and the factors that eventually limit that growth.",
+      "details": "### Definition\nPopulation dynamics is the study of how and why populations change in size and structure over time.\n\n### Core Concept\nGrowth is initially 'Exponential' (J-curve), but as resources become limited, it levels off into 'Logistic' growth (S-curve) as the population reaches the 'Carrying Capacity' (K).\n\n### Mechanism\nr-selected species (like bacteria or flies) maximize growth rates and have many offspring with low survival. K-selected species (like humans or elephants) produce few offspring but invest heavily in their survival, maintaining stable populations near the carrying capacity.\n\n### Clinical Relevance\nThe human population has been in an exponential growth phase for centuries (thanks to medicine and agriculture), but we are now seeing the 'K-limiting' effects in the form of resource depletion and large-scale environmental degradation.\n\n### Summary\nPopulation growth models provide the predictive tools needed to manage wildlife, control invasive species, and understand the future of human demographics.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Logistic-curve.svg/1280px-Logistic-curve.svg.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/tWIPTF411HQ"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41799449/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "community-interactions-mechanism",
+      "topic": "Mechanisms of Species Interaction",
+      "category": "Ecology",
+      "level": "Mechanism",
+      "keywords": [
+        "competition",
+        "predation",
+        "symbiosis",
+        "mutualism",
+        "parasitism"
+      ],
+      "synonyms": [
+        "interspecific interactions",
+        "community dynamics"
+      ],
+      "summary": "The various ways different species interact, from the 'win-win' of mutualism to the 'win-lose' of predation and parasitism.",
+      "details": "### Definition\nCommunity interactions are the relationships between different species that live in the same area and potentially interact with one another.\n\n### Core Concept\nInteractions are classified by their impact: Mutualism (+/+), Predation/Parasitism (+/-), and Competition (-/- where both spend energy to fight for the same resource).\n\n### Mechanism\n'Niche Partitioning' allows similar species to coexist by using slightly different resources, avoiding direct competition. 'Coevolution' occurs when two species reciprocally affect each other's evolution (e.g., a flower and its specific pollinator).\n\n### Clinical Relevance\nThe relationship between a human and their gut bacteria is usually Mutualistic (+/+). However, if the balance is disrupted, a previously harmless 'commensal' can become a 'parasite' and cause disease.\n\n### Summary\nThe web of species interactions is what ties a group of individual populations into a functional, resilient biological community.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/q2zdiLn3gSE"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12311223/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "ecological-succession-mechanism",
+      "topic": "Mechanisms of Succession",
+      "category": "Ecology",
+      "level": "Mechanism",
+      "keywords": [
+        "primary succession",
+        "secondary succession",
+        "pioneer species",
+        "climax community",
+        "disturbance"
+      ],
+      "synonyms": [
+        "community development",
+        "ecosystem maturation"
+      ],
+      "summary": "The predictable, orderly process by which an ecological community changes over time, following a disturbance or the creation of new land.",
+      "details": "### Definition\nEcological succession is the process of change in the species structure of an ecological community over time.\n\n### Core Concept\nIt follows a 'Primary' path (starting from bare rock, e.g., after a volcano) or a 'Secondary' path (starting from soil, e.g., after a forest fire).\n\n### Mechanism\n'Pioneer species' (like lichens or grasses) are the first to arrive, modifying the environment to make it suitable for more complex plants. This continues until a stable 'Climax Community' (like an old-growth forest) is established, which remains until the next major 'Disturbance'.\n\n### Clinical Relevance\n'Wound healing' is a form of biological succession. It begins with pioneer cells (neutrophils), followed by structural workers (fibroblasts), eventually resulting in a stable, 'climax' tissue (the scar or regenerated organ).\n\n### Summary\nSuccession demonstrates the remarkable resilience of life, showing how ecosystems can physically 'rebuild' themselves into complex, stable systems after total destruction.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/uqEUzgVAF6g"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41352732"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "keystone-species-regulation",
+      "topic": "Regulation by Keystone Species",
+      "category": "Ecology",
+      "level": "Regulation",
+      "keywords": [
+        "keystone species",
+        "top-down control",
+        "trophic cascade",
+        "ecosystem engineers"
+      ],
+      "synonyms": [
+        "ecosystem regulators",
+        "dominant community controllers"
+      ],
+      "summary": "The disproportionate impact of certain 'keystone' species on the structure and health of an entire ecosystem through regulatory interactions.",
+      "details": "### Definition\nA keystone species is an organism that helps define an entire ecosystem. Without its keystone species, the ecosystem would be dramatically different or cease to exist altogether.\n\n### Core Concept\nRegulatory control can be 'Top-Down': a predator (like sea otters or wolves) keeps the population of herbivores in check, which in turn allows the plant life to thrive.\n\n### Mechanism\nA 'Trophic Cascade' occurs when a keystone species is removed or added. For example, when wolves were reintroduced to Yellowstone, they regulated the elk population, which allowed riverside trees to grow back, providing shade for fish and wood for beavers ('Ecosystem Engineers').\n\n### Clinical Relevance\nIn the human gut, specific bacteria act as 'Keystone' species. If these are killed by antibiotics, the entire microbial ecosystem collapses into a state of 'Dysbiosis,' even if millions of other bacteria remain.\n\n### Summary\nKeystone species act as the biological 'glue' of an ecosystem, providing the essential regulatory pressure needed to maintain a high-diversity, stable community.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/9ZoZx2FK9DE"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12196905/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "regulation-of-biodiversity",
+      "topic": "Regulation and Stability of Biodiversity",
+      "category": "Ecology",
+      "level": "Regulation",
+      "keywords": [
+        "species richness",
+        "resilience",
+        "redundancy",
+        "ecosystem services",
+        "habitat fragmentation"
+      ],
+      "synonyms": [
+        "biological diversity control",
+        "ecosystem stability"
+      ],
+      "summary": "The regulatory relationship between the variety of life (biodiversity) and the overall stability and resilience of an ecosystem.",
+      "details": "### Definition\nBiodiversity is the variety of life in the world or in a particular habitat or ecosystem.\n\n### Core Concept\nHigh biodiversity provides 'Ecological Redundancy.' If one species dies out, several others are available to perform the same function, keeping the ecosystem from collapsing.\n\n### Mechanism\nBiodiversity regulates ecosystem services like pollination, water purification, and carbon storage. 'Habitat Fragmentation' (breaking land into small pieces) reduces this diversity, making the remaining 'islands' of life far more fragile and prone to total failure.\n\n### Clinical Relevance\nLoss of biodiversity is a health crisis. Many our most important medicines are found in the hyper-diverse rainforests. As biodiversity collapses, we lose the 'molecular library' that provides the templates for new drugs for cancer and infections.\n\n### Summary\nBiodiversity is the Earth's primary 'insurance policy'—a high-diversity system is inherently more stable and better able to regulate itself against future environmental shocks.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/TZ-S9sc6HYM"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41958728/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "climate-regulation-biosphere",
+      "topic": "Regulation of Global Climate",
+      "category": "Ecology",
+      "level": "Regulation",
+      "keywords": [
+        "greenhouse effect",
+        "carbon sink",
+        "albedo",
+        "positive feedback",
+        "negative feedback"
+      ],
+      "synonyms": [
+        "planetary climate control",
+        "biosphere-atmosphere regulation"
+      ],
+      "summary": "The biosphere's role in regulating the Earth's temperature and atmosphere through the carbon cycle and terrestrial albedo.",
+      "details": "### Definition\nGlobal climate regulation involves the complex set of feedbacks between the Earth's surface and the atmosphere that maintain a stable temperature range for life.\n\n### Core Concept\nemissions from the biosphere (like forest fires) increase CO2, while 'Carbon Sinks' (like old-growth forests and the ocean) remove it, acting as a planetary regulatory 'brake'.\n\n### Mechanism\nPlants regulate climate through 'Evapotranspiration' (cooling the air) and 'Albedo' (reflecting or absorbing solar heat). A 'Positive Feedback' loop—like the melting of arctic ice—reduces reflectivity, causing more heat absorption and leading to even more melting.\n\n### Clinical Relevance\nClimate change is the greatest global health threat of the 21st century. Regulation failure leads to extreme heat events, food insecurity, and the spread of infectious disease vectors into new, warming populations.\n\n### Summary\nThe biosphere is not just a passive passenger on Earth; it is an active regulator that has, for millions of years, maintained the precise chemical and thermal balance needed for complex life to thrive.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/9j6BpanhpKY"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41926451/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "regulation-of-invasive-species",
+      "topic": "Regulation of Invasive Species",
+      "category": "Ecology",
+      "level": "Regulation",
+      "keywords": [
+        "non-native",
+        "biological control",
+        "niche",
+        "competitive exclusion",
+        "integrated pest management"
+      ],
+      "synonyms": [
+        "invasive control",
+        "biological invasion regulation"
+      ],
+      "summary": "The ecological regulation of non-native species and the mechanisms used to control their population growth when they escape their natural predators.",
+      "details": "### Definition\nAn invasive species is an organism that causes ecological or economic harm in a new environment where it is not native.\n\n### Core Concept\nInvasives 'break' the local population regulation because they lack their natural 'brakes' (predators and pathogens). This allows them to out-compete and exclude native species.\n\n### Mechanism\n'Biological Control' involves importing a natural predator from the invasive's home range to regulate its population in the new area. However, if the imported predator also 'escapes' regulation, it can become a second invasive species (the 'Cane Toad' disaster).\n\n### Clinical Relevance\n'Zoonotic' viruses (like West Nile) effectively act as 'invasive species' when they enter a human population that has no natural immune 'regulation' against them, leading to initial explosive outbreaks.\n\n### Summary\nManaging invasive species requires restoring the regulatory balance of 'check and balances' that usually keeps any single population from destroying its entire community.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/acXI9gaZeyA"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41907736/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "conservation-biology-clinical",
+      "topic": "Clinical Ecology: Conservation Biology",
+      "category": "Ecology",
+      "level": "Clinical",
+      "keywords": [
+        "endangered",
+        "extinction",
+        "restoration",
+        "genetic bottleneck",
+        "ex-situ"
+      ],
+      "synonyms": [
+        "ecological crisis management",
+        "preservation science"
+      ],
+      "summary": "The clinical management of endangered species and the active restoration of degraded ecosystems to prevent total biological collapse.",
+      "details": "### Definition\nConservation biology is the management of nature and of Earth's biodiversity with the aim of protecting species, their habitats, and ecosystems from excessive rates of extinction.\n\n### Core Concept\nIt is often called a 'crisis discipline' because ecologists must make 'clinical' decisions to save a species before it is lost forever (Extinction).\n\n### Mechanism\nTechniques include 'Ex-situ' conservation (zoo breeding programs), 'Habitat Restoration' (replanting native species), and preventing 'Genetic Bottlenecks' by ensuring that the remaining population has enough diversity to survive future diseases.\n\n### Clinical Relevance\nConservation is 'preventative medicine' for the planet. Restoring coastal 'Mangroves' protects human cities from storm surges; protecting 'Wetlands' provides natural water filtration for human cities.\n\n### Summary\nConservation ecology is the high-stakes practice of physically intervening in the environment to repair the damage caused by human activity and to preserve the biological heritage of our planet.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/T4_Bacteriophage.gif/1280px-T4_Bacteriophage.gif"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/aubZU0iWtgI"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41878104/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "pollution-toxicology-ecology",
+      "topic": "Clinical Ecology: Pollution and Toxicology",
+      "category": "Ecology",
+      "level": "Clinical",
+      "keywords": [
+        "acid rain",
+        "microplastics",
+        "bioindicators",
+        "heavy metals",
+        "remediation"
+      ],
+      "synonyms": [
+        "environmental clinical pathology",
+        "toxic ecosystem states"
+      ],
+      "summary": "The clinical study of how pollution damages ecosystem health and the use of 'indicator species' to diagnose environmental poisoning.",
+      "details": "### Definition\nPollution is the introduction of contaminants into the natural environment that cause adverse change.\n\n### Core Concept\nEcologists use 'Bioindicators'—species like Lichens or Frogs that are highly sensitive to pollution—to diagnose the health of an area before the damage becomes visible in other species.\n\n### Mechanism\n'Acid Rain' (from industrial SO2) lowers the pH of lakes, killing fish and dissolving the structures found in forest soils. 'Microplastics' are now present in every trophic level, acting as microscopic vectors for toxic chemicals that interfere with the metabolic health of organisms across the globe.\n\n### Clinical Relevance\n'Minamata Disease' in humans was a clinical ecological event. Mercury dumped into a bay bioaccumulated in fish, which were then eaten by people, leading to severe, permanent neurological damage in the human population.\n\n### Summary\nPollution ecology is the study of how human chemical waste 'poisons' the environment, requiring large-scale ecological 'remediation' to restore the system to a healthy state.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/OfV3VNgjpvw"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41878104/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "zoonotic-spillover-ecology",
+      "topic": "Ecology of Zoonotic Spillover",
+      "category": "Ecology",
+      "level": "Clinical",
+      "keywords": [
+        "reservoir",
+        "host density",
+        "spillover",
+        "habitat loss",
+        "amplification"
+      ],
+      "synonyms": [
+        "epidemiological ecology",
+        "pandemic origins"
+      ],
+      "summary": "The ecological drivers of disease 'spillover' from wildlife to humans, focusing on how habitat destruction triggers new global health crises.",
+      "details": "### Definition\nZoonotic spillover is the process by which a pathogen is transmitted from a vertebrate animal to a human host.\n\n### Core Concept\nSpillover is an ecological event. It happens when the natural 'regulation' of a virus in its wildlife 'reservoir' is broken, usually by human-driven environmental changes.\n\n### Mechanism\nHabitat loss crowds animals together (increasing viral load in the population). 'Stress' from lack of food makes the animals shed more virus. As humans move into these destroyed areas (or hunt the animals for 'bushmeat'), the 'encounter probability' increases, eventually leading to a successful jump to a human host.\n\n### Clinical Relevance\nNearly all emerging viral threats (Ebola, Marburg, SARS, COVID-19) are a result of these ecological failures. Stopping the next pandemic requires 'Ecological Prevention'—keeping animal habitats intact so the viruses stay in the forest.\n\n### Summary\nPandemic prevention is an ecological clinical priority; we cannot separate the safety of human cities from the stability of the wildlife communities surrounding them.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/OfV3VNgjpvw"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12988138/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "restoration-ecology-clinical",
+      "topic": "Clinical Practice: Restoration Ecology",
+      "category": "Ecology",
+      "level": "Clinical",
+      "keywords": [
+        "rewilding",
+        "assisted migration",
+        "corridors",
+        "riparian",
+        "legacy effects"
+      ],
+      "synonyms": [
+        "ecosystem healing",
+        "landscape engineering"
+      ],
+      "summary": "The active clinical 'healing' of ecosystems through rewilding, the creation of biological corridors, and the management of 'legacy' pollutants.",
+      "details": "### Definition\nRestoration ecology is the scientific study supporting the practice of ecological restoration, which is the practice of renewing and restoring degraded, damaged, or destroyed ecosystems.\n\n### Core Concept\nIt is the 'physical therapy' of ecology. Simply stopping the damage is often not enough; the system must be actively 'jump-started' using 'Pioneer species' or 'Rewilding' (reintroducing missing keystone species).\n\n### Mechanism\n'Biological Corridors' connect fragmented habitats, allowing animals to move safely between islands of life and maintaining genetic health. 'Assisted Migration' involves moving species to new areas before their current habitat becomes uninhabitable due to climate change.\n\n### Clinical Relevance\nUrban restoration (like the 'High Line' or urban gardens) provides critical human health benefits, reducing the 'Urban Heat Island' effect and improving the mental and physical well-being of city dwellers.\n\n### Summary\nRestoration ecology represents humanity's active attempt to 'rebuild' the biological networks we have dismantled, moving from simple conservation to the active repair of the planet.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/tW1oXP9sw98"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41802017/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    }
+  ]
+}

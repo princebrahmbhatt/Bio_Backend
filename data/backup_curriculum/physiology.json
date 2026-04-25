@@ -1,0 +1,492 @@
+{
+  "version": "2.0",
+  "category": "Physiology",
+  "levels": {
+    "Foundation": [
+      {
+        "id": "homeostasis-feedback-loops-foundation",
+        "title": "Homeostasis and Negative Feedback",
+        "summary": "The unifying principle of physiology: how the body maintains a 'steady state' despite a changing environment.",
+        "definition": "Homeostasis is the state of steady internal, physical, and chemical conditions maintained by living systems.",
+        "core_concept": "**The Concept of the Set Point**: Like a house thermostat, the body has target 'balanced' levels for temperature, pH, and blood sugar. If a value drifts too far from the set point, a negative feedback loop is triggered to pull it back.",
+        "mechanism": "1. **Sensor**: Detects the change (e.g., baroreceptors sense high blood pressure).\n2. **Control Center**: Processes the information (usually the brain).\n3. **Effector**: Carries out the correction (e.g., the heart slows down to lower pressure).\n4. **Result**: The value returns to normal, and the sensor stops sending the alarm.",
+        "clinical_relevance": "**The 'Broken' Thermostat**: Many diseases are simply failed homeostatic loops. In **Diabetes**, the 'sugar sensor' or 'effector' (insulin) is broken, so blood sugar stays in a dangerously 'unbalanced' high state, damaging the rest of the body.",
+        "summary_content": "Physiology is the study of homeostasis in action. Every organ system in the body exists primarily to serve this one goal: maintaining the delicate, razor-thin chemical balance required for life to continue.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/bfuOljRU1nk"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/41845938"
+        ],
+        "books": [
+          "Guyton and Hall Textbook of Medical Physiology"
+        ],
+        "keywords": [
+          "set point",
+          "sensor",
+          "effector",
+          "negative feedback",
+          "balance"
+        ],
+        "synonyms": [
+          "biological steady state",
+          "homeostatic regulation basics"
+        ]
+      },
+      {
+        "id": "cell-membrane-potential-resting-foundation",
+        "title": "Resting Membrane Potential: The Cellular Battery",
+        "summary": "How every cell in your body maintains an electrical charge, ready to be used for work.",
+        "definition": "Resting Membrane Potential (RMP) is the electrical potential difference across the plasma membrane when a cell is in a non-excited state, typically around -70mV.",
+        "core_concept": "**The Salty Banana**: A cell is like a salty banana—it is full of **Potassium (K+)** on the inside and surrounded by **Sodium (Na+)** on the outside. This separation of 'pluses' and 'minuses' creates a tiny, living battery.",
+        "mechanism": "1. **Na+/K+ ATPase Pump**: Uses 30% of your body's total energy to constant 'pump' 3 Sodiums out and 2 Potassiums in.\n2. **Leaky Channels**: Potassium 'leaks' out of the cell easier than sodium leaks in, leaving the inside of the cell with a net 'Negative' charge.\n3. **Result**: The cell becomes 'Polarized' and ready to discharge that energy to send a nerve signal or contract a muscle.",
+        "clinical_relevance": "**Potassium and the Heart**: If blood potassium gets too high (Hyperkalemia), the 'battery' can't hold its charge. The heart cells become too easy to trigger, leading to chaotic, fatal electrical rhythms. This is why kidney failure is a medical emergency—the kidneys can't pee out the extra potassium.",
+        "summary_content": "The resting potential is the 'Armed' state of a cell. By maintaining this constant electrical tension, the body ensures that nerves and muscles are always ready to respond to a stimulus in less than a millisecond.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/Jk_9IhHVOTk"
+        ],
+        "articles": [],
+        "books": [
+          "Medical Physiology - Boron & Boulpaep"
+        ],
+        "keywords": [
+          "sodium-potassium pump",
+          "polarized",
+          "ion channel",
+          "mV",
+          "hyperkalemia"
+        ],
+        "synonyms": [
+          "cell voltage",
+          "bio-electric potential"
+        ]
+      },
+      {
+        "id": "fluid-compartments-osmolarity-foundation",
+        "title": "Body Fluid Compartments",
+        "summary": " The distribution of water between the inside of cells, the tissue gaps, and the blood vessels.",
+        "definition": "Body fluid compartments refer to the division of total body water into two main areas: Intracellular Fluid (ICF) and Extracellular Fluid (ECF).",
+        "core_concept": "**Water Follows Salt**: Water moves through the body primarily by 'Osmosis'. If you add salt to the blood, it 'sucks' water out of the cells. If you drink too much plain water, the water 'rushes' into the cells.",
+        "mechanism": "1. **ICF (2/3 of water)**: Inside the cells. The 'Home' of the water.\n2. **ECF (1/3 of water)**: Divided into **Interstitial fluid** (between cells) and **Plasma** (blood).\n3. **The Barrier**: The cell membrane keeps the salts (Na+ and K+) separate, while the vessel wall keeps the **Proteins** (Albumin) inside the blood to act as a 'Water Magnet'.",
+        "clinical_relevance": "**Edema**: If blood proteins drop (e.g., in liver disease), the 'Water Magnet' is gone. Water leaks out of the vessels and into the tissue gaps, causing the swollen feet and bloated bellies seen in clinical 'Ascites'.",
+        "summary_content": "The precise distribution of water is what keeps our blood pressure high enough for the heart and our cells hydrated enough for life. Managing these 'Compartments' is the primary goal of fluid therapy in hospitals.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/raW6b5kQHPY"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11667091/"
+        ],
+        "books": [
+          "The Kidney - Brenner"
+        ],
+        "keywords": [
+          "ICF",
+          "ECF",
+          "osmosis",
+          "albumin",
+          "edema"
+        ],
+        "synonyms": [
+          "total body water distribution",
+          "fluid-electrolyte basics"
+        ]
+      },
+      {
+        "id": "autonomic-nervous-physiology-foundation",
+        "title": "Autonomic Physiology: The Tug-of-War",
+        "summary": "The involuntary control system that manages the 'idling' and 'sprinting' of your body's systems.",
+        "definition": "The autonomic nervous system (ANS) is a component of the peripheral nervous system that regulates involuntary physiologic processes including heart rate, blood pressure, respiration, and digestion.",
+        "core_concept": "**Sympathetic vs. Parasympathetic**: Think of it as **Gas (Sympathetic)** and **Brakes (Parasympathetic)**. They both act on every organ, but with opposite goals: 'Fight or Flight' vs. 'Rest and Digest'.",
+        "mechanism": "1. **Sympathetic**: Dilates pupils, speeds heart, shuts down digestion. Uses **Adrenaline**. \n2. **Parasympathetic**: Constricts pupils, slows heart, activates digestion. Uses **Acetylcholine** via the Vagus nerve.\n3. **Tone**: At rest, the 'Brakes' are usually pushed down harder than the 'Gas'.",
+        "clinical_relevance": "**Pilocarpine and Pupil Dilation**: In an eye exam, if a doctor wants to 'Look inside', they give a drug to block the Parasympathetic 'Brakes' (like Atropine). With the brakes off, the pupil 'pops' open, allowing the doctor to see the retina.",
+        "summary_content": "The ANS is the 'Invisible hand' of physiology. It works 24/7 to ensure that your organs are perfectly tuned to your current activity level, whether you are running from a predator or digesting a Thanksgiving dinner.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/8/86/Elementary_anatomy_and_physiology_-_for_colleges%2C_academies%2C_and_other_schools_%281869%29_%2821187933206%29.jpg"
+        ],
+        "videos": [
+          "https://www.youtube.com/embed/7dZHmKMLdC0"
+        ],
+        "articles": [],
+        "books": [
+          "Berne & Levy Physiology"
+        ],
+        "keywords": [
+          "vagus",
+          "acetylcholine",
+          "adrenaline",
+          "fight-or-flight",
+          "homeostasis"
+        ],
+        "synonyms": [
+          "involuntary nervous system",
+          "ANS mechanics"
+        ]
+      }
+    ],
+    "Mechanism": [
+      {
+        "id": "cardiac-excitation-contraction-mechanism",
+        "title": "Mechanism of Cardiac Contraction",
+        "summary": "How an electrical signal is physically converted into a powerful heart contraction.",
+        "definition": "Excitation-Contraction Coupling (ECC) is the physiological process of converting an electrical stimulus (action potential) to a mechanical response (contraction) in the heart.",
+        "core_concept": "**Calcium-Induced Calcium Release**: The heart is unique. A tiny bit of 'outside' calcium enters the cell, which then acts like a 'trigger' to release a massive 'explosion' of calcium from the internal storage (Sarcoplasmic Reticulum).",
+        "mechanism": "1. **Voltage Entry**: The action potential enters. \n2. **Trigger**: L-type calcium channels open.\n3. **Amplification**: Internal stores dump Calcium. \n4. **Work**: Calcium binds to **Troponin**, allowing the muscle to pull. \n5. **Reset**: Calcium is pumped back into storage to allow relaxation.",
+        "clinical_relevance": "**Calcium Channel Blockers**: Drugs like Amlodipine or Verapamil turn down the 'Entry' of calcium. This reduces the force of the heart's contraction and relaxes blood vessels, making them a cornerstone for treating high blood pressure and angina.",
+        "summary_content": "In the heart, calcium is the messenger that speaks both 'Electrical' and 'Mechanical'. By regulating the flow of this single ion, the body can fine-tune the strength and speed of every single heartbeat.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/eWU1SFJefNM"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12553421/"
+        ],
+        "books": [
+          "Cardiovascular Physiology - Pappano & Weir"
+        ],
+        "keywords": [
+          "calcium",
+          "troponin",
+          "ryanodine",
+          "ecc",
+          "myocyte"
+        ],
+        "synonyms": [
+          "heart contraction mechanics",
+          "excitation-contraction coupling"
+        ]
+      },
+      {
+        "id": "gas-exchange-diffusion-mechanism-physiology",
+        "title": "Mechanism of Gas Exchange (Fick's Law)",
+        "summary": "The physical mechanism that allows oxygen to cross from the air into the blood in fractions of a second.",
+        "definition": "Gas exchange is the biological process through which different gases are transferred in opposite directions across cell membranes, governed by **Fick's Law of Diffusion**.",
+        "core_concept": "**Surface Area vs. Thickness**: Oxygen moves faster across a *larger* area and through a *thinner* wall. This is why the lung has millions of tiny 'grapes' (alveoli) with walls only one cell thick.",
+        "mechanism": "1. **Partial Pressure Gradient**: There is more oxygen in the air than in the blood. Like wind, oxygen blows from high pressure (alveoli) to low pressure (blood).\n2. **Hemoglobin Capture**: Once in the blood, **Hemoglobin** acts like a 'sponge', soaking up the oxygen so that *more* oxygen can keep blowing in.",
+        "clinical_relevance": "**Pulmonary Fibrosis**: In this clinical condition, the lung walls become 'thick and scarred'. According to Fick's Law, as the wall gets thicker, the speed of oxygen diffusion drops. The patient survives at rest, but as soon as they walk, they can't 'keep up' with the oxygen demand.",
+        "summary_content": "Gas exchange is a purely passive physical process. No energy is spent 'pumping' oxygen. By optimizing the surface area and pressure gradients, the lungs ensure that oxygen enters the blood as easily as current flows through a wire.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/qDrV33rZlyA"
+        ],
+        "articles": [],
+        "books": [
+          "Nunn's Applied Respiratory Physiology"
+        ],
+        "keywords": [
+          "diffusion",
+          "partial pressure",
+          "alveoli",
+          "hemoglobin",
+          "Fick's law"
+        ],
+        "synonyms": [
+          "alveolar gas transfer",
+          "oxygen diffusion mechanics"
+        ]
+      },
+      {
+        "id": "renal-countercurrent-mechanism-urine",
+        "title": "Mechanism of Urine Concentration",
+        "summary": "The 'Countercurrent Multiplier'—the most complex mechanical trick in the body that prevents you from dying of thirst in hours.",
+        "definition": "The countercurrent mechanism is a process used by the kidneys to create an 'osmotic gradient' in the medulla, allowing for the reabsorption of water and concentration of urine.",
+        "core_concept": "**The Salt Trap**: The kidney pumps massive amounts of salt into its deep tissues. This makes the tissue so 'salty' that it physically 'sucks' water out of the urine tubes, saving it for the body.",
+        "mechanism": "1. **Loop of Henle**: The 'Descending' leg lets water out; the 'Ascending' leg pumps salt out.\n2. **The Multiplier**: This loop-back system builds a gradient that is 4x saltier than blood at the bottom.\n3. **ADH Control**: Specialized doors (Aquaporins) open ONLY if the brain says the body is thirsty.",
+        "clinical_relevance": "**Diuretics (Lasix)**: These drugs block the 'Salt Pump' in the loop. Without the salt, the 'Trap' is gone. The water stays in the urine and is peed out. This is clinical used to remove 'fluid overload' in patients with heart failure.",
+        "summary_content": "The countercurrent mechanism is a masterpiece of fluid engineering. It allows the human body to excrete toxic waste while losing as little as 1% of its water, a vital adaptation for survival on dry land.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/2cNAnOY_IEs"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12904963/"
+        ],
+        "books": [
+          "The Kidney - Brenner & Rector"
+        ],
+        "keywords": [
+          "loop of Henle",
+          "osmotic gradient",
+          "ADH",
+          "aquaporin",
+          "diuretic"
+        ],
+        "synonyms": [
+          "renal concentration mechanism",
+          "countercurrent multiplier"
+        ]
+      },
+      {
+        "id": "gastric-acid-parietal-cell-mechanism",
+        "title": "Mechanism of Gastric Acid Secretion",
+        "summary": "How the stomach creates a liquid acidic enough to dissolve metal without digesting itself.",
+        "definition": "Gastric acid secretion is the process by which 'Parietal Cells' in the stomach lining pump Hydrogen ions (H+) into the stomach to kill bacteria and activate enzymes.",
+        "core_concept": "**The Proton Pump**: The wall of the cell contains the **H+/K+ ATPase**. It is a 'one-way' pump that spends massive energy to force Acid into the stomach against a million-fold pressure gradient.",
+        "mechanism": "1. **Trigger**: Smell of food, stomach stretch, or Gastrin hormone.\n2. **The Pump**: The H+/K+ ATPase activates.\n3. **Bicarbonate 'Shift'**: For every acid molecule pumped OUT, a base molecule is pumped INTO the blood (The 'Alkaline Tide').",
+        "clinical_relevance": "**PPIs (Omeprazole)**: 'Proton Pump Inhibitors'. These are the most common drugs for heartburn. They physically 'clog' the proton pump, essentially turning off the acid factory at the source to allow a damaged esophagus to heal.",
+        "summary_content": "Acid production is a high-energy, tightly regulated industrial process. By isolating the pump to the parietal cells and protecting the rest of the stomach with a thick 'Mucus Shield', the body can use powerful acid for digestion safely.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/Rcb6I7gsl-Y"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/38171801"
+        ],
+        "books": [
+          "Gastrointestinal Physiology - Johnson"
+        ],
+        "keywords": [
+          "proton pump",
+          "parietal cell",
+          "gastrin",
+          "H+/K+ ATPase",
+          "PPI"
+        ],
+        "synonyms": [
+          "stomach acid secretion",
+          "proton pump mechanics"
+        ]
+      }
+    ],
+    "Regulation": [
+      {
+        "id": "blood-pressure-raas-regulation-physiology",
+        "title": "The RAAS System: Blood Pressure Regulation",
+        "summary": "The hormonal 'Safety Net' that ensures your brain always has enough pressure, even during dehydration or blood loss.",
+        "definition": "The Renin-Angiotensin-Aldosterone System (RAAS) is a central regulatory pathway for cardiovascular and renal homeostasis.",
+        "core_concept": "**Pressure vs. Volume**: Short-term regulation (nerves) handles 'Posture'. RAAS handles 'Bulk'. It increases the total amount of water and salt in your pipes to physically push the pressure up.",
+        "mechanism": "1. **Low Pressure**: Kidneys release **Renin**.\n2. **The Cascade**: Renin makes Angiotensin I; ACE (Lungs) makes **Angiotensin II**.\n3. **Vasoconstriction**: Ang-II slams the 'valves' (vessels) shut.\n4. **Retention**: **Aldosterone** tells the kidneys to stop peeing out salt, which 'pulls' more water back into the blood.",
+        "clinical_relevance": "**ACE Inhibitors and Hypertension**: Chronic high blood pressure is often caused by a 'Stuck' RAAS system. By blocking **ACE**, we stop the cascade, keeping the vessels open and the blood volume low, providing a primary clinical defense against heart attacks.",
+        "summary_content": "RAAS is a masterpiece of inter-organ cooperation. It requires the Kidney, the Liver, and the Lungs to work in a synchronized cascade to maintain the one thing life cannot do without: blood pressure.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/BVUeCLt68Ik"
+        ],
+        "articles": [],
+        "books": [
+          "Guyton and Hall Textbook of Medical Physiology"
+        ],
+        "keywords": [
+          "renin",
+          "angiotensin",
+          "ACE",
+          "aldosterone",
+          "homeostasis"
+        ],
+        "synonyms": [
+          "blood pressure hormone regulation",
+          "RAAS pathway"
+        ]
+      },
+      {
+        "id": "respiratory-regulation-co2-chemoreceptors",
+        "title": "Regulation of Breathing: The CO2 Drive",
+        "summary": "Why you breathe: your brain is actually 'measuring' acid levels, not just oxygen.",
+        "definition": "Respiratory regulation is the neural control of ventilation rate, primarily driven by **Central and Peripheral Chemoreceptors** sensing blood chemistry.",
+        "core_concept": "**Acid is the Signal**: We don't breathe because we 'Need' oxygen; we breathe because we 'Need' to get rid of the CO2 that makes our blood acidic. Your brain is much more sensitive to a tiny rise in CO2 than a massive drop in O2.",
+        "mechanism": "1. **The Brain Sensor**: Located in the Medulla. It senses the pH of the brain fluid. High CO2 = Low pH (Acidic).\n2. **The Response**: The brain tells the diaphragm to pump faster to 'blow off' the CO2.\n3. **Peripheral Backup**: Sensors in the neck (Carotid) only trigger an 'Emergency Oxygen Breath' if levels drop dangerously low.",
+        "clinical_relevance": "**COPD and the 'Oxygen Trap'**: Smokers with advanced lung disease (COPD) have *always* high CO2. Their brain 'gets used to it' and stops the CO2 signal. They switched to the 'Oxygen Backup' signal. If a doctor gives them too much pure oxygen, their brain thinks 'We have plenty!' and *stops their breathing* entirely.",
+        "summary_content": "Breathing is a precision chemical regulator. By measuring the acid produced by our cells, the brain ensures that the ventilation rate is perfectly matched to the body's current workload, whether sleeping or sprinting.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/_KNAKKNbq20"
+        ],
+        "articles": [],
+        "books": [
+          "West's Respiratory Physiology"
+        ],
+        "keywords": [
+          "chemoreceptor",
+          "medulla",
+          "pH",
+          "CO2",
+          "ventilation"
+        ],
+        "synonyms": [
+          "breathing rate control",
+          "chemoreceptor regulation"
+        ]
+      },
+      {
+        "id": "regulation-of-blood-sugar-insulin-glucagon",
+        "title": "Regulation of Blood Sugar: The Seesaw",
+        "summary": " The high-resolution hormonal regulation that keeps your brain's primary fuel at a constant level.",
+        "definition": "Glucose homeostasis is the process by which the body maintains blood glucose within a narrow range (usually 70-100 mg/dL).",
+        "core_concept": "**The 'Gated' Fuel**: High sugar is toxic; Low sugar is fatal. The body uses **Insulin** to 'push' sugar into cells when it's high, and **Glucagon** to 'pull' sugar out of the liver bank when it's low.",
+        "mechanism": "1. **Beta Cells (Pancreas)**: Direct sensors of sugar. They release Insulin, which unlocks the 'GLUT4' doors on muscles.\n2. **Alpha Cells**: Release Glucagon during fasting. This signals the liver to break down Glycogen back into Glucose.",
+        "clinical_relevance": "**The Hypoglycemic Crisis**: If a patient takes too much insulin and no food, their sugar crashes (<40 mg/dL). The brain has no storage 'Bank' of its own. Within minutes, the patient becomes confused, has a seizure, or enters a coma as their 'Processors' shut down from lack of fuel.",
+        "summary_content": "Glucose regulation is the body's 'Energy Logistics' system. It ensures that no matter if you just ate a cake or haven't eaten in two days, the brain and heart receive a steady, uninterrupted 'current' of sugar fuel.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/xoqyF6DJZ-Y"
+        ],
+        "articles": [],
+        "books": [
+          "Williams Textbook of Endocrinology"
+        ],
+        "keywords": [
+          "insulin",
+          "glucagon",
+          "beta cell",
+          "hypoglycemia",
+          "GLUT4"
+        ],
+        "synonyms": [
+          "glucose control loops",
+          "pancreatic hormonal regulation"
+        ]
+      },
+      {
+        "id": "regulation-coagulation-clotting-cascade",
+        "title": "Regulation of Coagulation: The Clotting Cascade",
+        "summary": "The 'Sealant' system of the blood: how it stays liquid in your veins but turns into solid 'Concrete' instantly when you are cut.",
+        "definition": "Coagulation is the process by which blood changes from a liquid to a gel, forming a blood clot to stop bleeding.",
+        "core_concept": "**Inhibitors as 'Safety Pins'**: Blood is full of 'Pro-clotters'. It only stays liquid because it is *also* full of 'Anti-clotters' (like Antithrombin). A clot only happens when the damage 'Pulls the pin', allowing the cascade to proceed.",
+        "mechanism": "1. **Platelet Plug**: The initial 'sandbag' at the leak.\n2. **The Cascade**: A series of 12 proteins (Factors) activate each other like falling dominoes.\n3. **Fibrinogen to Fibrin**: The final step where a liquid protein turns into a 'Tough Net' that traps blood cells and seals the leak.",
+        "clinical_relevance": "**Hemophilia**: A clinical condition where a single 'domino' (usually Factor VIII) is missing. The cascade stops in the middle. The patient can't build the 'Fibrin Net', so even a small bruise can turn into a massive, life-threatening internal 'leak'.",
+        "summary_content": "Coagulation is the ultimate 'High-Stakes' regulation. If it's too slow, you bleed to death; if it's too fast, you get a stroke. The body maintains a perfect balance between 'Keeping the flow' and 'Stopping the leak'.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/buqYpkR5hKc"
+        ],
+        "articles": [],
+        "books": [
+          "Hoffman's Hematology"
+        ],
+        "keywords": [
+          "fibrin",
+          "platelet",
+          "cascade",
+          "factor VIII",
+          "hemophilia"
+        ],
+        "synonyms": [
+          "blood clotting regulation",
+          "hemostasis mechanics"
+        ]
+      }
+    ],
+    "Clinical": [
+      {
+        "id": "clinical-physiology-shock-types",
+        "title": "Shock: Systemic Regulatory Failure",
+        "summary": "The catastrophic failure of the circulatory system to deliver enough oxygen to the body's tissues.",
+        "definition": "Shock is a state of life-threatening low blood pressure and cellular hypoxia caused by a failure of the heart, the blood volume, or the vessel tone.",
+        "core_concept": "**Oxygen Debt**: In shock, the body's demand for oxygen is higher than what can be delivered. This forces cells to switch to 'Anaerobic' metabolism, which produces toxic acid (Lactate) and eventually leads to organ death.",
+        "mechanism": "1. **Hypovolemic Shock**: No 'Fluid' (Blood loss or severe dehydration).\n2. **Cardiogenic Shock**: The 'Pump' is broken (Heart attack).\n3. **Distributive Shock**: The 'Pipes' are too big (Anaphylaxis or Sepsis - vessels dilate and pressure crashes).",
+        "clinical_relevance": "**Triage and Vitals**: The clinical signs of shock are 'High Heart Rate + Low Blood Pressure'. The body is 'Screaming' by pumping as fast as it can to maintain pressure. If you see a patient with cold skin, high pulse, and low BP, they are in a regulatory dive that could be fatal in minutes.",
+        "summary_content": "Shock represents the 'Ultimate Breaking Point' of physiology. It is when the homeostatic loops surrender to overwhelming stress. Clinical treatment focuses on 'Restoring Perfusion'—either by adding fluid, fixing the heart, or chemically 'tightening' the pipes.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/07N42Ragqas"
+        ],
+        "articles": [],
+        "books": [
+          "Critical Care Physiology - Robert Bartlett"
+        ],
+        "keywords": [
+          "hypoxia",
+          "lactate",
+          "hypovolemic",
+          "cardiogenic",
+          "perfusion"
+        ],
+        "synonyms": [
+          "circulatory collapse",
+          "clinical shock states"
+        ]
+      },
+      {
+        "id": "respiratory-alkalosis-acidosis-clinical",
+        "title": "Acid-Base Clinical Imbalance",
+        "summary": "How failures in breathing or kidney function throw the body's pH out of its 7.4 'Goldilocks' zone.",
+        "definition": "Acid-base disorders are clinical conditions that shift the blood's pH outside of the range of 7.35-7.45.",
+        "core_concept": "**Metabolic vs. Respiratory**: If the problem is too much CO2 (Acid), it's a 'Respiratory' problem. If the problem is too little Bicarbonate (Base) or too much internal acid (like Ketoacidosis), it's a 'Metabolic' problem.",
+        "mechanism": "1. **Respiratory Acidosis**: Found in smokers who can't breathe out CO2. Blood turns acidic.\n2. **Metabolic Acidosis**: Found in kidney failure or uncontrolled diabetes. The body can't 'buffer' the acid anymore.",
+        "clinical_relevance": "**ABG (Arterial Blood Gas)**: Doctors take blood from an ARTERY (not a vein) to measure the exact pH, CO2, and Bicarbonate. By looking at these three numbers, they can tell instantly if the patient's problem is their lungs, their kidneys, or their metabolism.",
+        "summary_content": "Acid-base chemistry is the most mathematically precise part of clinical physiology. Every shift in pH has a predictable compensatory response, allowing doctors to reverse-engineer a patient's entire medical history just from a small blood sample.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/tW1oXP9sw98"
+        ],
+        "articles": [],
+        "books": [
+          "Acid-Base, Fluids, and Electrolytes Made Ridiculously Simple"
+        ],
+        "keywords": [
+          "pH",
+          "bicarbonate",
+          "CO2",
+          "alkalosis",
+          "acidosis"
+        ],
+        "synonyms": [
+          "acid-base pathology",
+          "pH clinical disorders"
+        ]
+      },
+      {
+        "id": "renal-failure-physiological-collapse-clinical",
+        "title": "Renal Failure: The End of Buffer and Filter",
+        "summary": "The clinical consequences of losing the kidney's ability to clean the blood and regulate salt, water, and acid.",
+        "definition": "Renal Failure (Kidney Failure) is the medical condition in which the kidneys fail to adequately filter waste products from the blood.",
+        "core_concept": "**The 'Trash' Build-up**: When the kidneys fail, 'Urea' and 'Creatinine' build up. These toxins eventually reach the brain, causing confusion (Uremic Encephalopathy) and 'itching' as the toxins try to leave through the skin.",
+        "mechanism": "1. **Acute Failure**: Sudden (e.g. from a drug or blood loss). Often reversible.\n2. **Chronic Failure**: Slow (usually from Diabetes/Hypertension). Irreversible scarring of the filters.\n3. **Result**: Anemia (kidney makes blood-hormones), bone loss (kidney makes Vit D), and high potassium (the heart's killer).",
+        "clinical_relevance": "**Dialysis**: When the physiology fails, we use a machine. Dialysis is an 'External Kidney'—blood is pumped into a machine where a 'Countercurrent' fluid (the dialysate) cleans the blood across a plastic membrane. It is a literal mechanical replacement for a human organ.",
+        "summary_content": "Kidney failure is a systemic disaster. It proves that the kidney is much more than a 'Filter'; it is a master regulator of the entire internal chemical environment. Without it, the body's internal 'ocean' rapidly becomes a toxic, acidic swamp.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/bwwQd7xkHNc"
+        ],
+        "articles": [],
+        "books": [
+          "The Kidney - Brenner & Rector"
+        ],
+        "keywords": [
+          "dialysis",
+          "GFR",
+          "uremia",
+          "nephron",
+          "creatinine"
+        ],
+        "synonyms": [
+          "kidney failure",
+          "end-stage renal disease"
+        ]
+      },
+      {
+        "id": "clinical-physiology-pulmonary-edema",
+        "title": "Pulmonary Edema: Fluid in the Airway",
+        "summary": "What happens when high pressure in the heart 'forces' blood plasma into the lung's air sacs, effectively drowning the patient from the inside.",
+        "definition": "Pulmonary edema is a condition caused by excess fluid in the lungs, making it difficult to breathe.",
+        "core_concept": "**Starling Forces**: Under normal conditions, water stays in the blood. In heart failure, the 'Back-pressure' from the weak heart is so high that it physically 'squeezes' water out of the capillaries and into the Alveoli.",
+        "mechanism": "1. **Flash Edema**: Sudden heart attack -> Sudden pressure spike -> Instant fluid leak.\n2. **Drowning at Sea**: The patient cannot get oxygen across the fluid layer. They feel like they are suffocating while lying down (Orthopnea).",
+        "clinical_relevance": "**The 'Crackles'**: When a doctor listens to the chest of a patient with heart failure, they hear 'Crackles' (Rales)—the sound of air bubbling through the water in the alveoli. This anatomical sound is a definitive clinical sign of fluid overload.",
+        "summary_content": "Pulmonary edema is a 'Pressure' problem. It represents a mechanical failure of the heart's plumbing that has catastrophic consequences for the respiratory system. Treatment involves 'Laser-focus' on reducing that back-pressure using fast-acting diuretics.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/oRDOUv6dEpE"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC423908/"
+        ],
+        "books": [
+          "The Cardiovascular System at a Glance"
+        ],
+        "keywords": [
+          "orthopnea",
+          "rales",
+          "hydrostatic pressure",
+          "Flash edema",
+          "heart failure"
+        ],
+        "synonyms": [
+          "fluid in the lungs",
+          "congestive pulmonary edema"
+        ]
+      }
+    ]
+  }
+}

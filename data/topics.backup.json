@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "topics": [
+    {
+      "id": "cardiac-physiology",
+      "topic": "Cardiac Physiology",
+      "category": "Cardiology",
+      "keywords": ["heart pump", "myocardium", "systole", "diastole", "blood pressure"],
+      "synonyms": ["heart function", "cardiodynamics"],
+      "summary": "Mechanics of blood circulation and myocardial contraction, exploring the heart as a double pump.",
+      "details": "### Definition\nCardiac physiology is the functional study of the heart and its regulation.\n\n### Core Concept\nThe heart operates as a synchronized double pump. The right side pumps deoxygenated blood to the lungs, while the left side pumps oxygenated blood to the systemic circulation.\n\n### Mechanism\nThe cardiac cycle consists of systole (contraction) and diastole (relaxation). The SA node generates electrical impulses that travel through the AV node, bundle of His, and Purkinje fibers, triggering atrial and then ventricular contraction.\n\n### Clinical Relevance\nUnderstanding cardiac physiology is vital for diagnosing conditions like arrhythmias, heart failure, and myocardial infarctions.\n\n### Summary\nBy regulating the cardiac cycle via electrical and mechanical mechanisms, the heart ensures adequate tissue perfusion and oxygen delivery.",
+      "images": ["https://upload.wikimedia.org/wikipedia/commons/e/e5/Diagram_of_the_human_heart_%28cropped%29.svg"],
+      "videos": ["https://www.youtube.com/embed/X9ZZ6tcxArI"],
+      "articles": ["https://www.ncbi.nlm.nih.gov/books/NBK545244/"],
+      "books": ["Braunwald's Heart Disease", "Guyton and Hall Textbook of Medical Physiology"]
+    },
+    {
+      "id": "molecular-genetics-dna-replication",
+      "topic": "DNA Replication Mechanism",
+      "category": "Molecular Biology",
+      "keywords": ["DNA polymerase", "helicase", "replication fork", "Okazaki fragments"],
+      "synonyms": ["DNA synthesis", "genetic duplication"],
+      "summary": "The highly coordinated process by which a cell duplicates its DNA before division, ensuring genetic continuity.",
+      "details": "### Definition\nDNA replication is the semiconservative synthesis of a new DNA strand from an existing template strand.\n\n### Core Concept\nReplication ensures that each daughter cell receives a complete and identical set of genetic instructions.\n\n### Mechanism\nHelicase unwinds the double helix, creating a replication fork. DNA polymerase synthesizes a new strand continuously on the leading strand and in Okazaki fragments on the lagging strand, which are later joined by DNA ligase.\n\n### Clinical Relevance\nErrors in DNA replication can lead to mutations, which are the underlying cause of various cancers and genetic disorders. Many chemotherapeutic agents target this process.\n\n### Summary\nDNA replication is an incredibly accurate and tightly regulated process essential for life and inheritance.",
+      "images": ["https://upload.wikimedia.org/wikipedia/commons/8/8f/DNA_replication_en.svg"],
+      "videos": ["https://www.youtube.com/embed/Qqe4thU-os8"],
+      "articles": ["https://www.ncbi.nlm.nih.gov/books/NBK26850/"],
+      "books": ["Molecular Biology of the Cell (Alberts)"]
+    }
+  ]
+}

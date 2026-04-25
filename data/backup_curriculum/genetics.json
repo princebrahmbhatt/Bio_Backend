@@ -1,0 +1,493 @@
+{
+  "version": "2.0",
+  "category": "Genetics",
+  "levels": {
+    "Foundation": [
+      {
+        "id": "molecular-genetics-dna-structure",
+        "title": "DNA Structure and Information Storage",
+        "summary": "The chemical nature of the genetic blueprint and how information is encoded in the double helix.",
+        "definition": "DNA (Deoxyribonucleic acid) is a polymer of nucleotides that encodes the genetic instructions used in the development and functioning of all known living organisms.",
+        "core_concept": "The **Double Helix**: Two anti-parallel strands held together by hydrogen bonds between complementary bases (A-T, C-G). The sequence of these bases is the 'language' of life.",
+        "mechanism": "1. **Sugar-Phosphate Backbone**: Provides structural stability.\n2. **Base Pairing**: Adenine always pairs with Thymine, and Cytosine with Guanine. This complementarity is the mechanical basis for DNA replication.\n3. **Anti-parallelism**: One strand runs 5' to 3', the other 3' to 5', which dictates the directionality of all genetic processes.",
+        "clinical_relevance": "**DNA Damage and Cancer**: Environmental factors like UV radiation cause 'Thymine Dimers' (buckling in the DNA). If repair mechanisms fail, these mutations accumulate in cell-cycle genes, leading to the uncontrolled growth known as cancer.",
+        "summary_content": "The elegant structure of DNA—discovered by Watson, Crick, and Franklin—is perfectly designed for both stability and easy access for copying. The information is stored in the linear sequence of nitrogenous bases, organized into discrete units called genes.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/S6LXyzZn5Ls"
+        ],
+        "articles": [],
+        "books": [
+          "Molecular Biology of the Gene - Watson",
+          "Gene Machine - Venki Ramakrishnan"
+        ],
+        "keywords": [
+          "nucleotide",
+          "double helix",
+          "base pairing",
+          "hydrogen bond",
+          "polymer"
+        ],
+        "synonyms": [
+          "genetic blueprint",
+          "DNA anatomy"
+        ]
+      },
+      {
+        "id": "chromosomes-and-karyotypes-foundation",
+        "title": "Chromosomes and Karyotyping",
+        "summary": "How miles of DNA are packed into tiny nuclei and organized into visible structural units.",
+        "definition": "A chromosome is a thread-like structure of nucleic acids and protein found in the nucleus, carrying genetic information in the form of genes.",
+        "core_concept": "**Packaging**: DNA wraps around **Histone** proteins to form nucleosomes ('beads on a string'). These fold into chromatin, which compresses 10,000-fold into chromosomes during cell division.",
+        "mechanism": "Human cells typically have **46 chromosomes** (23 pairs). 22 pairs are **Autosomes**, and 1 pair (X/Y) determines biological sex. A **Karyotype** is a laboratory image that allows doctors to see the full set of chromosomes to check for large-scale errors.",
+        "clinical_relevance": "**Aneuploidy**: If a chromosome pair fails to separate (nondisjunction), a baby may be born with an extra chromosome. **Trisomy 21** (Down Syndrome) is the most common clinical example, identifiable via a karyotype early in pregnancy.",
+        "summary_content": "Chromosomes are the high-level 'filing cabinets' of the genome. Proper packaging is vital; if DNA is packed too tightly (Heterochromatin), genes are turned off; if it is loose (Euchromatin), those genes can be actively 'read' by the cell.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/s9HPNwXd9fk"
+        ],
+        "articles": [],
+        "books": [
+          "Molecular Biology of the Cell - Alberts",
+          "The Genome - Matt Ridley"
+        ],
+        "keywords": [
+          "histone",
+          "chromatin",
+          "karyotype",
+          "aneuploidy",
+          "nucleosome"
+        ],
+        "synonyms": [
+          "DNA packaging",
+          "chromosomal organization"
+        ]
+      },
+      {
+        "id": "mendelian-genetics-laws-inheritance",
+        "title": "Laws of Mendelian Inheritance",
+        "summary": "The fundamental mathematical rules of how traits are passed from parents to offspring.",
+        "definition": "Mendelian genetics refers to the laws of inheritance proposed by Gregor Mendel, describing how alleles segregate and assort independently.",
+        "core_concept": "**Dominance and Recessiveness**: An individual has two copies (alleles) of every gene. A dominant allele masks the effect of a recessive one unless the individual is 'homozygous' for the recessive trait.",
+        "mechanism": "1. **Law of Segregation**: During gamete formation, the two alleles for a trait separate, so each sperm or egg carries only one allele.\n2. **Law of Independent Assortment**: Genes for different traits (e.g., eye color and height) are inherited independently of each other (usually).\n3. **Punnett Squares**: A grid used to predict the phenotypic and genotypic probability of an offspring.",
+        "clinical_relevance": "**Autosomal Recessive Disorders**: Many diseases like **Cystic Fibrosis** follow these laws. If both parents are healthy 'carriers' (heterozygous), there is exactly a 25% clinical probability that their child will inherit the disease.",
+        "summary_content": "Mendel's work proved that inheritance is 'particulate' (based on discrete units) rather than 'blending'. This mathematical predictability is the foundation of all clinical genetic counseling and risk assessment for hereditary diseases.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/UeyYGeg-jDI"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11224173/"
+        ],
+        "books": [
+          "The Selfish Gene - Richard Dawkins",
+          "The Monk in the Garden - Robin Marantz Henig"
+        ],
+        "keywords": [
+          "allele",
+          "homozygous",
+          "heterozygous",
+          "phenotype",
+          "genotype"
+        ],
+        "synonyms": [
+          "classical genetics",
+          "laws of heredity"
+        ]
+      },
+      {
+        "id": "central-dogma-molecular-bio-genetics",
+        "title": "The Central Dogma: DNA to Protein",
+        "summary": "The universal flow of biological information: DNA makes RNA, and RNA makes Protein.",
+        "definition": "The Central Dogma describes the two-step process, Transcription and Translation, by which the information in genes flows into proteins.",
+        "core_concept": "**Information Transfer**: Proteins do the 'work' of the cell, but they are not the blueprint. The cell must accurately copy the DNA blueprint onto a temporary courier (mRNA) before building the protein.",
+        "mechanism": "1. **Transcription**: RNA Polymerase reads DNA and creates a complementary **mRNA** strand in the nucleus.\n2. **Translation**: The mRNA travels to the **Ribosome**, where **tRNA** molecules read the code in blocks of three (codons) and assemble a chain of amino acids.",
+        "clinical_relevance": "**Antibiotics**: Many antibiotics (like Tetracycline or Azithromycin) work by selectively attacking the *bacterial* ribosome, effectively shutting down the 'Central Dogma' for the bacteria while leaving human cells unharmed.",
+        "summary_content": "The Central Dogma explains how a static, stable blueprint (DNA) results in dynamic, functional machines (Proteins). Any error in this flow—such as a single mutation in the transcription phase—can result in a non-functional or toxic protein.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/KIvBn6gfRgY"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10226590/"
+        ],
+        "books": [
+          "Molecular Biology of the Gene - James Watson"
+        ],
+        "keywords": [
+          "transcription",
+          "translation",
+          "mRNA",
+          "ribosome",
+          "polymerase"
+        ],
+        "synonyms": [
+          "gene expression",
+          "molecular flow of information"
+        ]
+      }
+    ],
+    "Mechanism": [
+      {
+        "id": "dna-replication-mechanism-fork",
+        "title": "Mechanism of DNA Replication",
+        "summary": "The high-fidelity mechanical process that allows a cell to perfectly copy its entire genome before dividing.",
+        "definition": "DNA replication is the biological process of producing two identical replicas of DNA from one original DNA molecule, occurring in the S-phase of the cell cycle.",
+        "core_concept": "**Semi-conservative Replication**: Each new DNA coil contains one 'old' parent strand and one 'newly synthesized' daughter strand. This ensures that the code is conserved with 99.999% accuracy.",
+        "mechanism": "1. **Helicase**: Unzips the double helix.\n2. **Primase**: Places a short RNA primer to start the build.\n3. **DNA Polymerase**: Reads the parent strand and adds matching nucleotides. However, it can ONLY build in the 5' to 3' direction.\n4. **Leading vs. Lagging**: The leading strand is built continuously, while the lagging strand is built in fragments (**Okazaki fragments**) and 'glued' together by **Ligase**.",
+        "clinical_relevance": "**Chemotherapy**: Many cancer drugs (like 5-Fluorouracil) are 'nucleoside analogs'. They look like real DNA bases but clog up the replication machinery, specifically killing fast-dividing cancer cells by stopping them from copying their DNA.",
+        "summary_content": "DNA replication is a mechanical masterpiece, involving a 'factory' of enzymes working in tandem at the replication fork. It is remarkably robust, but when errors occur, they are the primary source of the mutations that drive evolution and disease.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/xvWdIi6_fGg"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/40238882"
+        ],
+        "books": [
+          "The Machinery of Life - David Goodsell"
+        ],
+        "keywords": [
+          "helicase",
+          "polymerase",
+          "ligase",
+          "okazaki fragments",
+          "replication fork"
+        ],
+        "synonyms": [
+          "DNA synthesis",
+          "genomic replication"
+        ]
+      },
+      {
+        "id": "genetic-recombination-meiosis-mechanism",
+        "title": "Mechanism of Genetic Recombination",
+        "summary": "The 'shuffling of the deck' during meiosis that ensures every sibling (except identical twins) is genetically unique.",
+        "definition": "Recombination (Crossing Over) is the exchange of genetic material between homologous chromosomes that results in recombinant chromosomes during sexual reproduction.",
+        "core_concept": "**Genetic Diversity**: If we simply passed on half of our parents' chromosomes, there would be very little variation. Recombination 'swaps' segments of DNA, creating entirely new chromosomal combinations not seen in the parents.",
+        "mechanism": "1. **Synapsis**: During Prophase I of Meiosis, homologous chromosomes align perfectly.\n2. **Chiasmata**: The chromosomes physically touch and break at specific points.\n3. **Crossover**: DNA strands are swapped. This 'shuffles' the maternal and paternal alleles into a new, unique hybrid strand.",
+        "clinical_relevance": "**Genetic Linkage**: Genes that are physically 'close' on the same chromosome are less likely to be separated by recombination. This is used in clinical research to track the inheritance of disease genes (like BRCA1) by looking at 'neutral' DNA markers nearby.",
+        "summary_content": "Recombination is the engine of evolutionary variation. By constantly creating new genomic landscapes, it allows a species to adapt to changing environments and prevents the accumulation of harmful mutations over many generations.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/BlnUNmfGn7I"
+        ],
+        "articles": [],
+        "books": [
+          "The Red Queen - Matt Ridley"
+        ],
+        "keywords": [
+          "meiosis",
+          "prophase",
+          "crossing over",
+          "chiasmata",
+          "variability"
+        ],
+        "synonyms": [
+          "crossing over",
+          "DNA shuffling"
+        ]
+      },
+      {
+        "id": "rna-splicing-introns-exons-mechanism",
+        "title": "RNA Splicing: Editing the Message",
+        "summary": "The specialized mechanical cutting and pasting of RNA that allows humans to make 100,000 proteins from only 20,000 genes.",
+        "definition": "RNA splicing is the process by which 'Introns' (non-coding regions) are removed and 'Exons' (coding regions) are joined together to form a mature mRNA molecule.",
+        "core_concept": "**Alternative Splicing**: One gene does not equal one protein. By choosing to include or exclude certain exons, the cell can 'remix' the same genetic message into different functional proteins for different tissues.",
+        "mechanism": "1. **Spliceosome**: A massive molecular machine made of RNA and proteins (snRNPs).\n2. **Lariat Formation**: The intron is looped and cut out.\n3. **Exon Junction**: The remaining coding segments are perfectly aligned and glued together.",
+        "clinical_relevance": "**Spinal Muscular Atrophy (SMA)**: A devastating pediatric disease caused by a splicing error. Modern clinical breakthroughs (like Spinraza) use 'antisense oligonucleotides' to chemically fix the splicing process, restoring muscle function in children.",
+        "summary_content": "RNA splicing is the 'post-production' phase of gene expression. It allows for incredible biological complexity without needing an astronomically large genome. In fact, over 95% of human genes undergo alternative splicing.",
+        "images": [],
+        "videos": [],
+        "articles": [],
+        "books": [
+          "RNA: Life's Indispensable Molecule - James Darnell"
+        ],
+        "keywords": [
+          "intron",
+          "exon",
+          "spliceosome",
+          "alternative splicing",
+          "snRNPs"
+        ],
+        "synonyms": [
+          "mRNA processing",
+          "genetic editing mechanics"
+        ]
+      },
+      {
+        "id": "dna-repair-mechanisms-ner-ber",
+        "title": "Mechanisms of DNA Repair",
+        "summary": "The 'spell-checker' systems that patrol the genome to fix errors and prevent the catastrophic build-up of mutations.",
+        "definition": "DNA repair is a collection of processes by which a cell identifies and corrects damage to the DNA molecules that encode its genome.",
+        "core_concept": "**Molecular Surveillance**: DNA is chemically unstable. It is damaged thousands of times per day by metabolic waste, radiation, and toxins. Without active repair, life would cease in days.",
+        "mechanism": "1. **Mismatch Repair (MMR)**: Fixes single-base errors missed by the polymerase.\n2. **Base Excision Repair (BER)**: Fixes single damaged 'letters'.\n3. **Nucleotide Excision Repair (NER)**: Fixes large structural 'bulges' (like UV damage).\n4. **Mechanism**: The damaged piece is **Excised** (cut out), the correct code is **Resynthesized**, and the strand is **Ligated** (sealed).",
+        "clinical_relevance": "**Xeroderma Pigmentosum (XP)**: A clinical condition where the NER system is broken. These 'children of the night' cannot repair UV damage; just minutes in the sun causes severe burns and skin cancers across their entire body.",
+        "summary_content": "DNA repair is the unsung hero of biology. It ensures that the genetic information remains legible over decades of a human life. When these repair systems fail—often due to genetic defects in the repair enzymes themselves—the result is rapid aging and early-onset cancer.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/sr-ajrgvg5s"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12781031/"
+        ],
+        "books": [
+          "The Biological Basis of Cancer - Robert Weinberg"
+        ],
+        "keywords": [
+          "excision",
+          "mutation",
+          "mismatch repair",
+          "UV damage",
+          "genome stability"
+        ],
+        "synonyms": [
+          "genetic repair",
+          "molecular proofreading"
+        ]
+      }
+    ],
+    "Regulation": [
+      {
+        "id": "epigenetic-regulation-methylation",
+        "title": "Epigenetic Regulation: Methylation and Acetylation",
+        "summary": "Biological 'switches' that turn genes on or off without changing the underlying DNA sequence.",
+        "definition": "Epigenetic regulation is the stable and potentially heritable change in gene expression that does not involve alterations to the actual DNA sequence (the letters).",
+        "core_concept": "**The Software of Life**: If DNA is the 'Hardware', epigenetics is the 'Software'. It explains how a skin cell and a brain cell have the exact same DNA but look and behave completely differently.",
+        "mechanism": "1. **DNA Methylation**: Adding a methyl group to 'C' bases typically 'mutes' or silences a gene.\n2. **Histone Acetylation**: Adding an acetyl group to the packaging proteins 'opens' the DNA, making it accessible and turning the gene 'on'.",
+        "clinical_relevance": "**Epigenetic Drugs**: In some leukemias, cancer 'silences' tumor-suppressor genes through excessive methylation. Clinicians use 'Hypomethylating Agents' (like Azacitidine) to chemically 'strip' the methyl groups and wake up the cell's natural anti-cancer defenses.",
+        "summary_content": "Epigenetics allows the genome to be responsive to the environment (diet, stress, toxins). It explains how life's experiences can leave a physical mark on our genes, some of which may even be passed down to our children.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/JMT6oRYgkTk"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8399342/"
+        ],
+        "books": [
+          "The Epigenetics Revolution - Nessa Carey"
+        ],
+        "keywords": [
+          "methylation",
+          "acetylation",
+          "histone",
+          "gene silencing",
+          "euchromatin"
+        ],
+        "synonyms": [
+          "non-sequence gene control",
+          "molecular gene switches"
+        ]
+      },
+      {
+        "id": "microrna-post-transcriptional-regulation",
+        "title": "Regulation via microRNA (miRNA)",
+        "summary": "Tiny 'interceptor' RNA molecules that block gene expression by destroying mRNA before it can reach the ribosome.",
+        "definition": "MicroRNAs are small, non-coding RNA molecules (about 22 nucleotides long) that play a critical role in 'RNA Interference' (RNAi).",
+        "core_concept": "**Fine-Tuning**: miRNA doesn't stop a gene from being started (transcription); it prevents the message from being finished. It is like a 'shredder' for specific genetic emails.",
+        "mechanism": "1. **Binding**: The miRNA finds a matching mRNA strand in the cytoplasm.\n2. **RISC Complex**: An enzyme complex 'anchors' the miRNA to the target.\n3. **Silence**: The target mRNA is either physically chopped up or just blocked from entering the ribosome, effectively turning the gene 'off' post-transcriptionally.",
+        "clinical_relevance": "**The 2006 Nobel Prize**: The discovery of mRNA interference led to a new class of drugs. 'Inclisiran' is a modern clinical miRNA-based drug that 'turns off' a gene in the liver to lower LDL cholesterol, providing a long-term alternative to daily statins.",
+        "summary_content": "MicroRNA adds a massive layer of complexity to regulation. Over 60% of human genes are regulated by at least one miRNA. They act as a sophisticated thermostat, ensuring that protein production is kept within very precise biological limits.",
+        "images": [],
+        "videos": [],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10202149/"
+        ],
+        "books": [
+          "RNA: Life's Indispensable Molecule - James Darnell"
+        ],
+        "keywords": [
+          "non-coding RNA",
+          "RNAi",
+          "RISC",
+          "translation inhibition",
+          "Inclisiran"
+        ],
+        "synonyms": [
+          "RNA interference",
+          "post-transcriptional silencing"
+        ]
+      },
+      {
+        "id": "transcription-factor-regulation-mechanism",
+        "title": "Regulation via Transcription Factors",
+        "summary": "Specialized proteins that bind to DNA to 'start the engine' of gene expression in response to external signals.",
+        "definition": "A transcription factor (TF) is a protein that controls the rate of transcription of genetic information from DNA to messenger RNA, by binding to a specific DNA sequence.",
+        "core_concept": "**Master Regulators**: TFs are the interpreters. When a hormone (like Insulin) hits a cell, TFs travel to the nucleus and tell the cell exactly which genes to turn on to handle the new situation.",
+        "mechanism": "1. **Promoter Binding**: TFs find the 'start' sequence (like the **TATA box**) of a gene.\n2. **Enhancers**: They can bind to DNA thousands of 'letters' away and loop the DNA to pull the RNA Polymerase onto the gene.\n3. **Co-activators**: They recruit a whole team of enzymes to 'unzip' the chromatin and start the copying process.",
+        "clinical_relevance": "**The Myc Oncogene**: Myc is a master transcription factor. In many cancers, Myc is 'stuck' in the ON position. It constantly tells thousands of growth genes to 'GO', causing the rapid, uncontrolled division characteristic of malignancy.",
+        "summary_content": "Transcription factors are the logic gates of the genome. They integrate thousands of pieces of information from outside the cell and convert them into a precise pattern of gene expression that determines everything from embryonic development to the immune response.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/ZrCx98CtJ_4"
+        ],
+        "articles": [
+          "https://pubmed.ncbi.nlm.nih.gov/37481073"
+        ],
+        "books": [
+          "Molecular Biology of the Cell - Alberts"
+        ],
+        "keywords": [
+          "promoter",
+          "enhancer",
+          "TATA box",
+          "oncogene",
+          "Myc"
+        ],
+        "synonyms": [
+          "DNA-binding proteins",
+          "gene activators"
+        ]
+      },
+      {
+        "id": "genomic-imprinting-regulation-paternal",
+        "title": "Genomic Imprinting and Parent-of-Origin",
+        "summary": "A rare but powerful regulatory mechanism where a gene is 'silenced' based entirely on whether you got it from your mother or your father.",
+        "definition": "Genomic imprinting is an epigenetic phenomenon by which certain genes are expressed in a parent-of-origin-specific manner, overriding standard Mendelian inheritance.",
+        "core_concept": "**Mono-allelic Expression**: For most genes, you use both copies. For 'imprinted' genes, the copy from one parent is permanently 'locked' with methyl groups, and you only ever use the copy from the other parent.",
+        "mechanism": "During the formation of eggs and sperm, specific genes are 'stamped' (methylated) with the sex of the parent. This epigenetic mark is cleared and 'reset' in each new generation, ensuring that 'paternal' genes always act like paternal genes in the next cycle.",
+        "clinical_relevance": "**Prader-Willi and Angelman Syndromes**: Two very different diseases caused by the exact same missing piece of DNA on Chromosome 15. If the deletion is on the *father's* chromosome, the child gets Prader-Willi. If it's on the *mother's*, they get Angelman. This is only possible because of imprinting.",
+        "summary_content": "Imprinting is a 'biological arms race' between maternal and paternal interests, often involving genes related to fetal growth. It breaks Mendel's rule of symmetry, proving that the 'heritage' of an allele is sometimes as important as its sequence.",
+        "images": [],
+        "videos": [],
+        "articles": [],
+        "books": [
+          "The Joy of Genetics - Ricki Lewis"
+        ],
+        "keywords": [
+          "Prader-Willi",
+          "methylation",
+          "maternal",
+          "paternal",
+          "epigenetic reset"
+        ],
+        "synonyms": [
+          "parental imprinting",
+          "allelic exclusion"
+        ]
+      }
+    ],
+    "Clinical": [
+      {
+        "id": "cystic-fibrosis-molecular-genetics-clinical",
+        "title": "Cystic Fibrosis: Autosomal Recessive Model",
+        "summary": "A classic Mendelian disorder caused by a single defect in a chloride channel gene, affecting lungs and digestion.",
+        "definition": "Cystic Fibrosis (CF) is an autosomal recessive genetic disorder caused by mutations in the CFTR gene, leading to thick, sticky mucus production.",
+        "core_concept": "**Protein Folding Error**: The most common mutation (**Delta-F508**) causes the CFTR protein to fold incorrectly. The cell's 'quality control' system recognizes the error and destroys the protein before it can reach the cell surface.",
+        "mechanism": "1. **Missing Channel**: No chloride (salt) leaves the cell.\n2. **Osmotic failure**: Water stays inside the cell instead of thinning the mucus.\n3. **Mucus Obstruction**: The resulting 'sludge' clogs the lungs (causing infection) and the pancreas (causing malnutrition).",
+        "clinical_relevance": "**Gene-Directed Therapy**: Clinical care has shifted from just 'clearing mucus' to using 'CFTR Correctors' (like Ivacaftor/Trikafta). These small molecules physically fit into the broken protein to help it fold correctly, a triumph of 'Precision Medicine'.",
+        "summary_content": "Cystic Fibrosis is the 'textbook' example of how a single genetic deletion leads to a cascade of physiological failure. It highlights the importance of protein 'shape' and provide a roadmap for how molecular knowledge can lead to life-saving clinical treatments.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/cu6rfyEMFiQ"
+        ],
+        "articles": [],
+        "books": [
+          "The Spirit Catches You and You Fall Down - Anne Fadiman"
+        ],
+        "keywords": [
+          "CFTR",
+          "chloride channel",
+          "delta-F508",
+          "autosomal recessive",
+          "mucus"
+        ],
+        "synonyms": [
+          "mucoviscidosis",
+          "CFTR disease"
+        ]
+      },
+      {
+        "id": "huntington-disease-trinucleotide-clinical",
+        "title": "Huntington’s Disease: Anticipation and Repeats",
+        "summary": "A devastating dominant neurodegenerative disorder characterized by 'stuttering' repeats in the DNA.",
+        "definition": "Huntington's Disease (HD) is an autosomal dominant neurodegenerative disorder caused by an expansion of CAG (trinucleotide) repeats in the HTT gene.",
+        "core_concept": "**Toxic Gain-of-Function**: The extra CAG repeats add a long string of 'Glutamine' to the protein. This 'sticky' protein clumps together in brain cells (specifically the basal ganglia), literally poisoning them to death.",
+        "mechanism": "1. **Anticipation**: As the gene is passed from parent to child (especially from fathers), the number of repeats often *increases*. More repeats = earlier onset and more severe symptoms.\n2. **Threshold**: Under 26 repeats is normal. Over 40 repeats means the patient WILL clinical symptoms, usually by age 40.",
+        "clinical_relevance": "**The Ethical Dilemma of Testing**: Because there is currently no cure, genetic testing for HD is a heavy clinical decision. Finding out you have the gene determines your fate with absolute certainty, making pre-test counseling essential for the patient and their family.",
+        "summary_content": "Huntington's shows how the 'math' of repetitive DNA can lead to biological destruction. It is a 'pure' genetic disease—if you have the dominant allele, the phenotype is 100% certain, making it a critical model for studying neurodegeneration.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/ohAh00iQFLY"
+        ],
+        "articles": [],
+        "books": [
+          "The Gene: An Intimate History - Siddhartha Mukherjee"
+        ],
+        "keywords": [
+          "CAG repeat",
+          "anticipation",
+          "dominant",
+          "basal ganglia",
+          "neurodegeneration"
+        ],
+        "synonyms": [
+          "Huntington's chorea",
+          "HTT repeat expansion"
+        ]
+      },
+      {
+        "id": "sickle-cell-disease-missense-clinical",
+        "title": "Sickle Cell Disease: A Single Point Mutation",
+        "summary": "How a single base change (A to T) transforms the shape of red blood cells and causes systemic pain and organ damage.",
+        "definition": "Sickle Cell Disease (SCD) is a group of blood disorders caused by a single 'missense' mutation in the beta-globin gene, creating Hemoglobin S.",
+        "core_concept": "**Molecular Polymerization**: When oxygen is low, the 'broken' hemoglobin molecules stick together into long, stiff rods. This physically warps the round red blood cell into a hard 'sickle' or crescent shape.",
+        "mechanism": "1. **Vaso-occlusion**: Sickled cells are 'sticky' and clog tiny capillaries.\n2. **Hypoxia**: Tissue downstream is starved of oxygen, causing extreme pain (Vaso-occlusive Crisis).\n3. **Hemolysis**: The body destroys the brittle sickled cells, leading to chronic anemia.",
+        "clinical_relevance": "**CRISPR-Gene Therapy**: In 2023, the FDA approved 'Casgevy'. Clinicians use CRISPR to turn 'ON' the patient's fetal hemoglobin gene, which does not sickle, effectively curing the disease by bypassing the adult point mutation entirely.",
+        "summary_content": "Sickle Cell is the 'Godfather' of molecular medicine—the first disease understood at the atomic level. It demonstrates the profound impact of a single letter change in the 3-billion-letter human genome.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/fIIJmg_1hv0"
+        ],
+        "articles": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12999271/"
+        ],
+        "books": [
+          "The Gene - Siddhartha Mukherjee",
+          "Cutting for Stone - Abraham Verghese"
+        ],
+        "keywords": [
+          "hemoglobin",
+          "point mutation",
+          "missense",
+          "CRISPR",
+          "anemia"
+        ],
+        "synonyms": [
+          "sickle cell anemia",
+          "HbS disease"
+        ]
+      },
+      {
+        "id": "cancer-genetics-oncogenes-tsg-clinical",
+        "title": "Cancer Genetics: Oncogenes and Suppressors",
+        "summary": " The genetic 'accelerators' and 'brakes' that, when broken, lead to the uncontrolled proliferation of life.",
+        "definition": "Cancer is fundamentally a 'Genetic Disease' of the somatic cells, caused by the accumulation of mutations in genes that regulate the cell cycle.",
+        "core_concept": "**Two-Hit Hypothesis**: Most 'Tumor Suppressor Genes' (like p53) act as brakes. You need to break *both* copies (two hits) for the cell to lose control. **Oncogenes** (like Ras) are accelerators; breaking just one copy makes it 'stuck' in the ON position.",
+        "mechanism": "1. **Mutation**: Caused by chemicals, radiation, or chance replication errors.\n2. **Selection**: A cell with a growth mutation out-divides its neighbors.\n3. **Clonal Evolution**: Over years, that cell accumulates more 'hits'—gaining the ability to invade tissues, grow its own blood vessels (angiogenesis), and eventually spread (metastasize).",
+        "clinical_relevance": "**Liquid Biopsies**: Modern oncology uses 'cell-free DNA' (cfDNA) testing. By taking a simple blood draw, clinicians can find the exact genetic mutations shedding from a tumor, allowing them to choose 'Targeted Therapies' that attack only those specific broken proteins.",
+        "summary_content": "Cancer genetics has shifted from viewing tumors by 'location' (breast, lung) to viewing them by 'mutation' (BRCA, EGFR). This molecular understanding is the basis for all modern cancer treatment, moving from 'carpet-bombing' chemo to 'surgical' genetic strikes.",
+        "images": [],
+        "videos": [
+          "https://www.youtube.com/embed/1mo80kTZgW4"
+        ],
+        "articles": [],
+        "books": [
+          "The Emperor of All Maladies - Siddhartha Mukherjee",
+          "The Biology of Cancer - Robert Weinberg"
+        ],
+        "keywords": [
+          "p53",
+          "oncogene",
+          "tumor suppressor",
+          "liquid biopsy",
+          "metastasis"
+        ],
+        "synonyms": [
+          "molecular oncology",
+          "genetics of malignancy"
+        ]
+      }
+    ]
+  }
+}

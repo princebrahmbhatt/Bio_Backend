@@ -1,0 +1,492 @@
+{
+  "version": "1.0",
+  "category": "Evolutionary Biology",
+  "topics": [
+    {
+      "id": "intro-evolutionary-thought",
+      "topic": "History of Evolutionary Thought",
+      "category": "Evolutionary Biology",
+      "level": "Foundation",
+      "keywords": [
+        "Darwin",
+        "Lamarck",
+        "Natural Selection",
+        "Modern Synthesis",
+        "Wallace"
+      ],
+      "synonyms": [
+        "evolution history",
+        "darwinian foundations"
+      ],
+      "summary": "The historical development of evolutionary theory, from early Lamarckian ideas to Darwin's natural selection and the modern genetic synthesis.",
+      "details": "### Definition\nEvolutionary biology is the subfield of biology that studies the evolutionary processes that produced the diversity of life on Earth.\n\n### Core Concept\nBefore Darwin, Lamarck proposed 'Inheritance of Acquired Characteristics' (false). Darwin and Wallace then proposed 'Natural Selection'—the survival and reproduction of individuals with favorable traits.\n\n### Mechanism\nThe 'Modern Synthesis' (1930s-40s) merged Darwinian selection with Mendelian genetics, revealing that evolution is essentially the change in 'allele frequencies' in a population over time. This unified the field into a single, cohesive mathematical and biological framework.\n\n### Clinical Relevance\nUnderstanding that life evolves is the single most important concept in modern medicine. It explains why we see antibiotic resistance, why cancer becomes resistant to chemotherapy, and why human genetic diseases persist in the population.\n\n### Summary\nEvolutionary thought provides the 'why' behind all biological observations, moving biology from a descriptive science to a predictive and unified discipline.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/Pep40zQJKgY"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41918228/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "evidence-for-evolution",
+      "topic": "Evidence for Evolution",
+      "category": "Evolutionary Biology",
+      "level": "Foundation",
+      "keywords": [
+        "fossils",
+        "homology",
+        "vestigial",
+        "biogeography",
+        "molecular clock"
+      ],
+      "synonyms": [
+        "evolutionary proofs",
+        "phylogenetic evidence"
+      ],
+      "summary": "The multiple independent lines of evidence that confirm the common descent of all life, from the fossil record to molecular DNA comparisons.",
+      "details": "### Definition\nThe evidence for evolution includes all observations and data points from diverse fields and levels of biological organization that support the theory of descent with modification.\n\n### Core Concept\nEvidence is 'Consilient'—meaning data from different fields (like geology and genetics) all point to the same conclusion independently.\n\n### Mechanism\n1) The Fossil Record shows clear transitions (e.g., from fish to tetrapods). 2) Homology: shared bone structures in bird wings and human hands. 3) Vestigial structures: useless 'leftovers' like a whale's tiny hip bones. 4) Molecular evidence: shared DNA sequences and 'molecular clocks' that allow scientists to estimate when two species diverged.\n\n### Clinical Relevance\nhuman anatomy is full of evolutionary 'imperfections' that lead to medical problems. For example, the 'backwards' wiring of the human eye and the narrowness of the human birth canal are legacies of our evolutionary history that have direct clinical consequences.\n\n### Summary\nEvolution is not just 'a theory' in the common sense, but a robustly supported scientific fact backed by trillions of data points across every field of natural science.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/mHH0sSm2cK8"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41077056"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "genotype-phenotype-evolution",
+      "topic": "Genotype, Phenotype, and Variation",
+      "category": "Evolutionary Biology",
+      "level": "Foundation",
+      "keywords": [
+        "mutation",
+        "recombination",
+        "heritability",
+        "discrete traits",
+        "continuous traits"
+      ],
+      "synonyms": [
+        "genetic basis of evolution",
+        "evolutionary variation"
+      ],
+      "summary": "The relationship between an organism's genetic code (genotype) and its physical traits (phenotype), and how variation is generated and maintained.",
+      "details": "### Definition\nEvolutionary variation is the raw material of natural selection, consisting of the differences between individuals in a population.\n\n### Core Concept\nSelection acts on the Phenotype (the physical animal), but only changes in the Genotype (the code) are heritable and can be passed to the next generation.\n\n### Mechanism\nVariation is created through: 1) Mutation (random errors in DNA copying) and 2) Recombination (mixing of parental genes during sexual reproduction). Without this continuous creation of 'new' variants, evolution would stop as selection 'uses up' the existing favorable traits.\n\n### Clinical Relevance\n'Personalized Medicine' is the clinical application of this concept. Because every human has a slightly different genotype (variation), they respond differently to the same dose of a drug or a particular viral infection.\n\n### Summary\nGenetic variation is the lifeblood of evolution, providing the diversity needed for populations to adapt to a constantly changing and challenging environment.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/864BFkbpVOk"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12571618/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "tree-of-life-phylogeny-basics",
+      "topic": "The Tree of Life: Phylogeny",
+      "category": "Evolutionary Biology",
+      "level": "Foundation",
+      "keywords": [
+        "cladogram",
+        "node",
+        "sister taxa",
+        "monophyletic",
+        "ancestor"
+      ],
+      "synonyms": [
+        "evolutionary trees",
+        "phylogenetic basics"
+      ],
+      "summary": "The hierarchical branching diagram that represents the evolutionary history and kinship of all living organisms.",
+      "details": "### Definition\nPhylogeny is the study of relationships among different groups of organisms and their evolutionary development.\n\n### Core Concept\nLife Is not a ladder; it is a bush. No living species is 'more evolved' than another; they are all just different terminals on the same massive 3.5-billion-year-old tree.\n\n### Mechanism\nA 'Clade' is a group that includes an ancestor and *all* of its descendants. 'Monophyletic' groups are the gold standard of biology. Branches meet at 'Nodes,' which represent the most recent common ancestor between two species.\n\n### Clinical Relevance\nPhylogeny is essential for 'Contact Tracing' and tracking viral outbreaks. By building a tree of the virus's mutations, scientists can trace exactly where a virus came from and how it is spreading through a human population in real-time.\n\n### Summary\nThe Tree of Life provides the ultimate genealogical map of our planet, showing that all living things—from a blade of grass to a blue whale—are distant cousins.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/6_XMKmFQ_w8"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41938268/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "natural-selection-mechanisms",
+      "topic": "Mechanisms of Natural Selection",
+      "category": "Evolutionary Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "directional",
+        "stabilizing",
+        "disruptive",
+        "fitness",
+        "selection pressure"
+      ],
+      "synonyms": [
+        "adaptation mechanics",
+        "evolutionary driving forces"
+      ],
+      "summary": "The various ways natural selection shifts the traits of a population, from favoring an extreme to maintaining a stable average.",
+      "details": "### Definition\nNatural selection is the differential survival and reproduction of individuals due to differences in phenotype.\n\n### Core Concept\nSelection is not 'random.' It is the 'filter' that preserves traits that work and deletes those that don't. Its power is measured by 'Fitness'—the ability of an individual to produce surviving offspring.\n\n### Mechanism\n1) Directional: favors one extreme (e.g., bacteria becoming resistant). 2) Stabilizing: favors the average and deletes extremes (e.g., human birth weight—too low or too high is dangerous). 3) Disruptive: favors both extremes but not the middle, often leading to the formation of two new species.\n\n### Clinical Relevance\nHospital-acquired infections (like MRSA) are a result of intense 'Directional Selection.' The environment is full of antibiotics (the filter), so only the most resistant bacteria survive and reproduce, quickly making the drugs useless.\n\n### Summary\nNatural selection is the primary 'designing force' of nature, allowing organisms to automatically 'fit' their environment over many generations through the simple mathematics of survival.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/WmTlwD2Zd7E"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12701499/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "genetic-drift-bottleneck-mechanism",
+      "topic": "Genetic Drift and Random Evolution",
+      "category": "Evolutionary Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "Founder effect",
+        "bottleneck",
+        "random",
+        "small populations",
+        "fixation"
+      ],
+      "synonyms": [
+        "stochastic evolution",
+        "random genetic shifts"
+      ],
+      "summary": "The process of evolutionary change driven by pure chance rather than survival of the fittest, especially powerful in small populations.",
+      "details": "### Definition\nGenetic drift is a change in the frequency of a gene variant (allele) in a population due to random sampling of organisms.\n\n### Core Concept\nUnlike selection, drift is 'Blind.' It can cause a harmful trait to become common or a beneficial one to disappear, simply because the individuals lucky enough to survive a random event (like a storm) had those specific genes.\n\n### Mechanism\n1) The 'Founder Effect': a few individuals start a new colony with reduced genetic diversity. 2) The 'Bottleneck Effect': a large population is crushed to a few survivors by a disaster, losing many alleles forever. Drift is inversely proportional to population size—it is a 'tidal wave' in small groups but a 'ripple' in large ones.\n\n### Clinical Relevance\nMany rare genetic diseases are common in isolated human populations (like the Amish or island communities) because of the Founder Effect. A single mutation in one early 'founder' can become highly prevalent through pure random chance across generations.\n\n### Summary\nGenetic drift reminds us that evolution is not always about progress or 'superiority'; it is often a game of pure, random, mathematical luck.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Hybridogenesis_in_water_frogs_gametes.svg/1280px-Hybridogenesis_in_water_frogs_gametes.svg.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/IRTn0iNkAHI"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41824490/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "speciation-mechanisms-reproductive-iso",
+      "topic": "Mechanisms of Speciation",
+      "category": "Evolutionary Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "allopatric",
+        "sympatric",
+        "pre-zygotic",
+        "post-zygotic",
+        "hybridization"
+      ],
+      "synonyms": [
+        "species formation",
+        "origins of biodiversity"
+      ],
+      "summary": "The processes by which a single population splits into two distinct species, typically through geographic or behavioral barriers to reproduction.",
+      "details": "### Definition\nSpeciation is the evolutionary process by which populations evolve to become distinct species that can no longer interbreed.\n\n### Core Concept\nThe key is 'Reproductive Isolation.' If two groups can't (or won't) mate with each other, they will begin to evolve independently until they are different species.\n\n### Mechanism\n'Allopatric Speciation': a physical barrier (like a canyon or ocean) separates them. 'Sympatric Speciation': they live in the same place but stop mating due to different behaviors or timing. Barriers are 'Pre-zygotic' (mating doesn't happen) or 'Post-zygotic' (offspring are sterile, like a mule).\n\n### Clinical Relevance\nThe emergence of 'New' pandemic viruses is a form of rapid, molecular speciation. When a virus jumps from a bat and begins spreading only among humans, it is entering a path of reproductive isolation from its original animal reservoir.\n\n### Summary\nSpeciation is the 'engine' of biodiversity, transforming within-species variation into the permanent differences that define the millions of species on our planet.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/gnku5AksWvU"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12473184/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "coevolution-mechanisms-antagonism",
+      "topic": "Mechanisms of Coevolution",
+      "category": "Evolutionary Biology",
+      "level": "Mechanism",
+      "keywords": [
+        "Red Queen",
+        "mutualism",
+        "host-pathogen",
+        "arms race",
+        "evolutionary stable state"
+      ],
+      "synonyms": [
+        "reciprocal evolution",
+        "interdependent evolution"
+      ],
+      "summary": "The 'evolutionary arms race' where two species exert matching selective pressures on each other, constantly evolving to maintain the status quo.",
+      "details": "### Definition\nCoevolution is the process by which two or more species reciprocally affect each other's evolution.\n\n### Core Concept\nThe 'Red Queen Hypothesis' states that species must 'run as fast as they can' (evolve constantly) just to stay in the same place (avoid extinction or being eaten).\n\n### Mechanism\nAntagonistic coevolution is common between predators and prey (faster gazelles leads to faster cheetahs) and between hosts and parasites. Mutualistic coevolution occurs when both benefit, like a bee and its flower becoming perfectly matched over millions of years.\n\n### Clinical Relevance\nHuman immune systems and infectious bacteria are in a profound 'Antagonistic Coevolutionary' battle. Our bodies evolve better sensors, while bacteria evolve better ways to hide, a process that continues infinitely in every generation.\n\n### Summary\nCoevolution highlights the fact that no species evolves in a vacuum; every organism is a part of a dynamic, interconnected network of 'matching' genetic adaptations.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/QDVbt2qQRqs"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/36786203"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "gene-flow-regulation-migration",
+      "topic": "Regulation of Gene Flow",
+      "category": "Evolutionary Biology",
+      "level": "Regulation",
+      "keywords": [
+        "migration",
+        "homogenization",
+        "admixture",
+        "fragmentation",
+        "barriers"
+      ],
+      "synonyms": [
+        "genetic exchange regulation",
+        "migratory evolution"
+      ],
+      "summary": "The movement of alleles between populations, which acts as a regulatory force to reduce differences and maintain species-wide cohesion.",
+      "details": "### Definition\nGene flow is the transfer of genetic material from one population to another. If gene flow is high enough, it 'homogenizes' the species, preventing speciation.\n\n### Core Concept\nGene flow is a 'Stabilizing' force. It brings in new genes that can save a small, inbred population (Rescue Effect) but can also 'dilute' local adaptations if the immigrants aren't suited to the environment.\n\n### Mechanism\nIn humans, migration and globalization have dramatically increased gene flow between previously isolated groups, leading to massive 'Admixture' and a reduction in localized genetic differences across the world.\n\n### Clinical Relevance\n'Genetic Drift' in small, isolated populations often leads to a high prevalence of specific recessive genetic diseases (like Tay-Sachs). Increasing gene flow into these groups (through migration) acts as a regulatory force that 'dilutes' these harmful alleles over time.\n\n### Summary\nGene flow is the 'global currency' of evolution, ensuring that beneficial mutations can spread across a species while preventing individual populations from drifting too far apart.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/mg6tXQaiBaI"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12114051/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "sexual-selection-mechanisms-regulation",
+      "topic": "Regulation by Sexual Selection",
+      "category": "Evolutionary Biology",
+      "level": "Regulation",
+      "keywords": [
+        "intersexual",
+        "intrasexual",
+        "handicap principle",
+        "dimorphism",
+        "mate choice"
+      ],
+      "synonyms": [
+        "non-random mating",
+        "darwinian fitness regulation"
+      ],
+      "summary": "The powerful regulatory force that favors traits based on mating success, even if those traits reduce the organism's survival chances.",
+      "details": "### Definition\nSexual selection is a mode of natural selection in which some individuals out-reproduce others of a population because they are better at securing mates.\n\n### Core Concept\nIt is often categorized as 'Intrasexual' (males fighting for access) and 'Intersexual' (females choosing males based on specific traits/displays).\n\n### Mechanism\nThe 'Handicap Principle' suggests that elaborate displays (like a peacock's tail) are honest signals of health because an unwell bird wouldn't have the energy to grow and maintain such a costly 'decoration.' This regulates the quality of the next generation's genes.\n\n### Clinical Relevance\nWhile less influential today, human courtship behaviors and certain physical secondary sexual characteristics (sexual dimorphism) are legacies of millions of years of sexual selection that still influence psychological and social dynamics.\n\n### Summary\nSexual selection is the regulatory check on 'Quality Control' in many species, ensuring that only the healthiest and most 'fit' individuals contribute their genes to the gene pool.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/EsQyCHs4IBY"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41948219/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "maintenance-of-polymorphism-balanc",
+      "topic": "Regulation of Genetic Diversity",
+      "category": "Evolutionary Biology",
+      "level": "Regulation",
+      "keywords": [
+        "balancing selection",
+        "heterozygote advantage",
+        "frequency-dependent",
+        "sickle cell",
+        "polymorphism"
+      ],
+      "synonyms": [
+        "diversity maintenance",
+        "evolutionary balancing"
+      ],
+      "summary": "The regulatory processes that prevent natural selection from deleting all variation, ensuring that multiple 'versions' of a gene persist in a population.",
+      "details": "### Definition\nBalancing selection occurs when multiple alleles (different versions of a gene) are actively maintained in the gene pool of a population at frequencies larger than expected from genetic drift alone.\n\n### Core Concept\nSelection usually 'cleans' the population of less-fit genes. 'Regulation' via Balancing Selection does the opposite—it 'protects' diversity because having two different versions is sometimes better than having just one.\n\n### Mechanism\n1) Heterozygote Advantage: the 'hybrid' individual is healthier than either pure type. 2) Frequency-Dependent Selection: a trait is only beneficial as long as it is *rare* (e.g., a specific predator-avoidance color).\n\n### Clinical Relevance\nThe 'Sickle Cell' trait is the classic clinical example of balancing selection. Individuals with one sickle gene are immune to malaria but don't have severe anemia. This 'Heterozygote Advantage' regulates the high frequency of the gene in malaria-prone regions.\n\n### Summary\nGenetic diversity is not an accident; it is often a highly regulated state where the pressures of the environment actively maintain a 'menu' of different genetic solutions.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/mg6tXQaiBaI"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/40780972"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "evo-devo-regulation-body-plan",
+      "topic": "Regulation of Development (Evo-Devo)",
+      "category": "Evolutionary Biology",
+      "level": "Regulation",
+      "keywords": [
+        "Hox genes",
+        "toolkit",
+        "modularity",
+        "canalization",
+        "morphogens"
+      ],
+      "synonyms": [
+        "evolutionary developmental biology",
+        "genomic architecture regulation"
+      ],
+      "summary": "The study of how changes in the regulation of developmental genes—the 'software' of life—drive major evolutionary innovations.",
+      "details": "### Definition\nEvo-Devo (Evolutionary Developmental Biology) is the field of biology that compares the developmental processes of different organisms to determine their ancestral relationships and how developmental processes evolved.\n\n### Core Concept\nEvolution doesn't just need 'new' genes; it often just needs to change the *timing* or *location* of when existing 'Toolkit' genes (like Hox genes) are turned on during embryo development.\n\n### Mechanism\nthe 'Genetic Toolkit' is remarkably similar across all animals. A small shift in the regulation of these master-control genes can transform a front fin into a wing or a back leg into a flipper, allowing for massive structural 'leaps' in a relatively short amount of time.\n\n### Clinical Relevance\nCongenital birth defects in humans (like extra fingers or limb malformations) are often a result of 'errors' in these same ancient developmental regulatory pathways, revealing the conserved 'molecular engine' our bodies share with all other creatures.\n\n### Summary\nEvo-Devo reveals that the breathtaking diversity of animal forms is often regulated by a small, universal 'toolkit' of genes that has been painstakingly repurposed over hundreds of millions of years.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/9ZoZx2FK9DE"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12938013/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "evolutionary-medicine-principles",
+      "topic": "Clinical Principles of Evolutionary Medicine",
+      "category": "Evolutionary Biology",
+      "level": "Clinical",
+      "keywords": [
+        "mismatch",
+        "defense vs defect",
+        "adaptation",
+        "antagonistic pleiotropy",
+        "fever"
+      ],
+      "synonyms": [
+        "darwinian medicine",
+        "clinical evolution"
+      ],
+      "summary": "The clinical application of evolutionary theory to understand why we get sick and why the human body is susceptible to specific diseases.",
+      "details": "### Definition\nEvolutionary medicine is the application of modern evolutionary theory to understanding health and disease, focusing on the 'Why' (ultimate cause) rather than just the 'How' (proximate cause).\n\n### Core Concept\nMany symptoms are 'Defenses,' not 'Defects.' For example, fever is an evolutionary defense designed to cook bacteria, not a 'bug' in the system. Suppressing it with drugs might actually prolong the infection.\n\n### Mechanism\n1) 'Evolutionary Mismatch': our bodies are evolved for a high-activity, low-sugar past, resulting in 'modern' diseases like Obesity and Type 2 Diabetes. 2) 'Antagonistic Pleiotropy': a gene that is beneficial in youth (high testosterone) might cause disease in old age (prostate cancer).\n\n### Clinical Relevance\nWhen a doctor sees a patient with morning sickness, evolutionary medicine suggests it might be a protective mechanism to keep the fetus away from potentially toxic foods, rather than a pathological 'sickness' that needs to be 'cured' with heavy medication.\n\n### Summary\nEvolutionary medicine provides the vital 'user manual' for the human body, helping clinicians distinguish between the body's own ancient survival strategies and actual modern biological failures.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/Vyh7dOJzT-U"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41938040/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "viral-evolution-quasispecies-clinical",
+      "topic": "Clinical Viral Evolution",
+      "category": "Evolutionary Biology",
+      "level": "Clinical",
+      "keywords": [
+        "antigenic drift",
+        "shift",
+        "reassortment",
+        "escape mutations",
+        "variant"
+      ],
+      "synonyms": [
+        "pathogen evolution",
+        "viral variant dynamics"
+      ],
+      "summary": "The high-speed evolution of viruses, resulting in 'variants' that can escape existing vaccines and immune detection.",
+      "details": "### Definition\nViral evolution is the evolution of viruses, characterized by extreme mutation rates and the constant emergence of new strains that pose significant clinical challenges.\n\n### Core Concept\nViruses undergo 'Antigenic Drift' (slow accumulation of mutations) and 'Antigenic Shift' (sudden, massive genetic mixing). These processes produce 'Escape Mutations' that allow the virus to 'blind' the host's immune system.\n\n### Mechanism\nIn the flu (Influenza), 'Reassortment' occurs when two different viruses infect the same cell and swap whole segments of their genome, creating a totally new 'variant' that the human population has no immunity against—this is how global pandemics start.\n\n### Clinical Relevance\nThe need for a 'new' Flu shot every year is a direct result of rapid viral evolution. The vaccine we made last year targets the 'old' version, but the virus has evolved enough 'drift' that it is now essentially 'invisible' to those antibodies.\n\n### Summary\nViral evolution is the ultimate 'moving target' in clinical medicine, requiring constant global surveillance and the rapid adaptation of vaccines to keep up with the pathogens' high-speed genetic shifts.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Coronavirus._SARS-CoV-2.png/1280px-Coronavirus._SARS-CoV-2.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/O1TetEto1Is"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41883789/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "cancer-as-evolutionary-process",
+      "topic": "Cancer: An Evolutionary Clinical Process",
+      "category": "Evolutionary Biology",
+      "level": "Clinical",
+      "keywords": [
+        "clonal selection",
+        "heterogeneity",
+        "resistance",
+        "clones",
+        "tumor evolution"
+      ],
+      "synonyms": [
+        "somatic evolution",
+        "cancer clones"
+      ],
+      "summary": "The clinical conceptualization of cancer as an 'uncontrolled evolutionary race' inside the patient's own body.",
+      "details": "### Definition\nCancer is a process of somatic evolution, where individual cells acquire mutations that allow them to out-compete their neighbors and evade systemic regulation.\n\n### Core Concept\nA tumor is not a single mass of identical cells; it is a diverse 'Ecological Community' of different clones, all competing for resources and survival inside the patient.\n\n### Mechanism\nWhen we give chemotherapy, we are imposing a massive 'Selective Pressure.' We kill 99% of the 'sensitive' cells, but the 1% that are naturally 'resistant' now have all the space and food to themselves, leading to a much more aggressive and incurable relapse.\n\n### Clinical Relevance\nModern 'Adaptive Therapy' uses this concept. Instead of trying to kill *all* cancer cells (and triggering rapid evolution), doctors give a smaller dose to keep some 'sensitive' cells alive. These sensitive cells then out-compete the resistant ones, keeping the tumor's growth 'stable' and manageable long-term.\n\n### Summary\nBy treating cancer as an evolutionary problem, clinicians are moving away from 'maximum-kill' strategies toward more sophisticated methods of 'managing' the tumor's internal biological competition.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/1mo80kTZgW4"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41499420/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    },
+    {
+      "id": "antibiotic-resistance-evo-stewardship",
+      "topic": "Clinical Evolution: Antibiotic Resistance",
+      "category": "Evolutionary Biology",
+      "level": "Clinical",
+      "keywords": [
+        "stewardship",
+        "superbugs",
+        "horizontal gene transfer",
+        "selection",
+        "synergy"
+      ],
+      "synonyms": [
+        "drug resistance evolution",
+        "microbial arms race"
+      ],
+      "summary": "The clinical management of drug-resistant pathogens, applying evolutionary principles to preserve the efficacy of modern medicine.",
+      "details": "### Definition\nAntibiotic resistance is the ultimate real-time demonstration of evolution by natural selection, occurring within days inside a single patient or hospital.\n\n### Core Concept\nResistance is inevitable if drugs are misused. Antibiotic 'Stewardship' is the clinical application of evolutionary regulation—trying to prevent the 'Filter' (antibiotics) from being used so much that only 'resistant superbugs' remain.\n\n### Mechanism\nResistance genes spread not just through reproduction, but through 'Horizontal Gene Transfer' (HGT), allowing bacteria to 'swap' immunity like cards across species. Evolutionary clinicians use 'Combination Therapy' (using two drugs with different targets) because the mathematical probability of a bacterium evolving *two* separate mutations at the same time is almost zero.\n\n### Clinical Relevance\nThe emergence of 'Pan-resistant' bacteria—superbugs that are resistant to every known drug—is the ultimate clinical checkmate. Stewardship programs are now mandatory in all hospitals to regulate antibiotic 'use' as a precious and finite evolutionary resource.\n\n### Summary\nAntibiotic resistance is a clinical war of attrition between human ingenuity and microbial evolution, where our only hope is to out-think the pathogens by strictly regulating our own pharmaceutical selective pressures.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Homo-Stammbaum%2C_Version_Stringer-en.svg/1280px-Homo-Stammbaum%2C_Version_Stringer-en.svg.png"
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/057phDG4mKU"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41883789/"
+      ],
+      "books": [
+        "Campbell Biology",
+        "Guyton & Hall"
+      ]
+    }
+  ]
+}

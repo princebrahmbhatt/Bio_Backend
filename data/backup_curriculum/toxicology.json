@@ -1,0 +1,412 @@
+{
+  "version": "1.0",
+  "category": "Toxicology",
+  "topics": [
+    {
+      "id": "toxicology-introduction-paracelsus",
+      "topic": "Principles and History of Toxicology",
+      "category": "Toxicology",
+      "level": "Foundation",
+      "keywords": [
+        "Paracelsus",
+        "dose-response",
+        "xenobiotics",
+        "LD50",
+        "threshold"
+      ],
+      "synonyms": [
+        "toxicological foundations",
+        "science of poisons"
+      ],
+      "summary": "The fundamental concept that 'the dose makes the poison' and the study of how non-biological substances (xenobiotics) interact with living systems.",
+      "details": "### Definition\nToxicology is a discipline, overlapping with biology, chemistry, and medicine, that involves the study of the adverse effects of chemical substances on living organisms.\n\n### Core Concept\nThe central principle, first stated by Paracelsus, is that all substances are poisons; there is none which is not a poison. The right dose differentiates a poison and a remedy.\n\n### Mechanism\nToxicologists measure the 'Dose-Response Relationship.' The LD50 (Lethal Dose 50) is the dose at which 50% of the tested population dies. Some substances have a 'Threshold' below which they are harmless, while others (like some carcinogens) cause damage at any dose.\n\n### Clinical Relevance\nThe 'Therapeutic Window' of a medication is a toxicological concept. A drug might be a medicine at 10mg but a poison at 100mg, highlighting the importance of precise dosing in clinical practice.\n\n### Summary\nToxicology provides the quantitative scientific foundation for safety limits in medicine, environmental protection, and occupational health.",
+      "images": [],
+      "videos": [],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "routes-of-exposure-tox",
+      "topic": "Routes of Toxic Exposure",
+      "category": "Toxicology",
+      "level": "Foundation",
+      "keywords": [
+        "ingestion",
+        "inhalation",
+        "dermal",
+        "absorption",
+        "bioavailability"
+      ],
+      "synonyms": [
+        "poisoning pathways",
+        "exposure mechanisms"
+      ],
+      "summary": "The different ways toxins enter the body and how the route of entry dictates the speed and severity of the toxic effect.",
+      "details": "### Definition\nRoutes of exposure describe the different biological portals through which toxic substances can penetrate the body's internal environment.\n\n### Core Concept\nA substance can have wildly different toxicities depending on whether it is eaten, breathed, or touched. For example, some toxins are destroyed by stomach acid but lethal if inhaled.\n\n### Mechanism\n1) Inhalation (Fastest—direct access to the bloodstream via the lungs). 2) Ingestion (Subject to 'First-Pass' metabolism in the liver). 3) Dermal (Slowest—must penetrate the tough skin barrier). Bioavailability refers to the fraction of the dose that actually reaches the systemic circulation.\n\n### Clinical Relevance\nWhen dealing with a chemical spill, knowing the route of exposure is the first step. If it's a gas, the patient needs immediate oxygen; if it's a liquid on the skin, they need high-volume decontamination with water.\n\n### Summary\nThe route of toxic entry is a primary determinant of the clinical strategy for stabilization and decontamination in any poisoning scenario.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/dPmkIEkxXwc"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7239160/"
+      ],
+      "books": []
+    },
+    {
+      "id": "toxicokinetics-tox-movement",
+      "topic": "Toxicokinetics and Metabolism",
+      "category": "Toxicology",
+      "level": "Foundation",
+      "keywords": [
+        "bioactivation",
+        "detoxification",
+        "storage",
+        "excretion",
+        "volume of distribution"
+      ],
+      "synonyms": [
+        "toxin movement in body",
+        "metabolic toxology"
+      ],
+      "summary": "The body's processing of toxins, focusing on the paradoxical process where the liver can make a substance MORE toxic through metabolism.",
+      "details": "### Definition\nToxicokinetics is the study of the time course of toxicant absorption, distribution, metabolism, and excretion in the body.\n\n### Core Concept\nMost people think the liver 'detoxifies' everything, but 'Bioactivation' is a key toxicological event where the liver accidentally turns a harmless substance into a lethal poison (e.g., Tylenol metabolism).\n\n### Mechanism\nToxins are distributed to tissues based on their solubility. Many toxins are stored in 'Reservoirs' like body fat or bone (e.g., Lead), where they can stay for decades. The rate of excretion determines the 'Residence Time' of the toxin in the body.\n\n### Clinical Relevance\nToxins with a high 'Volume of Distribution' (meaning they hide in the fat/tissues) cannot be removed by dialysis, as the drug is not in the blood where the machine can filter it.\n\n### Summary\nToxicokinetics explains the 'hidden' life of a poison inside the body, dictating the duration of the clinical symptoms and the effectiveness of treatment.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/DQ-tUjfFet4"
+      ],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/41519460"
+      ],
+      "books": []
+    },
+    {
+      "id": "intro-clinical-toxicology",
+      "topic": "Introduction to Clinical Toxicology",
+      "category": "Toxicology",
+      "level": "Foundation",
+      "keywords": [
+        "antidote",
+        "toxidrome",
+        "decontamination",
+        "supportive care",
+        "charcoal"
+      ],
+      "synonyms": [
+        "emergency poisoning basics",
+        "clinical tox foundations"
+      ],
+      "summary": "The clinical framework for managing poisoned patients, emphasizing the importance of supportive care and the use of 'Toxidromes' for rapid diagnosis.",
+      "details": "### Definition\nClinical toxicology centers on the diagnosis, management, and prevention of poisoning and other adverse effects due to medications, environmental toxins, and occupational agents.\n\n### Core Concept\nIn the absence of a known poison, clinicians look for a 'Toxidrome'—a cluster of physical signs (pupil size, heart rate, sweating) that point to a specific class of toxin (e.g., Opioid vs. Stimulant).\n\n### Mechanism\nThe priorities are: 1) Stabilization (ABCs), 2) Decontamination (e.g., Activated Charcoal to bind the poison in the gut), 3) Enhanced elimination (e.g., changing urine pH), and 4) Antidote administration if available.\n\n### Clinical Relevance\nActivated Charcoal is a 'universal' decontaminant because it has a massive surface area that physically 'soaks up' toxins before they can be absorbed into the blood. However, it must be given quickly (usually within 1 hour of ingestion).\n\n### Summary\nClinical toxicology combines rapid-fire diagnosis with aggressive supportive care to prevent the permanent organ damage or death associated with acute poisoning.",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/5d/The_frog_-_an_introduction_to_anatomy_and_histology_%281885%29_%2814578875868%29.jpg"
+      ],
+      "videos": [],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13068521/"
+      ],
+      "books": []
+    },
+    {
+      "id": "mechanism-of-organophosphate-poisoning",
+      "topic": "Organophosphate Toxicity",
+      "category": "Toxicology",
+      "level": "Mechanism",
+      "keywords": [
+        "acetylcholinesterase",
+        "cholinergic crisis",
+        "SLUDGE",
+        "atropine",
+        "pesticides"
+      ],
+      "synonyms": [
+        "nerve agent mechanism",
+        "insecticide toxicity"
+      ],
+      "summary": "The molecular mechanism of nerve agent and insecticide toxicity, resulting in a lethal 'cholinergic crisis' through the permanent inhibition of essential enzymes.",
+      "details": "### Definition\nOrganophosphates are chemicals found in many pesticides and nerve agents (like Sarin) that irreversibly inhibit the enzyme acetylcholinesterase.\n\n### Core Concept\nBy blocking the 'cleanup' enzyme at the synapse, these toxins cause a permanent overflow of acetylcholine, leading to the continuous, uncontrolled stimulation of the nervous system.\n\n### Mechanism\nThe clinical signature is 'SLUDGE' syndrome (Salivation, Lacrimation, Urination, Defecation, GI distress, Emesis). The excess stimulation eventually leads to paralysis of the diaphragm and death from respiratory failure.\n\n### Clinical Relevance\nThe antidote is Atropine, which works by blocking the overloaded receptors. A second drug, Pralidoxime (2-PAM), can physically pull the toxin off the enzyme if given early enough, before the enzyme 'ages' and the bond becomes permanent.\n\n### Summary\nOrganophosphates are a classic example of an 'enzyme inhibitor' poison, where the failure of a single molecular regulator leads to a catastrophic and rapid systemic breakdown.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/QJHaRTPCfRQ"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13001361/"
+      ],
+      "books": []
+    },
+    {
+      "id": "cyanide-mechanism-asphyxiation",
+      "topic": "Cyanide and Carbon Monoxide Toxicity",
+      "category": "Toxicology",
+      "level": "Mechanism",
+      "keywords": [
+        "cytochrome oxidase",
+        "carboxyhemoglobin",
+        "hypoxia",
+        "ETC",
+        "hyperbaric"
+      ],
+      "synonyms": [
+        "cellular asphyxiants",
+        "metabolic poisons"
+      ],
+      "summary": "The molecular mechanisms of toxins that paralyze cellular respiration, leading to 'internal suffocation' despite the presence of oxygen.",
+      "details": "### Definition\nCellular asphyxiants are toxins that interfere with the delivery or utilization of oxygen in the body's tissues.\n\n### Core Concept\nCarbon Monoxide (CO) prevents oxygen from *binding* to hemoglobin. Cyanide (CN) prevents oxygen from being *used* by the mitochondria at the very end of the electron transport chain.\n\n### Mechanism\nCyanide binds to Cytochrome c oxidase (Complex IV), halting ATP production instantly. The body switch to massive anaerobic metabolism, leading to lethal lactic acidosis. CO creates Carboxyhemoglobin, which binds 200 times more tightly than oxygen, making the blood useless for transport.\n\n### Clinical Relevance\nA patient with CO poisoning might have 'cherry-red' skin and a normal pulse oximetry reading, as the sensor can't tell the difference between carboxyhemoglobin and oxyhemoglobin, masking the lethal internal hypoxia.\n\n### Summary\nAsphyxiants are high-stakes poisons that hit the very heart of bioenergetics, causing rapid death by shutting down the energy production system of every cell in the body.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/m9gg4oTg0oc"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10332703/"
+      ],
+      "books": []
+    },
+    {
+      "id": "acetaminophen-hepatotoxicity-mechanism",
+      "topic": "Acetaminophen (Paracetamol) Toxicity",
+      "category": "Toxicology",
+      "level": "Mechanism",
+      "keywords": [
+        "NAPQI",
+        "glutathione",
+        "liver necrosis",
+        "NAC",
+        "metabolism"
+      ],
+      "synonyms": [
+        "Tylenol poisoning",
+        "hepatotoxic bioactivation"
+      ],
+      "summary": "The world's most common pharmaceutical poisoning, where the body's own metabolic system accidentally produces a reactive intermediate that destroys the liver.",
+      "details": "### Definition\nAcetaminophen toxicity is a condition resulting from an overdose of the common painkiller paracetamol, leading to massive hepatic (liver) necrosis.\n\n### Core Concept\nAt normal doses, the drug is safely metabolized. At high doses, the liver's 'safety systems' are overwhelmed, and a toxic metabolite called NAPQI builds up and shreds cell membranes.\n\n### Mechanism\nNAPQI is normally neutralized by 'Glutathione.' Once the glutathione stores in the liver are used up, the NAPQI begins binding to and destroying liver cells. The damage doesn't appear for 24-48 hours, often leading to a 'false sense of security' in the patient.\n\n### Clinical Relevance\nThe antidote is N-acetylcysteine (NAC). NAC acts as a glutathione precursor, giving the liver the 'ammo' it needs to neutralize the NAPQI before the damage becomes irreversible. It is 100% effective if given within 8 hours of overdose.\n\n### Summary\nAcetaminophen poisoning demonstrates the danger of 'toxic metabolites'—where the medicine itself is harmless, but the byproduct of its breakdown is lethal.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/0GtqWcaIRRA"
+      ],
+      "articles": [
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12688328/"
+      ],
+      "books": []
+    },
+    {
+      "id": "heavy-metal-toxicity-mechanisms",
+      "topic": "Mechanisms of Heavy Metal Toxicity",
+      "category": "Toxicology",
+      "level": "Mechanism",
+      "keywords": [
+        "Lead",
+        "Mercury",
+        "Arsenic",
+        "oxidative stress",
+        "protein binding"
+      ],
+      "synonyms": [
+        "metal poisoning",
+        "elemental toxicity mechanics"
+      ],
+      "summary": "The biochemical mechanisms of metal toxicity, focusing on their ability to bind to essential proteins and trigger chronic oxidative damage.",
+      "details": "### Definition\nHeavy metal toxicity is the result of excessive exposure to metals like Lead, Mercury, or Arsenic which have no known biological function in humans.\n\n### Core Concept\nMetals are 'immortal'—they cannot be broken down by the liver. They cause damage by mimicking essential minerals like Calcium or Iron and taking their place in enzymes, rendering them non-functional.\n\n### Mechanism\nLead mimics calcium and interferes with neurotransmitter release and heme synthesis (causing anemia). Mercury binds to 'sulfhydryl groups' on proteins in the brain, causing widespread neuronal cross-linking and death. Arsenic interferes with ATP production by mimicking phosphate.\n\n### Clinical Relevance\n'Chelation Therapy' utilizes drugs with two 'claws' that grab the metal atoms and hold onto them tightly so they can be filtered out by the kidneys and excreted in the urine.\n\n### Summary\nHeavy metals are persistent, multi-systemic poisons that act by physically displacing the body's natural minerals and causing chronic, irreversible enzymatic failure.",
+      "images": [],
+      "videos": [],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "regulation-of-toxic-thresholds",
+      "topic": "Regulation of Toxic Thresholds",
+      "category": "Toxicology",
+      "level": "Regulation",
+      "keywords": [
+        "NOAEL",
+        "LOAEL",
+        "Reference Dose",
+        "Safety Factor",
+        "exposure limits"
+      ],
+      "synonyms": [
+        "toxicological safety regulation",
+        "risk assessment basics"
+      ],
+      "summary": "The scientific and regulatory process of determining 'safe' levels of exposure for chemicals in food, water, and the environment.",
+      "details": "### Definition\nToxicological risk assessment is the process of quantifying the probability of adverse effects under specific conditions of exposure.\n\n### Core Concept\nRegulators look for the 'NOAEL' (No Observed Adverse Effect Level). They then apply 'Safety Factors' (typically 100x) to account for differences between animals and humans and between different humans.\n\n### Mechanism\nThe 'Reference Dose' (RfD) is the daily exposure that is likely to be without an appreciable risk of deleterious effects during a lifetime. For carcinogens, no 'threshold' is assumed, and any exposure is regulated as having a proportional increase in risk.\n\n### Clinical Relevance\nThe 'Lead-in-Water' limits are set based on these models. Because Lead has a profound impact on child brain development, the regulatory 'threshold' has been progressively lowered as our understanding of its low-dose toxicity has grown.\n\n### Summary\nStrict mathematical regulation of toxic thresholds is the primary defense of public health, ensuring that industrial and environmental progress does not come at the cost of systemic human safety.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/9j6BpanhpKY"
+      ],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "occupational-toxicology-regulation",
+      "topic": "Occupational Toxicology and OSHA",
+      "category": "Toxicology",
+      "level": "Regulation",
+      "keywords": [
+        "PEL",
+        "TLV",
+        "asbestos",
+        "silica",
+        "PPE",
+        "MSDS"
+      ],
+      "synonyms": [
+        "workplace safety regulation",
+        "industrial tox control"
+      ],
+      "summary": "The regulatory framework and safety limits (PEL/TLV) designed to protect workers from the cumulative and acute effects of industrial chemicals.",
+      "details": "### Definition\nOccupational toxicology is the study of how chemicals used in the workplace affect the health of workers.\n\n### Core Concept\nOSHA sets 'Permissible Exposure Limits' (PELs)—the maximum concentration of a chemical a worker can be exposed to in an 8-hour shift for a 40-year career without harm.\n\n### Mechanism\nRegulation relies on 'Engineering Controls' (vents), 'Administrative Controls' (rotation), and finally 'Personal Protective Equipment' (PPE). Safety Data Sheets (SDS) are mandatory documents that provide workers with immediate toxicological information and first-aid instructions for every chemical in the facility.\n\n### Clinical Relevance\nChronic exposure to Silica or Asbestos at levels *above* the PEL leads to progressive lung scarring (fibrosis) and highly aggressive cancers like Mesothelioma decades after the exposure occurred.\n\n### Summary\nOccupational toxicology regulation recognizes that the workplace is a high-risk environment and uses strict concentration limits to prevent the long-term, invisible destruction of worker health.",
+      "images": [],
+      "videos": [],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "regulation-of-drug-abuse-toxicology",
+      "topic": "Toxicology and the Drug Schedules",
+      "category": "Toxicology",
+      "level": "Regulation",
+      "keywords": [
+        "Schedule I-V",
+        "potential for abuse",
+        "medical utility",
+        "controlled substances"
+      ],
+      "synonyms": [
+        "DEA scheduling",
+        "drug policy toxicology"
+      ],
+      "summary": "The regulatory classification of drugs based on their toxicological risk, potential for addiction, and recognized medical utility.",
+      "details": "### Definition\nThe Controlled Substances Act (CSA) in the US regulates the manufacture, importation, possession, use, and distribution of certain substances into five 'Schedules'.\n\n### Core Concept\nSchedule I substances are defined as having a high potential for abuse and *no* currently accepted medical use (e.g., Heroin). Schedule II have high abuse potential but *some* medical use (e.g., Morphine, Fentanyl).\n\n### Mechanism\nThis regulatory system dictates how securely a drug must be stored, who can prescribe it, and the legal penalties for its misuse. As a drug's toxicological and addictive profile becomes better understood, it can be 're-scheduled' (e.g., the ongoing debate around Cannabis).\n\n### Clinical Relevance\nThe 'Prescription Monitoring Program' (PMP) is a regulatory tool that allows doctors to see a patient’s entire history of controlled substance prescriptions, preventing 'doctor shopping' that leads to high-dose toxic overdoses.\n\n### Summary\nDrug scheduling is a sociopolitical application of toxicology, balancing the powerful therapeutic potential of narcotics against their profound risk of individual and societal harm.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/kkUxUBoM-hM"
+      ],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "environmental-toxicology-regulation",
+      "topic": "Environmental Toxicology and Bioaccumulation",
+      "category": "Toxicology",
+      "level": "Regulation",
+      "keywords": [
+        "biomagnification",
+        "DDT",
+        "endocrine disruptors",
+        "pollution",
+        "ecosystems"
+      ],
+      "synonyms": [
+        "ecotoxicology regulation",
+        "ecosystem health"
+      ],
+      "summary": "The study of how toxins migrate through food chains and the regulation of persistent environmental pollutants like DDT and PCBs.",
+      "details": "### Definition\nEnvironmental toxicology is the study of the harmful effects of chemical, biological, and physical agents on living organisms in ecosystems.\n\n### Core Concept\n'Bioaccumulation' means the toxin builds up in an individual over time. 'Biomagnification' means it gets more concentrated as it moves *up* the food chain—the top predator (human) gets the highest dose.\n\n### Mechanism\nPersistent organic pollutants (POPs) don't break down. Some act as 'Endocrine Disruptors,' chemicals that mimic hormones and interfere with development in fish and birds even at tiny concentrations. Modern regulation (like the Stockholm Convention) aims to ban these chemicals worldwide.\n\n### Clinical Relevance\nMercury accumulation in fish is why pregnant women are regulated to avoid certain species, like tuna or swordfish. The 'biomagnified' dose of mercury can cross the placenta and damage the developing fetal brain.\n\n### Summary\nEnvironmental regulation recognizes that the entire planet is a single, integrated system where the release of a stable toxin in one location can eventually reach and harm life everywhere else.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/hZAPHsFot3Y"
+      ],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "alcohol-poisoning-clinical",
+      "topic": "Clinical Alcohol and Methanol Toxicity",
+      "category": "Toxicology",
+      "level": "Clinical",
+      "keywords": [
+        "formic acid",
+        "blindness",
+        "fomepizole",
+        "gap acidosis",
+        "ethanol"
+      ],
+      "synonyms": [
+        "toxic alcohol ingestion",
+        "metabolic tox crisis"
+      ],
+      "summary": "The clinical management of toxic alcohol ingestion (methanol, ethylene glycol), focusing on the lethal metabolic acids they produce and the goal of blocking their metabolism.",
+      "details": "### Definition\nToxic alcohol poisoning involves the ingestion of industrial alcohols like methanol (wood alcohol) or ethylene glycol (antifreeze).\n\n### Core Concept\nmethanol itself is not very toxic; it's the liver's attempt to break it down into 'Formic Acid' that causes permanent blindness and death.\n\n### Mechanism\nMethanol ingestion causes a massive 'Anion Gap' metabolic acidosis—the blood becomes literally acidic enough to dissolve tissue. Formic acid specifically targets and kills the optic nerve. Ethylene glycol breaks down into oxalic acid, which forms crystals that shred the kidneys from the inside.\n\n### Clinical Relevance\nThe antidote is Fomepizole. It blocks the liver's enzyme (Alcohol Dehydrogenase) from ever touching the toxic alcohol, allowing the body to slowly and safely excrete the original chemical through the lungs and urine without making the toxic acid.\n\n### Summary\nToxic alcohols represent a molecular race against time: the goal is to stop the body's own 'helpful' metabolic systems before they can finish producing a lethal byproduct.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/e5DxD6Tuxxw"
+      ],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "acute-lead-poisoning-clinical",
+      "topic": "Clinical Lead and Arsenic Poisoning",
+      "category": "Toxicology",
+      "level": "Clinical",
+      "keywords": [
+        "chelation",
+        "encephalopathy",
+        "basophilic stippling",
+        "lines",
+        "succimer"
+      ],
+      "synonyms": [
+        "plumbism",
+        "arsenicosis clinical"
+      ],
+      "summary": "The clinical presentation of metal poisoning, including the 'lines' on teeth and X-rays and the complex protocols for chelation therapy.",
+      "details": "### Definition\nLead and Arsenic poisoning are clinical conditions resulting from the accumulation of these metals in the body over time.\n\n### Core Concept\nSymptoms are often vague initially (cramps, fatigue). Over time, lead causes 'Lead Lines' on the gums and 'Basophilic Stippling' (blue dots) in red blood cells. Arsenic causes 'Mee's Lines' across the fingernails.\n\n### Mechanism\ntoxins are removed using 'Chelation' (from the Greek 'chele' for claw). Drugs like Succimer or EDTA are given intravenously; they physically bind the heavy metal and allow it to be safely excreted in the urine. For acute brain swelling (Lead Encephalopathy), multiple chelators must be used at once.\n\n### Clinical Relevance\nLead poisoning in children is a major cause of irreversible learning disabilities. In many countries, testing the blood of every child for lead at age 1 and 2 is a mandatory public health regulation to catch and treat the 'silent' exposure before damage occurs.\n\n### Summary\nClinically managing metal toxicity requires looking for subtle physical clues and using aggressive chemical tools to 'scavenge' the persistent elements from the body's bone and soft tissue.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/tW1oXP9sw98"
+      ],
+      "articles": [],
+      "books": []
+    },
+    {
+      "id": "drug-overdose-er-toxidromes",
+      "topic": "Emergency Management of Overdose",
+      "category": "Toxicology",
+      "level": "Clinical",
+      "keywords": [
+        "Sympathomimetic",
+        "anticholinergic",
+        "miosis",
+        "mydriasis",
+        "diaphoresis"
+      ],
+      "synonyms": [
+        "toxicological emergencies",
+        "overdose toxidromes"
+      ],
+      "summary": "The rapid 'eyes-only' recognition of drug classes in the Emergency Department based on the physiological pattern of symptoms.",
+      "details": "### Definition\nToxidromes are the clinical fingerprints of drug classes. Recognizing them allows for treatment even when the exact drug is unknown.\n\n### Core Concept\n1) Sympathomimetic (e.g., Cocaine): High HR, High BP, Dilated pupils, Sweating. 2) Anticholinergic (e.g., Benadryl): High HR, Dilated pupils, BONE DRY skin. 3) Opioid: Low HR, Low RR, Pinpoint pupils.\n\n### Mechanism\nThe 'Sweat Check' is key: Stimulants make you sweaty; Anticholinergics prevent sweating completely ('Dry as a Bone'). The 'Pupil Check' is next: Opioids cause 'Miosis' (tiny), while Stimulants cause 'Mydriasis' (huge).\n\n### Clinical Relevance\nA patient arrives aggressive and tachycardic (fast heart rate). If they are sweaty, it's likely Cocaine; if they are dry, it's likely an anticholinergic. Each requires a different medication for sedation and safety.\n\n### Summary\nEmergency toxicology is a masterclass in physical diagnosis, using the body’s own physiological reactions to reveal the chemical identity of an hidden toxin.",
+      "images": [],
+      "videos": [],
+      "articles": [
+        "https://pubmed.ncbi.nlm.nih.gov/10986740"
+      ],
+      "books": []
+    },
+    {
+      "id": "envenomation-snakes-spiders-clinical",
+      "topic": "Clinical Envenomation: Snakes and Spiders",
+      "category": "Toxicology",
+      "level": "Clinical",
+      "keywords": [
+        "antivenom",
+        "hemotoxin",
+        "neurotoxin",
+        "local necrosis",
+        "coagulopathy"
+      ],
+      "synonyms": [
+        "venomous bites",
+        "biological toxins clinical"
+      ],
+      "summary": "The clinical management of biological toxins, distinguishing between those that destroy blood cells and those that paralyze the nervous system.",
+      "details": "### Definition\nEnvenomation is the process by which venom is injected into the body by the bite or sting of a venomous animal.\n\n### Core Concept\nVenoms are complex 'cocktails' of proteins. Some are Hemotoxic (destructive to blood and tissue), and some are Neurotoxic (paralyzing to the brain and nerves).\n\n### Mechanism\nRattlesnake venom is typically hemotoxic, causing massive tissue death (necrosis) and preventing the blood from clotting (coagulopathy). Coral snake or Cobras have neurotoxic venom that blocks the neuromuscular junction, leading to paralysis and respiratory failure.\n\n### Clinical Relevance\nAntivenom (Antivenin) is the only treatment. It is made by injecting small amounts of venom into a horse or sheep and then harvesting the antibodies the animal produces. These antibodies then bind and neutralize the venom in the human patient.\n\n### Summary\nEnvenomation represents a bio-toxicological emergency where speed is vital; the goal is to neutralize the biological toxins before they can digest the surrounding tissue or stop the patient's breathing.",
+      "images": [],
+      "videos": [
+        "https://www.youtube.com/embed/BKOcqlZnCIM"
+      ],
+      "articles": [],
+      "books": []
+    }
+  ]
+}
